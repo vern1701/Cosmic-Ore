@@ -1,4 +1,5 @@
 using System;
+using System.Globalization;
 using CosmicOre.Numbers;
 using NUnit.Framework;
 
@@ -19,6 +20,34 @@ namespace CosmicOre.Tests
             Assert.That(defaultValue.CompareTo(negativeZero), Is.Zero);
         }
 
+        [TestCase(1.0, long.MaxValue)]
+        [TestCase(-1.0, long.MinValue)]
+        public void ArithmeticZeroResultsAreCanonicalAndStorable(double sign, long exponent)
+        {
+            ScientificValue zero = ScientificValue.Create(-0.0);
+            ScientificValue value = ScientificValue.Create(sign, exponent);
+            ScientificValue opposite = ScientificValue.Create(-sign, exponent);
+            ScientificValue[] results =
+            {
+                ScientificValue.Add(zero, zero),
+                ScientificValue.Add(value, opposite),
+                ScientificValue.Subtract(value, value),
+                ScientificValue.Multiply(zero, value),
+                ScientificValue.Multiply(value, zero),
+                ScientificValue.Divide(zero, value)
+            };
+
+            foreach (ScientificValue result in results)
+            {
+                Assert.That(BitConverter.DoubleToInt64Bits(result.Mantissa), Is.EqualTo(0L));
+                Assert.That(result.Exponent, Is.Zero);
+                Assert.That(result.ToStorageString(), Is.EqualTo("sv1|0000000000000000|0"));
+                Assert.That(ScientificValue.TryParseStorageString(result.ToStorageString(),
+                    out ScientificValue restored), Is.True);
+                Assert.That(restored, Is.EqualTo(zero));
+            }
+        }
+
         [TestCase(125.0, 0L, 1.25, 2L)]
         [TestCase(-0.125, 0L, -1.25, -1L)]
         [TestCase(10.0, 999L, 1.0, 1000L)]
@@ -28,6 +57,28 @@ namespace CosmicOre.Tests
 
             Assert.That(value.Mantissa, Is.EqualTo(expectedMantissa).Within(1e-14));
             Assert.That(value.Exponent, Is.EqualTo(expectedExponent));
+        }
+
+        [TestCase(1.0)]
+        [TestCase(-1.0)]
+        public void CreatePreservesSmallestNonzeroDouble(double sign)
+        {
+            ScientificValue value = ScientificValue.Create(sign * double.Epsilon);
+
+            Assert.That(value.Mantissa, Is.EqualTo(sign * 4.9406564584124654).Within(5e-12));
+            Assert.That(value.Exponent, Is.EqualTo(-324));
+            Assert.That(value.CompareTo(ScientificValue.Create(0)), Is.EqualTo((int)sign));
+        }
+
+        [TestCase(1.0)]
+        [TestCase(-1.0)]
+        public void CreateNormalizesLargestFiniteDouble(double sign)
+        {
+            ScientificValue value = ScientificValue.Create(sign * double.MaxValue);
+
+            Assert.That(value.Mantissa, Is.EqualTo(sign * 1.7976931348623157).Within(2e-12));
+            Assert.That(value.Exponent, Is.EqualTo(308));
+            Assert.That(value.CompareTo(ScientificValue.Create(0)), Is.EqualTo((int)sign));
         }
 
         [Test]
@@ -58,6 +109,29 @@ namespace CosmicOre.Tests
             Assert.That(second.CompareTo(first), Is.Zero);
         }
 
+        [TestCase(0L)]
+        [TestCase(100000000L)]
+        public void CompareDistinguishesCloseValuesAcrossPowerOfTenAfterRoundTrip(long scale)
+        {
+            ScientificValue below = ScientificValue.Create(9.999999999999998, scale - 1);
+            ScientificValue boundary = ScientificValue.Create(1, scale);
+            ScientificValue above = ScientificValue.Create(1.0000000000000002, scale);
+
+            Assert.That(below.CompareTo(boundary), Is.LessThan(0));
+            Assert.That(above.CompareTo(boundary), Is.GreaterThan(0));
+            Assert.That(ScientificValue.TryParseStorageString(below.ToStorageString(),
+                out ScientificValue restoredBelow), Is.True);
+            Assert.That(ScientificValue.TryParseStorageString(boundary.ToStorageString(),
+                out ScientificValue restoredBoundary), Is.True);
+            Assert.That(ScientificValue.TryParseStorageString(above.ToStorageString(),
+                out ScientificValue restoredAbove), Is.True);
+            Assert.That(restoredBelow, Is.EqualTo(below));
+            Assert.That(restoredBoundary, Is.EqualTo(boundary));
+            Assert.That(restoredAbove, Is.EqualTo(above));
+            Assert.That(restoredBelow.CompareTo(restoredBoundary), Is.LessThan(0));
+            Assert.That(restoredAbove.CompareTo(restoredBoundary), Is.GreaterThan(0));
+        }
+
         [Test]
         public void EqualityAndHashCodeAgreeForEquivalentValuesAndZero()
         {
@@ -83,6 +157,175 @@ namespace CosmicOre.Tests
             Assert.That(first.Equals(second), Is.False);
             Assert.That(first == second, Is.False);
             Assert.That(first != second, Is.True);
+        }
+
+        [TestCase(0.0, 0L)]
+        [TestCase(-1.25, 100000000L)]
+        [TestCase(1.0, -1000L)]
+        [TestCase(1.0000000000000002, long.MaxValue)]
+        [TestCase(9.999999999999998, long.MinValue)]
+        public void StorageStringRestoresExactScientificValue(double mantissa, long exponent)
+        {
+            ScientificValue original = ScientificValue.Create(mantissa, exponent);
+
+            bool success = ScientificValue.TryParseStorageString(original.ToStorageString(), out ScientificValue restored);
+
+            Assert.That(success, Is.True);
+            Assert.That(restored, Is.EqualTo(original));
+            Assert.That(BitConverter.DoubleToInt64Bits(restored.Mantissa),
+                Is.EqualTo(BitConverter.DoubleToInt64Bits(original.Mantissa)));
+            Assert.That(restored.Exponent, Is.EqualTo(original.Exponent));
+        }
+
+        [TestCase(long.MaxValue, 1L)]
+        [TestCase(long.MinValue, -1L)]
+        public void StorageRoundTripPreservesExponentBoundaryAndRangeChecks(long exponent, long outwardStep)
+        {
+            ScientificValue boundary = ScientificValue.Create(1, exponent);
+            Assert.That(ScientificValue.TryParseStorageString(boundary.ToStorageString(),
+                out ScientificValue restored), Is.True);
+            Assert.That(restored, Is.EqualTo(boundary));
+
+            ScientificValue inward = ScientificValue.Multiply(restored, ScientificValue.Create(1, -outwardStep));
+            Assert.That(inward.Mantissa, Is.EqualTo(1));
+            Assert.That(inward.Exponent, Is.EqualTo(exponent - outwardStep));
+            Assert.Throws<OverflowException>(() => ScientificValue.Multiply(
+                restored, ScientificValue.Create(1, outwardStep)));
+            Assert.That(restored, Is.EqualTo(boundary));
+        }
+
+        [TestCase(0L)]
+        [TestCase(100000000L)]
+        public void CalculatedBalanceRoundTripsWithoutChangingAffordability(long scale)
+        {
+            ScientificValue balance = ScientificValue.Add(ScientificValue.Create(100, scale),
+                ScientificValue.Multiply(ScientificValue.Create(3, scale), ScientificValue.Create(2)));
+            balance = ScientificValue.Subtract(balance, ScientificValue.Create(80, scale));
+            ScientificValue nextCost = ScientificValue.Multiply(ScientificValue.Create(80, scale),
+                ScientificValue.Create(1.15));
+
+            Assert.That(balance.Mantissa, Is.EqualTo(2.6).Within(2.6e-12));
+            Assert.That(balance.Exponent, Is.EqualTo(scale + 1));
+            Assert.That(balance.CompareTo(nextCost), Is.LessThan(0));
+            Assert.That(ScientificValue.TryParseStorageString(balance.ToStorageString(),
+                out ScientificValue restored), Is.True);
+            Assert.That(restored, Is.EqualTo(balance));
+            Assert.That(BitConverter.DoubleToInt64Bits(restored.Mantissa),
+                Is.EqualTo(BitConverter.DoubleToInt64Bits(balance.Mantissa)));
+            Assert.That(restored.CompareTo(nextCost), Is.LessThan(0));
+        }
+
+        [TestCase(0L)]
+        [TestCase(100000000L)]
+        public void AffordabilityBoundarySurvivesStorageRoundTrip(long scale)
+        {
+            ScientificValue cost = ScientificValue.Create(80, scale);
+            ScientificValue below = ScientificValue.Create(79, scale);
+            ScientificValue above = ScientificValue.Create(81, scale);
+
+            Assert.That(below.CompareTo(cost), Is.LessThan(0));
+            Assert.That(above.CompareTo(cost), Is.GreaterThan(0));
+            Assert.That(ScientificValue.TryParseStorageString(below.ToStorageString(),
+                out ScientificValue restoredBelow), Is.True);
+            Assert.That(ScientificValue.TryParseStorageString(cost.ToStorageString(),
+                out ScientificValue restoredCost), Is.True);
+            Assert.That(ScientificValue.TryParseStorageString(above.ToStorageString(),
+                out ScientificValue restoredAbove), Is.True);
+            Assert.That(restoredBelow, Is.EqualTo(below));
+            Assert.That(restoredCost, Is.EqualTo(cost));
+            Assert.That(restoredAbove, Is.EqualTo(above));
+            Assert.That(restoredBelow.CompareTo(restoredCost), Is.LessThan(0));
+            Assert.That(restoredAbove.CompareTo(restoredCost), Is.GreaterThan(0));
+        }
+
+        [Test]
+        public void OneCoinDifferenceAtMillionRemainsDistinguishableAfterStorageRoundTrip()
+        {
+            ScientificValue cost = ScientificValue.Create(1000000);
+            ScientificValue below = ScientificValue.Create(999999);
+            ScientificValue above = ScientificValue.Create(1000001);
+
+            Assert.That(ScientificValue.TryParseStorageString(below.ToStorageString(),
+                out ScientificValue restoredBelow), Is.True);
+            Assert.That(ScientificValue.TryParseStorageString(above.ToStorageString(),
+                out ScientificValue restoredAbove), Is.True);
+            Assert.That(restoredBelow, Is.EqualTo(below));
+            Assert.That(restoredAbove, Is.EqualTo(above));
+            Assert.That(restoredBelow.CompareTo(cost), Is.LessThan(0));
+            Assert.That(restoredAbove.CompareTo(cost), Is.GreaterThan(0));
+
+            ScientificValue shortfall = ScientificValue.Subtract(cost, restoredBelow);
+            ScientificValue remaining = ScientificValue.Subtract(restoredAbove, cost);
+            double shortfallValue = shortfall.Mantissa * Math.Pow(10, shortfall.Exponent);
+            double remainingValue = remaining.Mantissa * Math.Pow(10, remaining.Exponent);
+            Assert.That(shortfallValue, Is.EqualTo(1).Within(1e-8));
+            Assert.That(remainingValue, Is.EqualTo(1).Within(1e-8));
+        }
+
+        [TestCase(0L)]
+        [TestCase(100000000L)]
+        public void ExactCostPurchaseLeavesCanonicalZeroAfterStorageRoundTrip(long scale)
+        {
+            ScientificValue cost = ScientificValue.Create(80, scale);
+            ScientificValue balance = ScientificValue.Create(80, scale);
+
+            Assert.That(balance.CompareTo(cost), Is.Zero);
+            Assert.That(ScientificValue.TryParseStorageString(balance.ToStorageString(),
+                out ScientificValue restoredBalance), Is.True);
+            Assert.That(restoredBalance.CompareTo(cost), Is.Zero);
+
+            ScientificValue remaining = ScientificValue.Subtract(restoredBalance, cost);
+            Assert.That(remaining.Mantissa, Is.Zero);
+            Assert.That(remaining.Exponent, Is.Zero);
+            Assert.That(ScientificValue.TryParseStorageString(remaining.ToStorageString(),
+                out ScientificValue restoredRemaining), Is.True);
+            Assert.That(restoredRemaining, Is.EqualTo(remaining));
+            Assert.That(restoredRemaining.CompareTo(cost), Is.LessThan(0));
+        }
+
+        [Test]
+        public void StorageStringUsesStableVersionedFormatAcrossCultures()
+        {
+            CultureInfo originalCulture = CultureInfo.CurrentCulture;
+            try
+            {
+                CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo("fr-FR");
+                ScientificValue value = ScientificValue.Create(1.5, -12);
+                string text = value.ToStorageString();
+                Assert.That(text, Is.EqualTo("sv1|3FF8000000000000|-12"));
+
+                CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo("en-US");
+                Assert.That(ScientificValue.TryParseStorageString(text, out ScientificValue restored), Is.True);
+                Assert.That(restored, Is.EqualTo(value));
+            }
+            finally
+            {
+                CultureInfo.CurrentCulture = originalCulture;
+            }
+        }
+
+        [TestCase(null)]
+        [TestCase("")]
+        [TestCase("sv2|3FF8000000000000|0")]
+        [TestCase("sv1|3FF8000000000000")]
+        [TestCase("sv1|3FF8000000000000|0|extra")]
+        [TestCase("sv1|3FF800000000000G|0")]
+        [TestCase("sv1|7FF0000000000000|0")]
+        [TestCase("sv1|7FF8000000000000|0")]
+        [TestCase("sv1|8000000000000000|0")]
+        [TestCase("sv1|0000000000000000|1")]
+        [TestCase("sv1|3FE0000000000000|0")]
+        [TestCase("sv1|4024000000000000|0")]
+        [TestCase("sv1|3FF8000000000000|9223372036854775808")]
+        [TestCase("sv1|3FF8000000000000|-9223372036854775809")]
+        [TestCase("sv1|3FF8000000000000|")]
+        [TestCase("sv1|3FF800000000000|0")]
+        [TestCase("SV1|3FF8000000000000|0")]
+        [TestCase("sv1|3FF8000000000000| 0")]
+        [TestCase("sv1|FFF0000000000000|0")]
+        public void StorageStringRejectsInvalidOrUnsupportedInput(string text)
+        {
+            Assert.That(ScientificValue.TryParseStorageString(text, out _), Is.False);
         }
 
         [TestCase(double.NaN)]
@@ -249,6 +492,41 @@ namespace CosmicOre.Tests
             Assert.That(withTiny.Exponent, Is.EqualTo(long.MaxValue));
         }
 
+        [TestCase(0L)]
+        [TestCase(-1000L)]
+        [TestCase(100000000L)]
+        public void AddAndSubtractAcrossPowerOfTenPreservesExpectedValues(long exponent)
+        {
+            ScientificValue nine = ScientificValue.Create(9, exponent);
+            ScientificValue one = ScientificValue.Create(1, exponent);
+            ScientificValue sum = ScientificValue.Add(nine, one);
+            ScientificValue difference = ScientificValue.Subtract(sum, one);
+
+            Assert.That(sum.Mantissa, Is.EqualTo(1).Within(1e-12));
+            Assert.That(sum.Exponent, Is.EqualTo(exponent + 1));
+            Assert.That(difference.CompareTo(one), Is.GreaterThan(0));
+            ScientificValue ratio = ScientificValue.Divide(difference, nine);
+            Assert.That(ratio.Exponent, Is.InRange(-1L, 0L));
+            double relativeValue = ratio.Mantissa * Math.Pow(10, ratio.Exponent);
+            Assert.That(relativeValue, Is.EqualTo(1).Within(1e-12));
+        }
+
+        [TestCase(0L)]
+        [TestCase(-1000L)]
+        [TestCase(100000000L)]
+        public void MultiplyAndDivideAcrossPowerOfTenPreservesExpectedValues(long exponent)
+        {
+            ScientificValue five = ScientificValue.Create(5, exponent);
+            ScientificValue two = ScientificValue.Create(2);
+            ScientificValue product = ScientificValue.Multiply(five, two);
+            ScientificValue quotient = ScientificValue.Divide(product, two);
+
+            Assert.That(product.Mantissa, Is.EqualTo(1).Within(1e-12));
+            Assert.That(product.Exponent, Is.EqualTo(exponent + 1));
+            Assert.That(quotient.Mantissa, Is.EqualTo(5).Within(5e-12));
+            Assert.That(quotient.Exponent, Is.EqualTo(exponent));
+        }
+
         [Test]
         public void AddRetainsRepresentableSmallReward()
         {
@@ -269,6 +547,49 @@ namespace CosmicOre.Tests
 
             Assert.That(ScientificValue.Add(balance, reward), Is.EqualTo(balance));
             Assert.That(ScientificValue.Add(reward, balance), Is.EqualTo(balance));
+        }
+
+        [TestCase(15L, true)]
+        [TestCase(18L, false)]
+        public void OneCoinDifferenceDependsOnBalancePrecision(long exponent, bool isDistinguishable)
+        {
+            ScientificValue balance = ScientificValue.Create(1, exponent);
+            ScientificValue coin = ScientificValue.Create(1);
+            ScientificValue below = ScientificValue.Subtract(balance, coin);
+            ScientificValue above = ScientificValue.Add(balance, coin);
+
+            Assert.That(below.CompareTo(balance), Is.EqualTo(isDistinguishable ? -1 : 0));
+            Assert.That(above.CompareTo(balance), Is.EqualTo(isDistinguishable ? 1 : 0));
+            Assert.That(ScientificValue.TryParseStorageString(below.ToStorageString(),
+                out ScientificValue restoredBelow), Is.True);
+            Assert.That(ScientificValue.TryParseStorageString(above.ToStorageString(),
+                out ScientificValue restoredAbove), Is.True);
+            Assert.That(restoredBelow, Is.EqualTo(below));
+            Assert.That(restoredAbove, Is.EqualTo(above));
+            Assert.That(restoredBelow.CompareTo(balance), Is.EqualTo(isDistinguishable ? -1 : 0));
+            Assert.That(restoredAbove.CompareTo(balance), Is.EqualTo(isDistinguishable ? 1 : 0));
+        }
+
+        [TestCase(0L)]
+        [TestCase(100000000L)]
+        public void IndividuallyRoundedAwayRewardsDifferFromAccumulatedReward(long scale)
+        {
+            ScientificValue balance = ScientificValue.Create(1, scale);
+            ScientificValue reward = ScientificValue.Create(1, scale - 18);
+            ScientificValue repeated = balance;
+
+            for (int i = 0; i < 1000; i++)
+                repeated = ScientificValue.Add(repeated, reward);
+
+            ScientificValue totalReward = ScientificValue.Multiply(reward, ScientificValue.Create(1000));
+            ScientificValue accumulated = ScientificValue.Add(balance, totalReward);
+
+            Assert.That(repeated, Is.EqualTo(balance));
+            Assert.That(totalReward.Mantissa, Is.EqualTo(1));
+            Assert.That(totalReward.Exponent, Is.EqualTo(scale - 15));
+            Assert.That(accumulated.CompareTo(balance), Is.GreaterThan(0));
+            Assert.That(accumulated.Mantissa, Is.EqualTo(1.000000000000001));
+            Assert.That(accumulated.Exponent, Is.EqualTo(scale));
         }
 
         [Test]
@@ -318,6 +639,20 @@ namespace CosmicOre.Tests
         }
 
         [Test]
+        public void SubtractZeroFromZeroProducesStorableCanonicalZero()
+        {
+            ScientificValue zero = ScientificValue.Create(0);
+            ScientificValue difference = ScientificValue.Subtract(zero, zero);
+
+            Assert.That(BitConverter.DoubleToInt64Bits(difference.Mantissa), Is.EqualTo(0L));
+            Assert.That(difference.Exponent, Is.Zero);
+            Assert.That(difference.ToStorageString(), Is.EqualTo("sv1|0000000000000000|0"));
+            Assert.That(ScientificValue.TryParseStorageString(difference.ToStorageString(),
+                out ScientificValue restored), Is.True);
+            Assert.That(restored, Is.EqualTo(difference));
+        }
+
+        [Test]
         public void SubtractZeroAndDistantValuesBehavesConsistently()
         {
             ScientificValue value = ScientificValue.Create(2, 100000000);
@@ -339,6 +674,25 @@ namespace CosmicOre.Tests
             Assert.That(difference.Exponent, Is.InRange(1L, 2L));
             double residual = difference.Mantissa * Math.Pow(10, difference.Exponent);
             Assert.That(residual, Is.EqualTo(100).Within(1e-8));
+        }
+
+        [TestCase(0L)]
+        [TestCase(100000000L)]
+        public void CloseSubtractionRetainsScaledResidualAfterStorageRoundTrip(long scale)
+        {
+            ScientificValue larger = ScientificValue.Create(1.0001, scale);
+            ScientificValue smaller = ScientificValue.Create(1, scale);
+            ScientificValue difference = ScientificValue.Subtract(larger, smaller);
+
+            Assert.That(difference.CompareTo(ScientificValue.Create(0)), Is.GreaterThan(0));
+            Assert.That(ScientificValue.TryParseStorageString(difference.ToStorageString(),
+                out ScientificValue restored), Is.True);
+            Assert.That(restored, Is.EqualTo(difference));
+
+            ScientificValue ratio = ScientificValue.Divide(restored, smaller);
+            Assert.That(ratio.Exponent, Is.InRange(-5L, -4L));
+            double relativeResidual = ratio.Mantissa * Math.Pow(10, ratio.Exponent);
+            Assert.That(relativeResidual, Is.EqualTo(0.0001).Within(1e-16));
         }
 
         [Test]
@@ -374,6 +728,35 @@ namespace CosmicOre.Tests
             Assert.That(remaining.CompareTo(ScientificValue.Create(2, 100000000)), Is.Zero);
         }
 
+        [TestCase(0L)]
+        [TestCase(100000000L)]
+        public void ProductionPurchaseAndProgressWorkTogether(long scale)
+        {
+            ScientificValue balance = ScientificValue.Create(100, scale);
+            ScientificValue reward = ScientificValue.Multiply(
+                ScientificValue.Create(3, scale), ScientificValue.Create(2));
+            balance = ScientificValue.Add(balance, reward);
+            ScientificValue cost = ScientificValue.Create(80, scale);
+
+            Assert.That(reward.Mantissa, Is.EqualTo(6).Within(6e-12));
+            Assert.That(reward.Exponent, Is.EqualTo(scale));
+            Assert.That(balance.Mantissa, Is.EqualTo(1.06).Within(1.06e-12));
+            Assert.That(balance.Exponent, Is.EqualTo(scale + 2));
+            Assert.That(balance.CompareTo(cost), Is.GreaterThan(0));
+
+            balance = ScientificValue.Subtract(balance, cost);
+            ScientificValue nextCost = ScientificValue.Multiply(cost, ScientificValue.Create(1.15));
+            ScientificValue progress = ScientificValue.Divide(balance, ScientificValue.Create(100, scale));
+
+            Assert.That(balance.Mantissa, Is.EqualTo(2.6).Within(2.6e-12));
+            Assert.That(balance.Exponent, Is.EqualTo(scale + 1));
+            Assert.That(nextCost.Mantissa, Is.EqualTo(9.2).Within(9.2e-12));
+            Assert.That(nextCost.Exponent, Is.EqualTo(scale + 1));
+            Assert.That(balance.CompareTo(nextCost), Is.LessThan(0));
+            Assert.That(progress.Mantissa, Is.EqualTo(2.6).Within(2.6e-12));
+            Assert.That(progress.Exponent, Is.EqualTo(-1));
+        }
+
         [Test]
         public void ProductionOverTimeAddsExpectedRewardToBalance()
         {
@@ -385,6 +768,32 @@ namespace CosmicOre.Tests
             Assert.That(reward.CompareTo(ScientificValue.Create(6)), Is.Zero);
             Assert.That(balance.Mantissa, Is.EqualTo(1.06).Within(1e-12));
             Assert.That(balance.Exponent, Is.EqualTo(2));
+        }
+
+        [TestCase(0L)]
+        [TestCase(100000000L)]
+        public void RepeatedMiningRewardsContinueAfterStorageRoundTrip(long scale)
+        {
+            ScientificValue reward = ScientificValue.Create(0.25, scale);
+            ScientificValue uninterrupted = ScientificValue.Create(100, scale);
+            for (int i = 0; i < 50; i++)
+                uninterrupted = ScientificValue.Add(uninterrupted, reward);
+
+            Assert.That(uninterrupted.Mantissa, Is.EqualTo(1.125).Within(1.125e-12));
+            Assert.That(uninterrupted.Exponent, Is.EqualTo(scale + 2));
+            Assert.That(ScientificValue.TryParseStorageString(uninterrupted.ToStorageString(),
+                out ScientificValue restored), Is.True);
+            Assert.That(restored, Is.EqualTo(uninterrupted));
+
+            for (int i = 0; i < 50; i++)
+            {
+                uninterrupted = ScientificValue.Add(uninterrupted, reward);
+                restored = ScientificValue.Add(restored, reward);
+            }
+
+            Assert.That(restored, Is.EqualTo(uninterrupted));
+            Assert.That(restored.Mantissa, Is.EqualTo(1.25).Within(1.25e-12));
+            Assert.That(restored.Exponent, Is.EqualTo(scale + 2));
         }
 
         [Test]
@@ -400,6 +809,53 @@ namespace CosmicOre.Tests
             Assert.That(secondCost.Mantissa, Is.EqualTo(1.3225).Within(1.3225e-12));
             Assert.That(secondCost.Exponent, Is.EqualTo(2));
             Assert.That(secondCost.CompareTo(firstCost), Is.GreaterThan(0));
+        }
+
+        [TestCase(0L)]
+        [TestCase(100000000L)]
+        public void RepeatedUpgradeCostsContinueAfterStorageRoundTrip(long scale)
+        {
+            ScientificValue multiplier = ScientificValue.Create(1.15);
+            ScientificValue cost = ScientificValue.Create(100, scale);
+            for (int i = 0; i < 5; i++)
+                cost = ScientificValue.Multiply(cost, multiplier);
+
+            Assert.That(cost.Mantissa, Is.EqualTo(2.0113571875).Within(2.0113571875e-12));
+            Assert.That(cost.Exponent, Is.EqualTo(scale + 2));
+            Assert.That(ScientificValue.TryParseStorageString(cost.ToStorageString(),
+                out ScientificValue restored), Is.True);
+            Assert.That(restored, Is.EqualTo(cost));
+
+            for (int i = 0; i < 5; i++)
+                restored = ScientificValue.Multiply(restored, multiplier);
+
+            Assert.That(restored.Mantissa, Is.EqualTo(4.04555773570791).Within(4.04555773570791e-12));
+            Assert.That(restored.Exponent, Is.EqualTo(scale + 2));
+            Assert.That(restored.CompareTo(cost), Is.GreaterThan(0));
+        }
+
+        [TestCase(0L)]
+        [TestCase(100000000L)]
+        public void HundredUpgradeIncreasesMatchWithAndWithoutStorageRoundTrip(long scale)
+        {
+            ScientificValue multiplier = ScientificValue.Create(1.15);
+            ScientificValue uninterrupted = ScientificValue.Create(100, scale);
+            for (int i = 0; i < 50; i++)
+                uninterrupted = ScientificValue.Multiply(uninterrupted, multiplier);
+
+            Assert.That(ScientificValue.TryParseStorageString(uninterrupted.ToStorageString(),
+                out ScientificValue restored), Is.True);
+            Assert.That(restored, Is.EqualTo(uninterrupted));
+
+            for (int i = 0; i < 50; i++)
+            {
+                uninterrupted = ScientificValue.Multiply(uninterrupted, multiplier);
+                restored = ScientificValue.Multiply(restored, multiplier);
+            }
+
+            Assert.That(restored, Is.EqualTo(uninterrupted));
+            Assert.That(restored.Mantissa, Is.EqualTo(1.1743134507002885).Within(1.1743134507002885e-12));
+            Assert.That(restored.Exponent, Is.EqualTo(scale + 8));
         }
 
         [Test]

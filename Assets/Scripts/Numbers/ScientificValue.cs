@@ -1,4 +1,5 @@
 using System;
+using System.Globalization;
 
 namespace CosmicOre.Numbers
 {
@@ -36,6 +37,37 @@ namespace CosmicOre.Numbers
             return new ScientificValue(mantissa, exponent);
         }
 
+        internal string ToStorageString()
+        {
+            ulong bits = unchecked((ulong)BitConverter.DoubleToInt64Bits(Mantissa));
+            return "sv1|" + bits.ToString("X16", CultureInfo.InvariantCulture) + "|" +
+                Exponent.ToString(CultureInfo.InvariantCulture);
+        }
+
+        internal static bool TryParseStorageString(string text, out ScientificValue value)
+        {
+            value = default;
+            if (text == null || text.Length > 42)
+                return false;
+
+            string[] parts = text.Split('|');
+            if (parts.Length != 3 || parts[0] != "sv1" || parts[1].Length != 16 ||
+                !ulong.TryParse(parts[1], NumberStyles.AllowHexSpecifier, CultureInfo.InvariantCulture, out ulong bits) ||
+                !long.TryParse(parts[2], NumberStyles.AllowLeadingSign, CultureInfo.InvariantCulture, out long exponent))
+                return false;
+
+            double mantissa = BitConverter.Int64BitsToDouble(unchecked((long)bits));
+            if (double.IsNaN(mantissa) || double.IsInfinity(mantissa))
+                return false;
+            if (mantissa == 0)
+                return bits == 0 && exponent == 0;
+            if (Math.Abs(mantissa) < 1 || Math.Abs(mantissa) >= 10)
+                return false;
+
+            value = new ScientificValue(mantissa, exponent);
+            return true;
+        }
+
         internal static ScientificValue Add(ScientificValue left, ScientificValue right)
         {
             if (left.Mantissa == 0)
@@ -68,6 +100,9 @@ namespace CosmicOre.Numbers
 
         internal static ScientificValue Subtract(ScientificValue left, ScientificValue right)
         {
+            if (right.Mantissa == 0)
+                return left;
+
             return Add(left, new ScientificValue(-right.Mantissa, right.Exponent));
         }
 
