@@ -250,6 +250,28 @@ namespace CosmicOre.Tests
         }
 
         [Test]
+        public void AddRetainsRepresentableSmallReward()
+        {
+            ScientificValue balance = ScientificValue.Create(1);
+            ScientificValue reward = ScientificValue.Create(9, -16);
+            ScientificValue result = ScientificValue.Add(balance, reward);
+
+            Assert.That(result.CompareTo(balance), Is.GreaterThan(0));
+            Assert.That(result.Mantissa, Is.EqualTo(1.0000000000000009));
+            Assert.That(result.Exponent, Is.Zero);
+        }
+
+        [Test]
+        public void AddRoundsAwayRewardBeyondAvailablePrecision()
+        {
+            ScientificValue balance = ScientificValue.Create(1);
+            ScientificValue reward = ScientificValue.Create(9, -18);
+
+            Assert.That(ScientificValue.Add(balance, reward), Is.EqualTo(balance));
+            Assert.That(ScientificValue.Add(reward, balance), Is.EqualTo(balance));
+        }
+
+        [Test]
         public void AddCloseOppositeValuesRetainsKnownResidual()
         {
             ScientificValue sum = ScientificValue.Add(ScientificValue.Create(1.0001, 6),
@@ -350,6 +372,74 @@ namespace CosmicOre.Tests
             Assert.That(balance.Mantissa, Is.EqualTo(3));
             Assert.That(balance.Exponent, Is.EqualTo(100000000));
             Assert.That(remaining.CompareTo(ScientificValue.Create(2, 100000000)), Is.Zero);
+        }
+
+        [Test]
+        public void ProductionOverTimeAddsExpectedRewardToBalance()
+        {
+            ScientificValue productionRate = ScientificValue.Create(3);
+            ScientificValue elapsedSeconds = ScientificValue.Create(2);
+            ScientificValue reward = ScientificValue.Multiply(productionRate, elapsedSeconds);
+            ScientificValue balance = ScientificValue.Add(ScientificValue.Create(100), reward);
+
+            Assert.That(reward.CompareTo(ScientificValue.Create(6)), Is.Zero);
+            Assert.That(balance.Mantissa, Is.EqualTo(1.06).Within(1e-12));
+            Assert.That(balance.Exponent, Is.EqualTo(2));
+        }
+
+        [Test]
+        public void RepeatedUpgradeIncreasesProduceExpectedCosts()
+        {
+            ScientificValue cost = ScientificValue.Create(100);
+            ScientificValue multiplier = ScientificValue.Create(1.15);
+            ScientificValue firstCost = ScientificValue.Multiply(cost, multiplier);
+            ScientificValue secondCost = ScientificValue.Multiply(firstCost, multiplier);
+
+            Assert.That(firstCost.Mantissa, Is.EqualTo(1.15).Within(1.15e-12));
+            Assert.That(firstCost.Exponent, Is.EqualTo(2));
+            Assert.That(secondCost.Mantissa, Is.EqualTo(1.3225).Within(1.3225e-12));
+            Assert.That(secondCost.Exponent, Is.EqualTo(2));
+            Assert.That(secondCost.CompareTo(firstCost), Is.GreaterThan(0));
+        }
+
+        [Test]
+        public void LargeUpgradeMultiplierRemainsDistinguishable()
+        {
+            ScientificValue cost = ScientificValue.Create(1, 100000000);
+            ScientificValue increased = ScientificValue.Multiply(cost, ScientificValue.Create(1.15));
+
+            Assert.That(increased.Mantissa, Is.EqualTo(1.15).Within(1.15e-12));
+            Assert.That(increased.Exponent, Is.EqualTo(100000000));
+            Assert.That(increased.CompareTo(cost), Is.GreaterThan(0));
+        }
+
+        [TestCase(25.0, 100.0)]
+        [TestCase(2.5, 10.0)]
+        public void ProgressRatioIsOneQuarter(double amount, double target)
+        {
+            ScientificValue ratio = ScientificValue.Divide(
+                ScientificValue.Create(amount), ScientificValue.Create(target));
+
+            Assert.That(ratio.Mantissa, Is.EqualTo(2.5).Within(2.5e-12));
+            Assert.That(ratio.Exponent, Is.EqualTo(-1));
+        }
+
+        [Test]
+        public void ProgressRatioWorksForValuesBeyondDoubleRange()
+        {
+            ScientificValue amount = ScientificValue.Create(2.5, 100000000);
+            ScientificValue target = ScientificValue.Create(1, 100000001);
+            ScientificValue ratio = ScientificValue.Divide(amount, target);
+
+            Assert.That(ratio.Mantissa, Is.EqualTo(2.5).Within(2.5e-12));
+            Assert.That(ratio.Exponent, Is.EqualTo(-1));
+        }
+
+        [Test]
+        public void ProgressRatioRejectsZeroTarget()
+        {
+            Assert.Throws<DivideByZeroException>(() => ScientificValue.Divide(
+                ScientificValue.Create(25), ScientificValue.Create(0)));
         }
     }
 }
