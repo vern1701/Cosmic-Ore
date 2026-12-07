@@ -59,6 +59,37 @@ namespace CosmicOre.Tests
             Assert.That(value.Exponent, Is.EqualTo(expectedExponent));
         }
 
+        [TestCase(-10.0, long.MaxValue - 1, -1.0, long.MaxValue)]
+        [TestCase(-0.5, long.MinValue + 1, -5.0, long.MinValue)]
+        public void NegativeNormalizationReachesExponentLimitAndRoundTrips(
+            double mantissa, long exponent, double expectedMantissa, long expectedExponent)
+        {
+            ScientificValue value = ScientificValue.Create(mantissa, exponent);
+
+            Assert.That(value.Mantissa, Is.EqualTo(expectedMantissa));
+            Assert.That(value.Exponent, Is.EqualTo(expectedExponent));
+            Assert.That(value.CompareTo(ScientificValue.Create(0)), Is.LessThan(0));
+            Assert.That(ScientificValue.TryParseStorageString(value.ToStorageString(),
+                out ScientificValue restored), Is.True);
+            Assert.That(restored, Is.EqualTo(value));
+        }
+
+        [TestCase(100.0, long.MaxValue - 2, long.MaxValue - 1, 1.0, long.MaxValue)]
+        [TestCase(-100.0, long.MaxValue - 2, long.MaxValue - 1, -1.0, long.MaxValue)]
+        [TestCase(0.01, long.MinValue + 2, long.MinValue + 1, 1.0, long.MinValue)]
+        public void MultiStepNormalizationAtExponentLimitDistinguishesOverflow(
+            double mantissa, long validExponent, long invalidExponent, double expectedMantissa, long expectedExponent)
+        {
+            ScientificValue value = ScientificValue.Create(mantissa, validExponent);
+
+            Assert.That(value.Mantissa, Is.EqualTo(expectedMantissa));
+            Assert.That(value.Exponent, Is.EqualTo(expectedExponent));
+            Assert.That(ScientificValue.TryParseStorageString(value.ToStorageString(),
+                out ScientificValue restored), Is.True);
+            Assert.That(restored, Is.EqualTo(value));
+            Assert.Throws<OverflowException>(() => ScientificValue.Create(mantissa, invalidExponent));
+        }
+
         [TestCase(1.0)]
         [TestCase(-1.0)]
         public void CreatePreservesSmallestNonzeroDouble(double sign)
@@ -79,6 +110,22 @@ namespace CosmicOre.Tests
             Assert.That(value.Mantissa, Is.EqualTo(sign * 1.7976931348623157).Within(2e-12));
             Assert.That(value.Exponent, Is.EqualTo(308));
             Assert.That(value.CompareTo(ScientificValue.Create(0)), Is.EqualTo((int)sign));
+        }
+
+        [TestCase(double.Epsilon, long.MinValue + 324, long.MinValue + 323, 4.9406564584124654, long.MinValue)]
+        [TestCase(-double.Epsilon, long.MinValue + 324, long.MinValue + 323, -4.9406564584124654, long.MinValue)]
+        [TestCase(double.MaxValue, long.MaxValue - 308, long.MaxValue - 307, 1.7976931348623157, long.MaxValue)]
+        public void ExtremeDoubleNormalizationRespectsExponentLimits(
+            double mantissa, long validExponent, long invalidExponent, double expectedMantissa, long expectedExponent)
+        {
+            ScientificValue value = ScientificValue.Create(mantissa, validExponent);
+
+            Assert.That(value.Mantissa, Is.EqualTo(expectedMantissa).Within(Math.Abs(expectedMantissa) * 1e-12));
+            Assert.That(value.Exponent, Is.EqualTo(expectedExponent));
+            Assert.That(ScientificValue.TryParseStorageString(value.ToStorageString(),
+                out ScientificValue restored), Is.True);
+            Assert.That(restored, Is.EqualTo(value));
+            Assert.Throws<OverflowException>(() => ScientificValue.Create(mantissa, invalidExponent));
         }
 
         [Test]
@@ -116,6 +163,23 @@ namespace CosmicOre.Tests
             Assert.That(restoredSmall.CompareTo(restoredLarge), Is.EqualTo(-expectedOrder));
             Assert.That(restoredSmall.CompareTo(ScientificValue.Create(0)), Is.EqualTo(expectedOrder));
             Assert.That(restoredLarge.CompareTo(ScientificValue.Create(0)), Is.EqualTo(expectedOrder));
+        }
+
+        [TestCase(long.MinValue)]
+        [TestCase(100000000L)]
+        [TestCase(long.MaxValue - 1)]
+        public void CompareOrdersAdjacentExponentsForBothSigns(long lowerExponent)
+        {
+            ScientificValue positiveLower = ScientificValue.Create(9, lowerExponent);
+            ScientificValue positiveHigher = ScientificValue.Create(1, lowerExponent + 1);
+            ScientificValue negativeLower = ScientificValue.Create(-9, lowerExponent);
+            ScientificValue negativeHigher = ScientificValue.Create(-1, lowerExponent + 1);
+
+            Assert.That(positiveLower.CompareTo(positiveHigher), Is.LessThan(0));
+            Assert.That(positiveHigher.CompareTo(positiveLower), Is.GreaterThan(0));
+            Assert.That(negativeLower.CompareTo(negativeHigher), Is.GreaterThan(0));
+            Assert.That(negativeHigher.CompareTo(negativeLower), Is.LessThan(0));
+            Assert.That(negativeHigher.CompareTo(positiveHigher), Is.LessThan(0));
         }
 
         [Test]
@@ -175,6 +239,31 @@ namespace CosmicOre.Tests
             Assert.That(restoredAbove.CompareTo(restoredBoundary), Is.GreaterThan(0));
         }
 
+        [TestCase(long.MinValue)]
+        [TestCase(100000000L)]
+        [TestCase(long.MaxValue)]
+        public void CompareOrdersSignedMantissasAtSameExponent(long exponent)
+        {
+            ScientificValue[] ordered =
+            {
+                ScientificValue.Create(-9, exponent),
+                ScientificValue.Create(-1, exponent),
+                ScientificValue.Create(0),
+                ScientificValue.Create(1, exponent),
+                ScientificValue.Create(9, exponent)
+            };
+
+            for (int i = 0; i < ordered.Length; i++)
+            {
+                Assert.That(ordered[i].CompareTo(ordered[i]), Is.Zero);
+                for (int j = i + 1; j < ordered.Length; j++)
+                {
+                    Assert.That(ordered[i].CompareTo(ordered[j]), Is.LessThan(0));
+                    Assert.That(ordered[j].CompareTo(ordered[i]), Is.GreaterThan(0));
+                }
+            }
+        }
+
         [Test]
         public void EqualityAndHashCodeAgreeForEquivalentValuesAndZero()
         {
@@ -200,6 +289,30 @@ namespace CosmicOre.Tests
             Assert.That(first.Equals(second), Is.False);
             Assert.That(first == second, Is.False);
             Assert.That(first != second, Is.True);
+        }
+
+        [TestCase(long.MinValue)]
+        [TestCase(100000000L)]
+        [TestCase(long.MaxValue)]
+        public void AdjacentStoredMantissasRemainDistinctDictionaryKeys(long exponent)
+        {
+            ScientificValue first = ScientificValue.Create(1, exponent);
+            ScientificValue second = ScientificValue.Create(1.0000000000000002, exponent);
+            var values = new System.Collections.Generic.Dictionary<ScientificValue, string>
+            {
+                [first] = "first",
+                [second] = "second"
+            };
+
+            Assert.That(first.CompareTo(second), Is.LessThan(0));
+            Assert.That(first, Is.Not.EqualTo(second));
+            Assert.That(values.Count, Is.EqualTo(2));
+            Assert.That(ScientificValue.TryParseStorageString(first.ToStorageString(),
+                out ScientificValue restoredFirst), Is.True);
+            Assert.That(ScientificValue.TryParseStorageString(second.ToStorageString(),
+                out ScientificValue restoredSecond), Is.True);
+            Assert.That(values[restoredFirst], Is.EqualTo("first"));
+            Assert.That(values[restoredSecond], Is.EqualTo("second"));
         }
 
         [TestCase(0L)]
@@ -272,6 +385,22 @@ namespace CosmicOre.Tests
             Assert.That(parsed.Mantissa, Is.EqualTo(mantissa));
             Assert.That(parsed.Exponent, Is.EqualTo(truncatedExponent));
             Assert.That(parsed, Is.Not.EqualTo(original));
+        }
+
+        [TestCase(100000000L, 10000000L)]
+        [TestCase(long.MaxValue, 922337203685477580L)]
+        [TestCase(long.MinValue, -922337203685477580L)]
+        public void TruncatedExtremeExponentCanRemainValidButChangeMagnitude(long exponent, long truncatedExponent)
+        {
+            ScientificValue original = ScientificValue.Create(1, exponent);
+            string complete = original.ToStorageString();
+            string truncated = complete.Substring(0, complete.Length - 1);
+
+            Assert.That(ScientificValue.TryParseStorageString(truncated, out ScientificValue parsed), Is.True);
+            Assert.That(parsed.Mantissa, Is.EqualTo(1));
+            Assert.That(parsed.Exponent, Is.EqualTo(truncatedExponent));
+            Assert.That(parsed, Is.Not.EqualTo(original));
+            Assert.That(parsed.CompareTo(original), Is.EqualTo(exponent > 0 ? -1 : 1));
         }
 
         [TestCase("sv1|3FF9000000000000|0", 1.5625, 0L)]
@@ -417,6 +546,31 @@ namespace CosmicOre.Tests
             }
         }
 
+        [TestCase(-1000L)]
+        [TestCase(long.MinValue)]
+        [TestCase(long.MaxValue)]
+        public void StorageStringIgnoresCustomCultureSignsAtLargeExponents(long exponent)
+        {
+            CultureInfo originalCulture = CultureInfo.CurrentCulture;
+            try
+            {
+                CultureInfo customCulture = (CultureInfo)CultureInfo.InvariantCulture.Clone();
+                customCulture.NumberFormat.NegativeSign = "~";
+                CultureInfo.CurrentCulture = customCulture;
+                ScientificValue value = ScientificValue.Create(-1.5, exponent);
+                string expected = "sv1|BFF8000000000000|" + exponent.ToString(CultureInfo.InvariantCulture);
+
+                Assert.That(value.ToStorageString(), Is.EqualTo(expected));
+                Assert.That(ScientificValue.TryParseStorageString(expected, out ScientificValue restored), Is.True);
+                Assert.That(restored, Is.EqualTo(value));
+                Assert.That(ScientificValue.TryParseStorageString("sv1|BFF8000000000000|~1", out _), Is.False);
+            }
+            finally
+            {
+                CultureInfo.CurrentCulture = originalCulture;
+            }
+        }
+
         [TestCase(null)]
         [TestCase("")]
         [TestCase("sv2|3FF8000000000000|0")]
@@ -461,6 +615,24 @@ namespace CosmicOre.Tests
 
             Assert.That(ScientificValue.TryParseStorageString(validText, out parsed), Is.True);
             Assert.That(parsed, Is.EqualTo(original));
+        }
+
+        [TestCase("0")]
+        [TestCase("1")]
+        [TestCase("-1")]
+        public void StorageStringRejectsOverlongExponentEvenWithLeadingZeros(string exponent)
+        {
+            ScientificValue original = ScientificValue.Create(1.5);
+            Assert.That(ScientificValue.TryParseStorageString(original.ToStorageString(),
+                out ScientificValue parsed), Is.True);
+            Assert.That(parsed, Is.EqualTo(original));
+
+            string sign = exponent.StartsWith("-") ? "-" : "";
+            string digits = exponent.TrimStart('-');
+            string overlong = "sv1|3FF8000000000000|" + sign + new string('0', 50) + digits;
+            Assert.That(ScientificValue.TryParseStorageString(overlong, out parsed), Is.False);
+            Assert.That(BitConverter.DoubleToInt64Bits(parsed.Mantissa), Is.EqualTo(0L));
+            Assert.That(parsed.Exponent, Is.Zero);
         }
 
         [TestCase(double.NaN)]
@@ -556,6 +728,44 @@ namespace CosmicOre.Tests
             Assert.That(product.Exponent, Is.EqualTo(long.MinValue));
         }
 
+        [TestCase(1.0, 1.0)]
+        [TestCase(-1.0, 1.0)]
+        [TestCase(1.0, -1.0)]
+        public void MultiplicationNormalizationKeepsMinimumExponentResultRepresentable(double leftSign, double rightSign)
+        {
+            ScientificValue left = ScientificValue.Create(leftSign * 2, long.MinValue);
+            ScientificValue right = ScientificValue.Create(rightSign * 5, -1);
+            ScientificValue product = ScientificValue.Multiply(left, right);
+
+            Assert.That(product.Mantissa, Is.EqualTo(leftSign * rightSign));
+            Assert.That(product.Exponent, Is.EqualTo(long.MinValue));
+            Assert.That(ScientificValue.Multiply(right, left), Is.EqualTo(product));
+            Assert.That(ScientificValue.TryParseStorageString(product.ToStorageString(),
+                out ScientificValue restored), Is.True);
+            Assert.That(restored, Is.EqualTo(product));
+            Assert.That(ScientificValue.Divide(restored, right), Is.EqualTo(left));
+            Assert.Throws<OverflowException>(() => ScientificValue.Multiply(
+                left, ScientificValue.Create(rightSign * 4, -1)));
+        }
+
+        [TestCase(1.0000000000000002, long.MinValue)]
+        [TestCase(-9.999999999999998, 100000000L)]
+        [TestCase(9.999999999999998, long.MaxValue)]
+        public void MultiplicationAndDivisionBySignedOnePreserveExactStoredValue(double mantissa, long exponent)
+        {
+            ScientificValue value = ScientificValue.Create(mantissa, exponent);
+            ScientificValue opposite = ScientificValue.Create(-mantissa, exponent);
+            ScientificValue one = ScientificValue.Create(1);
+            ScientificValue minusOne = ScientificValue.Create(-1);
+
+            Assert.That(ScientificValue.Multiply(value, one), Is.EqualTo(value));
+            Assert.That(ScientificValue.Divide(value, one), Is.EqualTo(value));
+            Assert.That(ScientificValue.Multiply(value, minusOne), Is.EqualTo(opposite));
+            Assert.That(ScientificValue.Divide(value, minusOne), Is.EqualTo(opposite));
+            Assert.That(ScientificValue.Multiply(opposite, minusOne).ToStorageString(), Is.EqualTo(value.ToStorageString()));
+            Assert.That(ScientificValue.Divide(opposite, minusOne).ToStorageString(), Is.EqualTo(value.ToStorageString()));
+        }
+
         [Test]
         public void MultiplyRejectsResultsOutsideExponentRange()
         {
@@ -564,6 +774,51 @@ namespace CosmicOre.Tests
 
             Assert.Throws<OverflowException>(() => ScientificValue.Multiply(largest, ScientificValue.Create(2)));
             Assert.Throws<OverflowException>(() => ScientificValue.Multiply(smallest, ScientificValue.Create(1, -1)));
+        }
+
+        [TestCase(2.0, long.MinValue, 5.0, -1L, 1.0, long.MinValue)]
+        [TestCase(-2.0, long.MinValue, 5.0, -1L, -1.0, long.MinValue)]
+        [TestCase(4.0, long.MaxValue, 2.0, 0L, 8.0, long.MaxValue)]
+        public void MultiplyNearExponentLimitsReturnsRepresentableResult(double leftMantissa, long leftExponent,
+            double rightMantissa, long rightExponent, double expectedMantissa, long expectedExponent)
+        {
+            ScientificValue left = ScientificValue.Create(leftMantissa, leftExponent);
+            ScientificValue right = ScientificValue.Create(rightMantissa, rightExponent);
+            ScientificValue product = ScientificValue.Multiply(left, right);
+
+            Assert.That(product.Mantissa, Is.EqualTo(expectedMantissa));
+            Assert.That(product.Exponent, Is.EqualTo(expectedExponent));
+            Assert.That(ScientificValue.Multiply(right, left), Is.EqualTo(product));
+            Assert.That(ScientificValue.TryParseStorageString(product.ToStorageString(),
+                out ScientificValue restored), Is.True);
+            Assert.That(restored, Is.EqualTo(product));
+        }
+
+        [TestCase(2.0, long.MinValue, 4.0, -1L)]
+        [TestCase(5.0, long.MaxValue, 2.0, 0L)]
+        public void MultiplyNearExponentLimitsRejectsUnrepresentableResult(double leftMantissa, long leftExponent,
+            double rightMantissa, long rightExponent)
+        {
+            ScientificValue left = ScientificValue.Create(leftMantissa, leftExponent);
+            ScientificValue right = ScientificValue.Create(rightMantissa, rightExponent);
+
+            Assert.Throws<OverflowException>(() => ScientificValue.Multiply(left, right));
+            Assert.Throws<OverflowException>(() => ScientificValue.Multiply(right, left));
+        }
+
+        [TestCase(1.0, long.MaxValue)]
+        [TestCase(-1.0, long.MaxValue)]
+        [TestCase(1.0, long.MinValue)]
+        public void MultiplyMatchingExponentLimitsFailsWithoutWrapping(double sign, long exponent)
+        {
+            ScientificValue left = ScientificValue.Create(sign * 9, exponent);
+            ScientificValue right = ScientificValue.Create(9, exponent);
+
+            Assert.Throws<OverflowException>(() => ScientificValue.Multiply(left, right));
+            Assert.Throws<OverflowException>(() => ScientificValue.Multiply(right, left));
+            Assert.That(left.Mantissa, Is.EqualTo(sign * 9));
+            Assert.That(left.Exponent, Is.EqualTo(exponent));
+            Assert.That(right.Exponent, Is.EqualTo(exponent));
         }
 
         [TestCase(6.0, 0L, 2.0, 0L, 3.0, 0L)]
@@ -581,6 +836,57 @@ namespace CosmicOre.Tests
 
             Assert.That(quotient.Mantissa, Is.EqualTo(expectedMantissa).Within(Math.Abs(expectedMantissa) * 1e-12));
             Assert.That(quotient.Exponent, Is.EqualTo(expectedExponent));
+        }
+
+        [TestCase(1.0)]
+        [TestCase(-1.0)]
+        public void TinyValuesProduceOrdinaryRatioAfterStorageRoundTrip(double sign)
+        {
+            ScientificValue amount = ScientificValue.Create(sign * 2.5, -1000);
+            ScientificValue target = ScientificValue.Create(4, -1000);
+
+            Assert.That(ScientificValue.TryParseStorageString(amount.ToStorageString(),
+                out ScientificValue restoredAmount), Is.True);
+            Assert.That(ScientificValue.TryParseStorageString(target.ToStorageString(),
+                out ScientificValue restoredTarget), Is.True);
+            Assert.That(restoredAmount, Is.EqualTo(amount));
+            Assert.That(restoredTarget, Is.EqualTo(target));
+
+            ScientificValue ratio = ScientificValue.Divide(restoredAmount, restoredTarget);
+            Assert.That(ratio.Mantissa, Is.EqualTo(sign * 6.25).Within(6.25e-12));
+            Assert.That(ratio.Exponent, Is.EqualTo(-1));
+        }
+
+        [TestCase(long.MinValue)]
+        [TestCase(long.MaxValue)]
+        public void RatioAtMatchingExponentLimitsCanRecoverDividend(long exponent)
+        {
+            ScientificValue dividend = ScientificValue.Create(1.5, exponent);
+            ScientificValue divisor = ScientificValue.Create(4, exponent);
+
+            ScientificValue ratio = ScientificValue.Divide(dividend, divisor);
+            Assert.That(ratio.Mantissa, Is.EqualTo(3.75).Within(3.75e-12));
+            Assert.That(ratio.Exponent, Is.EqualTo(-1));
+
+            ScientificValue recovered = ScientificValue.Multiply(ratio, divisor);
+            Assert.That(recovered.Mantissa, Is.EqualTo(1.5).Within(1.5e-12));
+            Assert.That(recovered.Exponent, Is.EqualTo(exponent));
+        }
+
+        [TestCase(1.0, 1.0)]
+        [TestCase(-1.0, 1.0)]
+        [TestCase(1.0, -1.0)]
+        public void DivideOppositeExponentLimitsRejectsBothOutOfRangeRatios(double largeSign, double tinySign)
+        {
+            ScientificValue large = ScientificValue.Create(largeSign, long.MaxValue);
+            ScientificValue tiny = ScientificValue.Create(tinySign, long.MinValue);
+
+            Assert.Throws<OverflowException>(() => ScientificValue.Divide(large, tiny));
+            Assert.Throws<OverflowException>(() => ScientificValue.Divide(tiny, large));
+            Assert.That(large.Mantissa, Is.EqualTo(largeSign));
+            Assert.That(large.Exponent, Is.EqualTo(long.MaxValue));
+            Assert.That(tiny.Mantissa, Is.EqualTo(tinySign));
+            Assert.That(tiny.Exponent, Is.EqualTo(long.MinValue));
         }
 
         [Test]
@@ -627,6 +933,25 @@ namespace CosmicOre.Tests
             Assert.That(quotient.Exponent, Is.EqualTo(long.MaxValue));
         }
 
+        [TestCase(1.0, 1.0)]
+        [TestCase(-1.0, 1.0)]
+        [TestCase(1.0, -1.0)]
+        public void DivisionNormalizationKeepsMaximumExponentResultRepresentable(double dividendSign, double divisorSign)
+        {
+            ScientificValue dividend = ScientificValue.Create(dividendSign, long.MaxValue);
+            ScientificValue divisor = ScientificValue.Create(divisorSign * 4, -1);
+            ScientificValue quotient = ScientificValue.Divide(dividend, divisor);
+
+            Assert.That(quotient.Mantissa, Is.EqualTo(dividendSign * divisorSign * 2.5));
+            Assert.That(quotient.Exponent, Is.EqualTo(long.MaxValue));
+            Assert.That(ScientificValue.TryParseStorageString(quotient.ToStorageString(),
+                out ScientificValue restored), Is.True);
+            Assert.That(restored, Is.EqualTo(quotient));
+            Assert.That(ScientificValue.Multiply(restored, divisor), Is.EqualTo(dividend));
+            Assert.Throws<OverflowException>(() => ScientificValue.Divide(
+                dividend, ScientificValue.Create(divisorSign, -1)));
+        }
+
         [Test]
         public void DivideRejectsResultsOutsideExponentRange()
         {
@@ -635,6 +960,49 @@ namespace CosmicOre.Tests
 
             Assert.Throws<OverflowException>(() => ScientificValue.Divide(largest, ScientificValue.Create(1, -1)));
             Assert.Throws<OverflowException>(() => ScientificValue.Divide(smallest, ScientificValue.Create(2)));
+        }
+
+        [TestCase(-1.0, long.MaxValue, 2.0, -1L, -5.0, long.MaxValue)]
+        [TestCase(2.0, long.MinValue, 2.0, 0L, 1.0, long.MinValue)]
+        [TestCase(4.0, long.MaxValue, -2.0, 0L, -2.0, long.MaxValue)]
+        public void DivideNearExponentLimitsReturnsRepresentableResult(double dividendMantissa, long dividendExponent,
+            double divisorMantissa, long divisorExponent, double expectedMantissa, long expectedExponent)
+        {
+            ScientificValue dividend = ScientificValue.Create(dividendMantissa, dividendExponent);
+            ScientificValue divisor = ScientificValue.Create(divisorMantissa, divisorExponent);
+            ScientificValue quotient = ScientificValue.Divide(dividend, divisor);
+
+            Assert.That(quotient.Mantissa, Is.EqualTo(expectedMantissa));
+            Assert.That(quotient.Exponent, Is.EqualTo(expectedExponent));
+            Assert.That(ScientificValue.TryParseStorageString(quotient.ToStorageString(),
+                out ScientificValue restored), Is.True);
+            Assert.That(restored, Is.EqualTo(quotient));
+        }
+
+        [TestCase(2.0, long.MaxValue, 2.0, -1L)]
+        [TestCase(1.0, long.MinValue, -2.0, 0L)]
+        [TestCase(-2.0, long.MaxValue, 2.0, -1L)]
+        public void DivideNearExponentLimitsRejectsUnrepresentableResult(double dividendMantissa, long dividendExponent,
+            double divisorMantissa, long divisorExponent)
+        {
+            ScientificValue dividend = ScientificValue.Create(dividendMantissa, dividendExponent);
+            ScientificValue divisor = ScientificValue.Create(divisorMantissa, divisorExponent);
+
+            Assert.Throws<OverflowException>(() => ScientificValue.Divide(dividend, divisor));
+        }
+
+        [TestCase(long.MaxValue, 1L)]
+        [TestCase(long.MinValue, -1L)]
+        public void NegativeResultsBeyondExponentLimitsFailExplicitly(long boundaryExponent, long outwardStep)
+        {
+            ScientificValue boundary = ScientificValue.Create(-1, boundaryExponent);
+            ScientificValue outwardMultiplier = ScientificValue.Create(1, outwardStep);
+            ScientificValue outwardDivisor = ScientificValue.Create(1, -outwardStep);
+
+            Assert.Throws<OverflowException>(() => ScientificValue.Multiply(boundary, outwardMultiplier));
+            Assert.Throws<OverflowException>(() => ScientificValue.Divide(boundary, outwardDivisor));
+            Assert.That(boundary.Mantissa, Is.EqualTo(-1));
+            Assert.That(boundary.Exponent, Is.EqualTo(boundaryExponent));
         }
 
         [TestCase(100.0, 0L, 25.0, 0L, 1.25, 2L)]
@@ -677,6 +1045,62 @@ namespace CosmicOre.Tests
             Assert.That(remaining.CompareTo(cost), Is.GreaterThan(0));
         }
 
+        [TestCase(0L)]
+        [TestCase(-1000L)]
+        [TestCase(100000000L)]
+        public void BasicArithmeticMatchesIndependentDecimalExpectations(long scale)
+        {
+            decimal leftCoefficient = 1.25m;
+            decimal rightCoefficient = 0.75m;
+            ScientificValue left = ScientificValue.Create((double)leftCoefficient, scale);
+            ScientificValue right = ScientificValue.Create((double)rightCoefficient, scale);
+            ScientificValue[] actual =
+            {
+                ScientificValue.Add(left, right),
+                ScientificValue.Subtract(left, right),
+                ScientificValue.Multiply(left, right),
+                ScientificValue.Divide(left, right)
+            };
+            double[] expectedMantissas =
+            {
+                (double)(leftCoefficient + rightCoefficient),
+                (double)((leftCoefficient - rightCoefficient) * 10m),
+                (double)((leftCoefficient * rightCoefficient) * 10m),
+                (double)(leftCoefficient / rightCoefficient)
+            };
+            long[] expectedExponents = { scale, scale - 1, 2 * scale - 1, 0 };
+
+            for (int i = 0; i < actual.Length; i++)
+            {
+                Assert.That(actual[i].Mantissa, Is.EqualTo(expectedMantissas[i])
+                    .Within(Math.Abs(expectedMantissas[i]) * 1e-12), "Operation index: " + i);
+                Assert.That(actual[i].Exponent, Is.EqualTo(expectedExponents[i]), "Operation index: " + i);
+            }
+        }
+
+        [TestCase(0L)]
+        [TestCase(-1000L)]
+        [TestCase(100000000L)]
+        public void NearCancellationMatchesIndependentDecimalExpectation(long scale)
+        {
+            decimal largerCoefficient = 1.2501m;
+            decimal smallerCoefficient = 1.25m;
+            double expectedResidual = (double)(largerCoefficient - smallerCoefficient);
+            ScientificValue larger = ScientificValue.Create((double)largerCoefficient, scale);
+            ScientificValue smaller = ScientificValue.Create((double)smallerCoefficient, scale);
+            ScientificValue positive = ScientificValue.Subtract(larger, smaller);
+            ScientificValue negative = ScientificValue.Subtract(smaller, larger);
+
+            Assert.That(positive.Exponent, Is.InRange(scale - 5, scale - 4));
+            Assert.That(negative.Exponent, Is.InRange(scale - 5, scale - 4));
+            double positiveResidual = positive.Mantissa * Math.Pow(10, positive.Exponent - scale);
+            double negativeResidual = negative.Mantissa * Math.Pow(10, negative.Exponent - scale);
+            Assert.That(positiveResidual, Is.EqualTo(expectedResidual).Within(expectedResidual * 1e-10));
+            Assert.That(negativeResidual, Is.EqualTo(-expectedResidual).Within(expectedResidual * 1e-10));
+            Assert.That(positive.CompareTo(ScientificValue.Create(0)), Is.GreaterThan(0));
+            Assert.That(negative.CompareTo(ScientificValue.Create(0)), Is.LessThan(0));
+        }
+
         [Test]
         public void AddOppositesReturnsCanonicalZero()
         {
@@ -699,6 +1123,39 @@ namespace CosmicOre.Tests
             Assert.That(withZero.Exponent, Is.EqualTo(long.MaxValue));
             Assert.That(withTiny.Mantissa, Is.EqualTo(2));
             Assert.That(withTiny.Exponent, Is.EqualTo(long.MaxValue));
+        }
+
+        [TestCase(0L)]
+        [TestCase(100000000L)]
+        public void SmallNegativeAddendAtExponentGapBoundary(long scale)
+        {
+            ScientificValue large = ScientificValue.Create(1, scale);
+            ScientificValue atGap17 = ScientificValue.Create(-9, scale - 17);
+            ScientificValue atGap18 = ScientificValue.Create(-9, scale - 18);
+            ScientificValue expectedAtGap17 = ScientificValue.Create(0.9999999999999999, scale);
+
+            Assert.That(ScientificValue.Add(large, atGap17), Is.EqualTo(expectedAtGap17));
+            Assert.That(ScientificValue.Add(atGap17, large), Is.EqualTo(expectedAtGap17));
+            Assert.That(ScientificValue.Add(large, atGap18), Is.EqualTo(large));
+            Assert.That(ScientificValue.Add(atGap18, large), Is.EqualTo(large));
+        }
+
+        [TestCase(0L)]
+        [TestCase(-1000L)]
+        [TestCase(100000000L)]
+        public void SmallPositiveAddendAtExponentGapBoundary(long scale)
+        {
+            ScientificValue large = ScientificValue.Create(-1, scale);
+            ScientificValue atGap17 = ScientificValue.Create(9, scale - 17);
+            ScientificValue atGap18 = ScientificValue.Create(9, scale - 18);
+            ScientificValue expectedAtGap17 = ScientificValue.Create(-0.9999999999999999, scale);
+
+            ScientificValue sum = ScientificValue.Add(large, atGap17);
+            Assert.That(sum, Is.EqualTo(expectedAtGap17));
+            Assert.That(sum.CompareTo(large), Is.GreaterThan(0));
+            Assert.That(ScientificValue.Add(atGap17, large), Is.EqualTo(expectedAtGap17));
+            Assert.That(ScientificValue.Add(large, atGap18), Is.EqualTo(large));
+            Assert.That(ScientificValue.Add(atGap18, large), Is.EqualTo(large));
         }
 
         [TestCase(0L)]
@@ -841,6 +1298,77 @@ namespace CosmicOre.Tests
                 ScientificValue.Create(2, long.MinValue), ScientificValue.Create(-1.5, long.MinValue)));
         }
 
+        [TestCase(1.0)]
+        [TestCase(-1.0)]
+        public void AdditionAtMaximumExponentDistinguishesValidResultFromOverflow(double sign)
+        {
+            ScientificValue nine = ScientificValue.Create(sign * 9, long.MaxValue);
+            ScientificValue half = ScientificValue.Create(sign * 5, long.MaxValue - 1);
+            ScientificValue one = ScientificValue.Create(sign, long.MaxValue);
+
+            ScientificValue valid = ScientificValue.Add(nine, half);
+            Assert.That(valid.Mantissa, Is.EqualTo(sign * 9.5).Within(9.5e-12));
+            Assert.That(valid.Exponent, Is.EqualTo(long.MaxValue));
+            Assert.Throws<OverflowException>(() => ScientificValue.Add(nine, one));
+            Assert.That(nine.Mantissa, Is.EqualTo(sign * 9));
+            Assert.That(nine.Exponent, Is.EqualTo(long.MaxValue));
+        }
+
+        [TestCase(0L)]
+        [TestCase(100000000L)]
+        public void AdditionRoundsAcrossPowerOfTen(long exponent)
+        {
+            ScientificValue positive = ScientificValue.Create(9.999999999999998, exponent);
+            ScientificValue negative = ScientificValue.Create(-9.999999999999998, exponent);
+            ScientificValue increment = ScientificValue.Create(1, exponent - 15);
+            ScientificValue decrement = ScientificValue.Create(-1, exponent - 15);
+
+            Assert.That(ScientificValue.Add(positive, increment), Is.EqualTo(ScientificValue.Create(1, exponent + 1)));
+            Assert.That(ScientificValue.Add(negative, decrement), Is.EqualTo(ScientificValue.Create(-1, exponent + 1)));
+        }
+
+        [Test]
+        public void AdditionRoundingAcrossMaximumExponentFailsExplicitly()
+        {
+            ScientificValue positive = ScientificValue.Create(9.999999999999998, long.MaxValue);
+            ScientificValue negative = ScientificValue.Create(-9.999999999999998, long.MaxValue);
+            ScientificValue increment = ScientificValue.Create(1, long.MaxValue - 15);
+            ScientificValue decrement = ScientificValue.Create(-1, long.MaxValue - 15);
+
+            Assert.Throws<OverflowException>(() => ScientificValue.Add(positive, increment));
+            Assert.Throws<OverflowException>(() => ScientificValue.Add(negative, decrement));
+        }
+
+        [TestCase(1.0)]
+        [TestCase(-1.0)]
+        public void CancellationAtMinimumExponentDistinguishesZeroFromUnderflow(double sign)
+        {
+            ScientificValue unit = ScientificValue.Create(sign, long.MinValue);
+            ScientificValue doubleUnit = ScientificValue.Create(sign * 2, long.MinValue);
+            ScientificValue oneAndHalf = ScientificValue.Create(sign * 1.5, long.MinValue);
+
+            ScientificValue boundary = ScientificValue.Subtract(doubleUnit, unit);
+            Assert.That(boundary, Is.EqualTo(unit));
+            ScientificValue zero = ScientificValue.Subtract(unit, unit);
+            Assert.That(BitConverter.DoubleToInt64Bits(zero.Mantissa), Is.EqualTo(0L));
+            Assert.That(zero.Exponent, Is.Zero);
+            Assert.Throws<OverflowException>(() => ScientificValue.Subtract(oneAndHalf, unit));
+        }
+
+        [TestCase(1.0)]
+        [TestCase(-1.0)]
+        public void MixedExponentCancellationAtMinimumExponentChecksRange(double sign)
+        {
+            ScientificValue higher = ScientificValue.Create(sign, long.MinValue + 1);
+            ScientificValue eight = ScientificValue.Create(sign * 8, long.MinValue);
+            ScientificValue nineAndHalf = ScientificValue.Create(sign * 9.5, long.MinValue);
+
+            ScientificValue difference = ScientificValue.Subtract(higher, eight);
+            Assert.That(difference.Mantissa, Is.EqualTo(sign * 2).Within(2e-12));
+            Assert.That(difference.Exponent, Is.EqualTo(long.MinValue));
+            Assert.Throws<OverflowException>(() => ScientificValue.Subtract(higher, nineAndHalf));
+        }
+
         [TestCase(125.0, 0L, 80.0, 0L, 4.5, 1L)]
         [TestCase(2.0, 0L, 5.0, 0L, -3.0, 0L)]
         [TestCase(-2.0, 0L, 5.0, 0L, -7.0, 0L)]
@@ -910,6 +1438,21 @@ namespace CosmicOre.Tests
             Assert.That(unchanged.CompareTo(value), Is.Zero);
             Assert.That(negative.Mantissa, Is.EqualTo(-2));
             Assert.That(negative.Exponent, Is.EqualTo(100000000));
+        }
+
+        [TestCase(1.0, 1.0)]
+        [TestCase(1.0, -1.0)]
+        [TestCase(-1.0, 1.0)]
+        public void SubtractOppositeExponentLimitsRoundsAwaySmallerOperand(double largeSign, double tinySign)
+        {
+            ScientificValue large = ScientificValue.Create(largeSign * 2, long.MaxValue);
+            ScientificValue tiny = ScientificValue.Create(tinySign, long.MinValue);
+            ScientificValue negatedLarge = ScientificValue.Create(-largeSign * 2, long.MaxValue);
+
+            Assert.That(ScientificValue.Subtract(large, tiny), Is.EqualTo(large));
+            Assert.That(ScientificValue.Subtract(tiny, large), Is.EqualTo(negatedLarge));
+            Assert.That(large.Mantissa, Is.EqualTo(largeSign * 2));
+            Assert.That(tiny.Mantissa, Is.EqualTo(tinySign));
         }
 
         [Test]
@@ -1130,6 +1673,27 @@ namespace CosmicOre.Tests
             Assert.That(restored, Is.EqualTo(uninterrupted));
             Assert.That(restored.Mantissa, Is.EqualTo(1.1743134507002885).Within(1.1743134507002885e-12));
             Assert.That(restored.Exponent, Is.EqualTo(scale + 8));
+        }
+
+        [TestCase(0L)]
+        [TestCase(-1000L)]
+        [TestCase(100000000L)]
+        public void RepeatedReductionsProduceExpectedValues(long scale)
+        {
+            ScientificValue initial = ScientificValue.Create(100, scale);
+            ScientificValue factor = ScientificValue.Create(0.75);
+            ScientificValue first = ScientificValue.Multiply(initial, factor);
+            ScientificValue second = ScientificValue.Multiply(first, factor);
+
+            Assert.That(first.Mantissa, Is.EqualTo(7.5).Within(7.5e-12));
+            Assert.That(first.Exponent, Is.EqualTo(scale + 1));
+            Assert.That(second.Mantissa, Is.EqualTo(5.625).Within(5.625e-12));
+            Assert.That(second.Exponent, Is.EqualTo(scale + 1));
+            Assert.That(first.CompareTo(initial), Is.LessThan(0));
+            Assert.That(second.CompareTo(first), Is.LessThan(0));
+            Assert.That(ScientificValue.TryParseStorageString(second.ToStorageString(),
+                out ScientificValue restored), Is.True);
+            Assert.That(restored, Is.EqualTo(second));
         }
 
         [Test]
