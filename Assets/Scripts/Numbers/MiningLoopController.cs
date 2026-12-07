@@ -5,7 +5,7 @@ namespace CosmicOre.Numbers
 {
     /// <summary>
     /// Thin Unity MonoBehaviour bridge for the Phase 3 Local Orbit mining loop.
-    /// Owns the CosmicOreSession, ticks passive DPS and boss timers in Update(),
+    /// Owns the CosmicOreSession, ticks passive DPS, active skills, and boss timers in Update(),
     /// and exposes Inspector-friendly methods for UI Buttons and clickable ore objects.
     /// </summary>
     public class MiningLoopController : MonoBehaviour
@@ -19,6 +19,7 @@ namespace CosmicOre.Numbers
         public CurrencyWallet Wallet => Session?.Wallet;
         public MiningLoopState Mining => Session?.Mining;
         public PickaxeUpgradeModel Pickaxes => Session?.Pickaxes;
+        public ActiveSkillModel Skills => Session?.Skills;
 
         public BulkBuyMode ActiveBulkBuyMode
         {
@@ -49,7 +50,9 @@ namespace CosmicOre.Numbers
         private void Update()
         {
             if (Session == null) return;
-            Session.Mining.Tick(Time.deltaTime);
+            float dt = Time.deltaTime;
+            Session.TickSkills(dt);
+            Session.Mining.Tick(dt);
         }
 
         /// <summary>
@@ -61,6 +64,20 @@ namespace CosmicOre.Numbers
             if (Session == null) return;
             Session.Mining.ProcessClick();
         }
+
+        /// <summary>
+        /// Attempts to activate an active skill by ID.
+        /// </summary>
+        public bool ActivateSkill(ActiveSkillId id)
+        {
+            if (Session == null) return false;
+            return Session.TryActivateSkill(id);
+        }
+
+        public void OnActivatePowerStrike() => ActivateSkill(ActiveSkillId.PowerStrike);
+        public void OnActivateCriticalSurge() => ActivateSkill(ActiveSkillId.CriticalSurge);
+        public void OnActivateOverdrive() => ActivateSkill(ActiveSkillId.Overdrive);
+        public void OnActivateGoldRush() => ActivateSkill(ActiveSkillId.GoldRush);
 
         /// <summary>
         /// Convenience method for a single-button First Playable Slice upgrade card (Pickaxe #0: Stardust Pick).
@@ -131,11 +148,12 @@ namespace CosmicOre.Numbers
         }
 
         /// <summary>
-        /// Resets pickaxe levels and floor progress for Awakening while preserving Pickaxe Mastery.
+        /// Resets pickaxe levels, active skill timers, and floor progress for Awakening while preserving Pickaxe Mastery.
         /// </summary>
         public void TriggerAwakeningReset()
         {
             if (Session == null) return;
+            Session.Skills?.ResetAll();
             Session.Pickaxes.ResetAllForAwakening();
             Session.SyncStatsFromPickaxes();
             Session.Mining.SetFloor(1);
