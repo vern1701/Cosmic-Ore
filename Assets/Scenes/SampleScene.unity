@@ -833,6 +833,7 @@ RectTransform:
   - {fileID: 1391263155}
   - {fileID: 364545668}
   - {fileID: 1852253978}
+  - {fileID: 1066466264}
   m_Father: {fileID: 1891080327}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.48, y: 0}
@@ -3145,6 +3146,62 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &1066466263
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1066466264}
+  - component: {fileID: 1066466265}
+  m_Layer: 0
+  m_Name: CurrencyDropSpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1066466264
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1066466263}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 351239480}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1066466265
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1066466263}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 38acb855f9f04066b28124eda9052d59, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CosmicOre.Runtime::CosmicOre.Numbers.CurrencyDropSpawner
+  controller: {fileID: 0}
+  container: {fileID: 1391263155}
+  sourceRect: {fileID: 0}
+  goldTargetRect: {fileID: 1968460174}
+  shardTargetRect: {fileID: 1480652835}
+  goldSprite: {fileID: 0}
+  shardSprite: {fileID: 0}
+  optionalFont: {fileID: 0}
 --- !u!1 &1102589940
 GameObject:
   m_ObjectHideFlags: 0
@@ -4424,6 +4481,7 @@ GameObject:
   - component: {fileID: 1391263157}
   - component: {fileID: 1391263156}
   - component: {fileID: 1391263158}
+  - component: {fileID: 1391263159}
   m_Layer: 0
   m_Name: OreClickButton
   m_TagString: Untagged
@@ -4533,6 +4591,28 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1391263159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1391263154}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e7f1aa532ce1c7498148c2cd4c7b5d0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CosmicOre.Runtime::CosmicOre.Numbers.OreVisualFeedback
+  controller: {fileID: 0}
+  scaleTarget: {fileID: 0}
+  tintTarget: {fileID: 0}
+  normalPunchScale: 0.92
+  critPunchScale: 1.14
+  spawnStartScale: 0.75
+  springStiffness: 600
+  springDamping: 30
+  critTintColor: {r: 1, g: 0.82, b: 0.32, a: 1}
+  critTintDuration: 0.18
 --- !u!1 &1407118936
 GameObject:
   m_ObjectHideFlags: 0

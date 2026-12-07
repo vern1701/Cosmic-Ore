@@ -67,6 +67,23 @@ namespace CosmicOre.Numbers
             {
                 damagePopupSpawner = GetComponentInChildren<FloatingDamagePopupSpawner>(true);
             }
+
+            if (Application.isPlaying && oreClickButton != null && goldText != null && cosmicShardsText != null)
+            {
+                Canvas canvas = GetComponentInParent<Canvas>();
+                if (canvas != null && canvas.rootCanvas.GetComponentInChildren<CurrencyDropSpawner>(true) == null)
+                {
+                    GameObject overlay = new GameObject("CurrencyDropOverlay", typeof(RectTransform));
+                    RectTransform rect = (RectTransform)overlay.transform;
+                    rect.SetParent(canvas.rootCanvas.transform, false);
+                    rect.anchorMin = Vector2.zero;
+                    rect.anchorMax = Vector2.one;
+                    rect.offsetMin = rect.offsetMax = Vector2.zero;
+                    CurrencyDropSpawner spawner = overlay.AddComponent<CurrencyDropSpawner>();
+                    spawner.Configure(controller, oreClickButton.transform as RectTransform,
+                        goldText.rectTransform, cosmicShardsText.rectTransform);
+                }
+            }
         }
 
         private void OnEnable()

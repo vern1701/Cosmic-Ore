@@ -117,6 +117,72 @@ namespace CosmicOre.Tests.EditMode
         }
 
         [Test]
+        public void OreDefeated_ReportsEachCreditedRewardDuringOverkill()
+        {
+            var wallet = new CurrencyWallet();
+            var loop = new MiningLoopState(wallet);
+            int defeated = 0;
+            int broken = 0;
+            loop.OnOreBroken += (gold, shards) => broken++;
+            loop.OnOreDefeated += (gold, shards, boss) =>
+            {
+                defeated++;
+                Assert.AreEqual(3.0, ToDouble(gold), 1e-6);
+                Assert.AreEqual(1.0, ToDouble(shards), 1e-6);
+                Assert.IsFalse(boss);
+                Assert.AreEqual(defeated * 3.0, ToDouble(wallet.GetBalance(CurrencyType.Gold)), 1e-6);
+                Assert.AreEqual(defeated, ToDouble(wallet.GetBalance(CurrencyType.CosmicShards)), 1e-6);
+            };
+
+            loop.ApplyDamage((HyperDouble)30.0, fixedGoldVariance: 1.5);
+
+            Assert.AreEqual(3, defeated);
+            Assert.AreEqual(3, broken);
+        }
+
+        [Test]
+        public void OreDefeated_ReportsBossBeforeFloorAdvances()
+        {
+            var wallet = new CurrencyWallet();
+            var loop = new MiningLoopState(wallet);
+            AdvanceToFloor(loop, 10);
+            HyperDouble expectedGold = loop.CalculateBaseGoldDrop(10) * (HyperDouble)0.5;
+            int defeated = 0;
+            loop.OnOreDefeated += (gold, shards, boss) =>
+            {
+                defeated++;
+                Assert.IsTrue(boss);
+                Assert.AreEqual(10, loop.CurrentFloor);
+                Assert.AreEqual(ToDouble(expectedGold), ToDouble(gold), 1e-6);
+                Assert.AreEqual(5.0, ToDouble(shards), 1e-6);
+            };
+
+            loop.ApplyDamage(loop.CurrentOreHp, fixedGoldVariance: 0.5);
+
+            Assert.AreEqual(1, defeated);
+            Assert.AreEqual(11, loop.CurrentFloor);
+        }
+
+        [Test]
+        public void OreDefeated_ReportsZeroForGoldTheWalletDoesNotCredit()
+        {
+            var wallet = new CurrencyWallet();
+            var loop = new MiningLoopState(wallet) { GoldMultiplier = (HyperDouble)(-1.0) };
+            int defeated = 0;
+            loop.OnOreDefeated += (gold, shards, boss) =>
+            {
+                defeated++;
+                Assert.AreEqual(0.0, ToDouble(gold), 1e-6);
+                Assert.AreEqual(1.0, ToDouble(shards), 1e-6);
+                Assert.AreEqual(0.0, ToDouble(wallet.GetBalance(CurrencyType.Gold)), 1e-6);
+            };
+
+            loop.ApplyDamage(loop.CurrentOreHp, fixedGoldVariance: 1.0);
+
+            Assert.AreEqual(1, defeated);
+        }
+
+        [Test]
         public void TenthFloorBoss_HasThirtySecondTimer_AndDropsBackOnTimeout()
         {
             var wallet = new CurrencyWallet();

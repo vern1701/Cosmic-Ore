@@ -65,6 +65,7 @@ namespace CosmicOre.Numbers
         // Events for UI & Systems
         public event Action OnOreDamaged;
         public event Action<HyperDouble, HyperDouble> OnOreBroken; // (goldDropped, shardsDropped)
+        public event Action<HyperDouble, HyperDouble, bool> OnOreDefeated;
         public event Action<int> OnFloorChanged;
         public event Action<int> OnMilestoneBossDefeated; // Fired on every 100th floor boss kill
         public event Action<int> OnBossTimedOut;
@@ -251,6 +252,7 @@ namespace CosmicOre.Numbers
         private void HandleOreBroken(double? fixedGoldVariance, double? fixedSkipRoll)
         {
             int defeatedFloor = CurrentFloor;
+            bool wasBoss = IsBossFloor;
             bool wasShieldedBoss = IsShieldedBossFloor;
 
             // Variable Gold drop between 0.5x and 1.5x
@@ -261,6 +263,8 @@ namespace CosmicOre.Numbers
             _wallet.Add(CurrencyType.Gold, goldDropped);
             _wallet.Add(CurrencyType.CosmicShards, shardsDropped);
             OnOreBroken?.Invoke(goldDropped, shardsDropped);
+            OnOreDefeated?.Invoke(goldDropped > HyperDouble.Zero ? goldDropped : HyperDouble.Zero,
+                shardsDropped > HyperDouble.Zero ? shardsDropped : HyperDouble.Zero, wasBoss);
 
             RocksBrokenOnFloor++;
 
