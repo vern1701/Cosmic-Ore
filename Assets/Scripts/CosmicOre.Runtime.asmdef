@@ -1,4 +1,8 @@
 {
 	"name": "CosmicOre.Runtime",
-	"rootNamespace": "CosmicOre"
+	"rootNamespace": "CosmicOre",
+	"references": [
+		"Unity.TextMeshPro",
+		"UnityEngine.UI"
+	]
 }

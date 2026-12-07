@@ -47,10 +47,14 @@ namespace CosmicOre.Numbers
         [SerializeField] private Slider bossTimerSlider;
         [SerializeField] private Text bossTimerText;
 
+        [Header("Zone 3: Right Stage - Floating Damage Popups")]
+        [SerializeField] private FloatingDamagePopupSpawner damagePopupSpawner;
+
         public event Action<int> OnSkillSlotClicked;
 
         private readonly List<PickaxeRowView> _spawnedRows = new List<PickaxeRowView>();
         private BulkBuyMode _localBulkBuyMode = BulkBuyMode.X1;
+        private MiningLoopState _subscribedMining;
 
         private void Awake()
         {
@@ -58,11 +62,21 @@ namespace CosmicOre.Numbers
             {
                 controller = FindAnyObjectByType<MiningLoopController>();
             }
+
+            if (damagePopupSpawner == null)
+            {
+                damagePopupSpawner = GetComponentInChildren<FloatingDamagePopupSpawner>(true);
+            }
         }
 
         private void OnEnable()
         {
             NumberDisplaySettings.OnNotationModeChanged += HandleNotationChanged;
+            if (controller != null)
+            {
+                controller.OnSessionInitialized += EnsureClickPopupSubscription;
+            }
+            EnsureClickPopupSubscription();
             WireButtons();
             RefreshAll();
         }
@@ -70,11 +84,51 @@ namespace CosmicOre.Numbers
         private void OnDisable()
         {
             NumberDisplaySettings.OnNotationModeChanged -= HandleNotationChanged;
+            if (controller != null)
+            {
+                controller.OnSessionInitialized -= EnsureClickPopupSubscription;
+            }
+            UnsubscribeClickPopups();
             UnwireButtons();
+        }
+
+        private void OnDestroy()
+        {
+            UnsubscribeClickPopups();
+        }
+
+        private void EnsureClickPopupSubscription()
+        {
+            if (controller == null || controller.Session == null) return;
+
+            MiningLoopState mining = controller.Session.Mining;
+            if (_subscribedMining == mining) return;
+
+            UnsubscribeClickPopups();
+            mining.OnClickProcessed += HandleClickProcessed;
+            _subscribedMining = mining;
+        }
+
+        private void UnsubscribeClickPopups()
+        {
+            if (_subscribedMining != null)
+            {
+                _subscribedMining.OnClickProcessed -= HandleClickProcessed;
+                _subscribedMining = null;
+            }
+        }
+
+        private void HandleClickProcessed(HyperDouble damage, bool isCrit)
+        {
+            if (damagePopupSpawner != null)
+            {
+                damagePopupSpawner.SpawnClickPopup(damage, isCrit);
+            }
         }
 
         private void Update()
         {
+            EnsureClickPopupSubscription();
             RefreshAll();
         }
 
