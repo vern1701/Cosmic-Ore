@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 56fe0cda5aff3f34e8ae95ed71c6ba67
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8573531016931723935
+    second: Gold_Ingot_nopalette_0
+  - first:
+      213: 6424928147757165491
+    second: Gold_Ingot_nopalette_1
+  - first:
+      213: 4546770634563018929
+    second: Gold_Ingot_nopalette_2
+  - first:
+      213: 241932679722351694
+    second: Gold_Ingot_nopalette_3
+  - first:
+      213: -7006303313947623620
+    second: Gold_Ingot_nopalette_4
+  - first:
+      213: -3480711767747761440
+    second: Gold_Ingot_nopalette_5
+  - first:
+      213: -5892485787451654379
+    second: Gold_Ingot_nopalette_6
+  - first:
+      213: -4806986001482405667
+    second: Gold_Ingot_nopalette_7
+  - first:
+      213: 6641175665043827199
+    second: Gold_Ingot_nopalette_8
+  - first:
+      213: 8823897536233131587
+    second: Gold_Ingot_nopalette_9
+  - first:
+      213: -7678462824255411122
+    second: Gold_Ingot_nopalette_10
+  - first:
+      213: 8350491753570103119
+    second: Gold_Ingot_nopalette_11
+  - first:
+      213: 8981551403402337296
+    second: Gold_Ingot_nopalette_12
+  - first:
+      213: 7742808853378492021
+    second: Gold_Ingot_nopalette_13
+  - first:
+      213: -266666581977529628
+    second: Gold_Ingot_nopalette_14
+  - first:
+      213: -4204604287780500419
+    second: Gold_Ingot_nopalette_15
+  - first:
+      213: -546974324535112368
+    second: Gold_Ingot_nopalette_16
+  - first:
+      213: -1426742272322687206
+    second: Gold_Ingot_nopalette_17
+  - first:
+      213: 1822283161583249850
+    second: Gold_Ingot_nopalette_18
+  - first:
+      213: -7115922054762825815
+    second: Gold_Ingot_nopalette_19
+  - first:
+      213: 1802067582466635639
+    second: Gold_Ingot_nopalette_20
+  - first:
+      213: 192813468114968990
+    second: Gold_Ingot_nopalette_21
+  - first:
+      213: -7440812883784586747
+    second: Gold_Ingot_nopalette_22
+  - first:
+      213: 8484350888010642842
+    second: Gold_Ingot_nopalette_23
+  - first:
+      213: 3007674294642507094
+    second: Gold_Ingot_nopalette_24
+  - first:
+      213: 1212426531670867024
+    second: Gold_Ingot_nopalette_25
+  - first:
+      213: -3012878382666715667
+    second: Gold_Ingot_nopalette_26
+  - first:
+      213: 2387876916875708948
+    second: Gold_Ingot_nopalette_27
+  - first:
+      213: -1225934022364940409
+    second: Gold_Ingot_nopalette_28
+  - first:
+      213: 5289371900698573150
+    second: Gold_Ingot_nopalette_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 303
+        width: 64
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165bdf0f6f2b40980800000000000000
+      internalID: -8573531016931723935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 303
+        width: 68
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb69721c1ee92950800000000000000
+      internalID: 6424928147757165491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_2
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 302
+        width: 73
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b06e446dcf591f30800000000000000
+      internalID: 4546770634563018929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_3
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 302
+        width: 79
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4cb86a8d748b5300800000000000000
+      internalID: 241932679722351694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_4
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 302
+        width: 82
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f7287c14c94ce90800000000000000
+      internalID: -7006303313947623620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_5
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 303
+        width: 81
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea6fddb61702bfc0800000000000000
+      internalID: -3480711767747761440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_6
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 304
+        width: 77
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ff7e2656fa93ea0800000000000000
+      internalID: -5892485787451654379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_7
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 305
+        width: 75
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8ad5d33b72a4db0800000000000000
+      internalID: -4806986001482405667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 209
+        width: 76
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9e7e5b4123a2c50800000000000000
+      internalID: 6641175665043827199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_9
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 208
+        width: 78
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ece95ee08c47a70800000000000000
+      internalID: 8823897536233131587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_10
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 207
+        width: 81
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ca63b5ebe907590800000000000000
+      internalID: -7678462824255411122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_11
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 206
+        width: 81
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fef5fc108e2e370800000000000000
+      internalID: 8350491753570103119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_12
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 206
+        width: 78
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c15b34a61e4ac70800000000000000
+      internalID: 8981551403402337296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_13
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 206
+        width: 74
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576ef5501abf37b60800000000000000
+      internalID: 7742808853378492021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_14
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 207
+        width: 70
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e203c3182c9c4cf0800000000000000
+      internalID: -266666581977529628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_15
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 207
+        width: 64
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c42cd5dae36a5c0800000000000000
+      internalID: -4204604287780500419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_16
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 111
+        width: 68
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d43d4ffb1c868f0800000000000000
+      internalID: -546974324535112368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_17
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 110
+        width: 73
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f2c286671333ce0800000000000000
+      internalID: -1426742272322687206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_18
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 110
+        width: 79
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9685e61ec0a4910800000000000000
+      internalID: 1822283161583249850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_19
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 110
+        width: 82
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a77e7cc79a2f3d90800000000000000
+      internalID: -7115922054762825815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_20
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 111
+        width: 81
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777bb222bea320910800000000000000
+      internalID: 1802067582466635639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_21
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 112
+        width: 77
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9167e2e3d20da200800000000000000
+      internalID: 192813468114968990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_22
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 113
+        width: 75
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50aaed5fa1cecb890800000000000000
+      internalID: -7440812883784586747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_23
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 114
+        width: 76
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95f4ad3e287eb570800000000000000
+      internalID: 8484350888010642842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_24
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 17
+        width: 78
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d7d3ce5d76db920800000000000000
+      internalID: 3007674294642507094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_25
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 15
+        width: 81
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c3080c18763d010800000000000000
+      internalID: 1212426531670867024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_26
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 14
+        width: 81
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded62b9e21b1036d0800000000000000
+      internalID: -3012878382666715667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_27
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 14
+        width: 78
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a4bb58761732120800000000000000
+      internalID: 2387876916875708948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_28
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 15
+        width: 74
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7873fde708b9cfee0800000000000000
+      internalID: -1225934022364940409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_nopalette_29
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 15
+        width: 70
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59321a28bf976940800000000000000
+      internalID: 5289371900698573150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gold_Ingot_nopalette_0: -8573531016931723935
+      Gold_Ingot_nopalette_1: 6424928147757165491
+      Gold_Ingot_nopalette_10: -7678462824255411122
+      Gold_Ingot_nopalette_11: 8350491753570103119
+      Gold_Ingot_nopalette_12: 8981551403402337296
+      Gold_Ingot_nopalette_13: 7742808853378492021
+      Gold_Ingot_nopalette_14: -266666581977529628
+      Gold_Ingot_nopalette_15: -4204604287780500419
+      Gold_Ingot_nopalette_16: -546974324535112368
+      Gold_Ingot_nopalette_17: -1426742272322687206
+      Gold_Ingot_nopalette_18: 1822283161583249850
+      Gold_Ingot_nopalette_19: -7115922054762825815
+      Gold_Ingot_nopalette_2: 4546770634563018929
+      Gold_Ingot_nopalette_20: 1802067582466635639
+      Gold_Ingot_nopalette_21: 192813468114968990
+      Gold_Ingot_nopalette_22: -7440812883784586747
+      Gold_Ingot_nopalette_23: 8484350888010642842
+      Gold_Ingot_nopalette_24: 3007674294642507094
+      Gold_Ingot_nopalette_25: 1212426531670867024
+      Gold_Ingot_nopalette_26: -3012878382666715667
+      Gold_Ingot_nopalette_27: 2387876916875708948
+      Gold_Ingot_nopalette_28: -1225934022364940409
+      Gold_Ingot_nopalette_29: 5289371900698573150
+      Gold_Ingot_nopalette_3: 241932679722351694
+      Gold_Ingot_nopalette_4: -7006303313947623620
+      Gold_Ingot_nopalette_5: -3480711767747761440
+      Gold_Ingot_nopalette_6: -5892485787451654379
+      Gold_Ingot_nopalette_7: -4806986001482405667
+      Gold_Ingot_nopalette_8: 6641175665043827199
+      Gold_Ingot_nopalette_9: 8823897536233131587
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

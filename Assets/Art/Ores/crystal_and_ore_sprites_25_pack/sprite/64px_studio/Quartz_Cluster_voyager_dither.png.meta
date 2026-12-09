@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: a01184c7a7a466b44adfc9827a7b5fba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 263272281459949306
+    second: Quartz_Cluster_voyager_dither_0
+  - first:
+      213: -8596642876963352794
+    second: Quartz_Cluster_voyager_dither_1
+  - first:
+      213: 5814740557094508372
+    second: Quartz_Cluster_voyager_dither_2
+  - first:
+      213: -1185656348987138312
+    second: Quartz_Cluster_voyager_dither_3
+  - first:
+      213: -2942118416432344353
+    second: Quartz_Cluster_voyager_dither_4
+  - first:
+      213: -2313509924619493001
+    second: Quartz_Cluster_voyager_dither_5
+  - first:
+      213: 4970399927634215677
+    second: Quartz_Cluster_voyager_dither_6
+  - first:
+      213: 6070548963251273381
+    second: Quartz_Cluster_voyager_dither_7
+  - first:
+      213: 2238130008211286370
+    second: Quartz_Cluster_voyager_dither_8
+  - first:
+      213: -5155841081396460030
+    second: Quartz_Cluster_voyager_dither_9
+  - first:
+      213: -7746992472345904308
+    second: Quartz_Cluster_voyager_dither_10
+  - first:
+      213: 1285395362829786775
+    second: Quartz_Cluster_voyager_dither_11
+  - first:
+      213: -6993287387559976855
+    second: Quartz_Cluster_voyager_dither_12
+  - first:
+      213: 8931448097192065779
+    second: Quartz_Cluster_voyager_dither_13
+  - first:
+      213: 6645240998536494704
+    second: Quartz_Cluster_voyager_dither_14
+  - first:
+      213: 2886123114524466427
+    second: Quartz_Cluster_voyager_dither_15
+  - first:
+      213: -5977466127125030541
+    second: Quartz_Cluster_voyager_dither_16
+  - first:
+      213: 2300007709278730565
+    second: Quartz_Cluster_voyager_dither_17
+  - first:
+      213: -3407510279820722888
+    second: Quartz_Cluster_voyager_dither_18
+  - first:
+      213: 3651252559149944489
+    second: Quartz_Cluster_voyager_dither_19
+  - first:
+      213: 8686229213472146423
+    second: Quartz_Cluster_voyager_dither_20
+  - first:
+      213: -1988735601464057148
+    second: Quartz_Cluster_voyager_dither_21
+  - first:
+      213: 455890305466629364
+    second: Quartz_Cluster_voyager_dither_22
+  - first:
+      213: 6850178083313434197
+    second: Quartz_Cluster_voyager_dither_23
+  - first:
+      213: 1554154774810087818
+    second: Quartz_Cluster_voyager_dither_24
+  - first:
+      213: 7736436231255555240
+    second: Quartz_Cluster_voyager_dither_25
+  - first:
+      213: 6686583401420384046
+    second: Quartz_Cluster_voyager_dither_26
+  - first:
+      213: 4435642657425022360
+    second: Quartz_Cluster_voyager_dither_27
+  - first:
+      213: -5251625090333192208
+    second: Quartz_Cluster_voyager_dither_28
+  - first:
+      213: 4719184872080958613
+    second: Quartz_Cluster_voyager_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 195
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe70afbeb457a300800000000000000
+      internalID: 263272281459949306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_1
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 195
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f05b1b9d692b880800000000000000
+      internalID: -8596642876963352794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_2
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 195
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457dca69abb12b050800000000000000
+      internalID: 5814740557094508372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 194
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe5fec15d3bb8fe0800000000000000
+      internalID: -1185656348987138312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_4
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 194
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd25a6563ee7b27d0800000000000000
+      internalID: -2942118416432344353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_5
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 195
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 771e6b62bf2c4efd0800000000000000
+      internalID: -2313509924619493001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_6
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 195
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2c34e56686af440800000000000000
+      internalID: 4970399927634215677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_7
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 195
+        width: 38
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae35327e1cee3450800000000000000
+      internalID: 6070548963251273381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 131
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2696394626f6f0f10800000000000000
+      internalID: 2238130008211286370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_9
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 131
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2068ff07ad5c278b0800000000000000
+      internalID: -5155841081396460030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_10
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 131
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b723844672d7490800000000000000
+      internalID: -7746992472345904308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_11
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 131
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e576da544a6d110800000000000000
+      internalID: 1285395362829786775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_12
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 130
+        width: 46
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960a44c4c2ad2fe90800000000000000
+      internalID: -6993287387559976855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_13
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 131
+        width: 43
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fab8fa39b0e2fb70800000000000000
+      internalID: 8931448097192065779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_14
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 131
+        width: 39
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e31acea73a83c50800000000000000
+      internalID: 6645240998536494704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_15
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 131
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc564b6ea19d0820800000000000000
+      internalID: 2886123114524466427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_16
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 67
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37958c33a36cb0da0800000000000000
+      internalID: -5977466127125030541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_17
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 67
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549f73c53d44bef10800000000000000
+      internalID: 2300007709278730565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_18
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 66
+        width: 43
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d3bca447716b0d0800000000000000
+      internalID: -3407510279820722888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_19
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 66
+        width: 44
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae4e5d7bdadba230800000000000000
+      internalID: 3651252559149944489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_20
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 67
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3c0a2b27fab8870800000000000000
+      internalID: 8686229213472146423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_21
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 67
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2ef8ad1879664e0800000000000000
+      internalID: -1988735601464057148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_22
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 67
+        width: 38
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fcf1e141d5a35600800000000000000
+      internalID: 455890305466629364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_23
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 67
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e30184ca8b01f50800000000000000
+      internalID: 6850178083313434197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_24
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 3
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81588e8887719510800000000000000
+      internalID: 1554154774810087818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_25
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 3
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8acf27f43c75d5b60800000000000000
+      internalID: 7736436231255555240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_26
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 3
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e276fa23d248bcc50800000000000000
+      internalID: 6686583401420384046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_27
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 3
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d5362fe719e8d30800000000000000
+      internalID: 4435642657425022360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_28
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 3
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff492dfdca7e17b0800000000000000
+      internalID: -5251625090333192208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_voyager_dither_29
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 3
+        width: 39
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59468c943a9ed7140800000000000000
+      internalID: 4719184872080958613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Quartz_Cluster_voyager_dither_0: 263272281459949306
+      Quartz_Cluster_voyager_dither_1: -8596642876963352794
+      Quartz_Cluster_voyager_dither_10: -7746992472345904308
+      Quartz_Cluster_voyager_dither_11: 1285395362829786775
+      Quartz_Cluster_voyager_dither_12: -6993287387559976855
+      Quartz_Cluster_voyager_dither_13: 8931448097192065779
+      Quartz_Cluster_voyager_dither_14: 6645240998536494704
+      Quartz_Cluster_voyager_dither_15: 2886123114524466427
+      Quartz_Cluster_voyager_dither_16: -5977466127125030541
+      Quartz_Cluster_voyager_dither_17: 2300007709278730565
+      Quartz_Cluster_voyager_dither_18: -3407510279820722888
+      Quartz_Cluster_voyager_dither_19: 3651252559149944489
+      Quartz_Cluster_voyager_dither_2: 5814740557094508372
+      Quartz_Cluster_voyager_dither_20: 8686229213472146423
+      Quartz_Cluster_voyager_dither_21: -1988735601464057148
+      Quartz_Cluster_voyager_dither_22: 455890305466629364
+      Quartz_Cluster_voyager_dither_23: 6850178083313434197
+      Quartz_Cluster_voyager_dither_24: 1554154774810087818
+      Quartz_Cluster_voyager_dither_25: 7736436231255555240
+      Quartz_Cluster_voyager_dither_26: 6686583401420384046
+      Quartz_Cluster_voyager_dither_27: 4435642657425022360
+      Quartz_Cluster_voyager_dither_28: -5251625090333192208
+      Quartz_Cluster_voyager_dither_29: 4719184872080958613
+      Quartz_Cluster_voyager_dither_3: -1185656348987138312
+      Quartz_Cluster_voyager_dither_4: -2942118416432344353
+      Quartz_Cluster_voyager_dither_5: -2313509924619493001
+      Quartz_Cluster_voyager_dither_6: 4970399927634215677
+      Quartz_Cluster_voyager_dither_7: 6070548963251273381
+      Quartz_Cluster_voyager_dither_8: 2238130008211286370
+      Quartz_Cluster_voyager_dither_9: -5155841081396460030
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

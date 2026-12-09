@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 79ecab2c495b0434685984bc9d682232
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7666614868322399750
+    second: Iron_Ore_Chunk_nopalette_0
+  - first:
+      213: -7765493729842044792
+    second: Iron_Ore_Chunk_nopalette_1
+  - first:
+      213: -6486648636957481182
+    second: Iron_Ore_Chunk_nopalette_2
+  - first:
+      213: -4263144348641341261
+    second: Iron_Ore_Chunk_nopalette_3
+  - first:
+      213: 1930020250562419851
+    second: Iron_Ore_Chunk_nopalette_4
+  - first:
+      213: 7892505954746889900
+    second: Iron_Ore_Chunk_nopalette_5
+  - first:
+      213: -8828460810182232468
+    second: Iron_Ore_Chunk_nopalette_6
+  - first:
+      213: 2389837782388072194
+    second: Iron_Ore_Chunk_nopalette_7
+  - first:
+      213: -8767756015324952827
+    second: Iron_Ore_Chunk_nopalette_8
+  - first:
+      213: 7948958397422494508
+    second: Iron_Ore_Chunk_nopalette_9
+  - first:
+      213: 4287654581625371287
+    second: Iron_Ore_Chunk_nopalette_10
+  - first:
+      213: 8979068153431421695
+    second: Iron_Ore_Chunk_nopalette_11
+  - first:
+      213: 5198835798789151727
+    second: Iron_Ore_Chunk_nopalette_12
+  - first:
+      213: -7606450371887162611
+    second: Iron_Ore_Chunk_nopalette_13
+  - first:
+      213: -8162531741606629063
+    second: Iron_Ore_Chunk_nopalette_14
+  - first:
+      213: 5890149078753494116
+    second: Iron_Ore_Chunk_nopalette_15
+  - first:
+      213: 6751909526695443812
+    second: Iron_Ore_Chunk_nopalette_16
+  - first:
+      213: -4302597340681441176
+    second: Iron_Ore_Chunk_nopalette_17
+  - first:
+      213: -1232745718672074129
+    second: Iron_Ore_Chunk_nopalette_18
+  - first:
+      213: 1728174991396981496
+    second: Iron_Ore_Chunk_nopalette_19
+  - first:
+      213: 6625310278260854406
+    second: Iron_Ore_Chunk_nopalette_20
+  - first:
+      213: -809398861378878268
+    second: Iron_Ore_Chunk_nopalette_21
+  - first:
+      213: -5071940354503680958
+    second: Iron_Ore_Chunk_nopalette_22
+  - first:
+      213: 4757636454429709730
+    second: Iron_Ore_Chunk_nopalette_23
+  - first:
+      213: -1172404782162278745
+    second: Iron_Ore_Chunk_nopalette_24
+  - first:
+      213: 8247668746754929881
+    second: Iron_Ore_Chunk_nopalette_25
+  - first:
+      213: -2294948510411744889
+    second: Iron_Ore_Chunk_nopalette_26
+  - first:
+      213: -2319984295427095073
+    second: Iron_Ore_Chunk_nopalette_27
+  - first:
+      213: -3907735980465355809
+    second: Iron_Ore_Chunk_nopalette_28
+  - first:
+      213: -7074758035546214827
+    second: Iron_Ore_Chunk_nopalette_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 195
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606b5107a99456a60800000000000000
+      internalID: 7666614868322399750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 195
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880ed37989c6b3490800000000000000
+      internalID: -7765493729842044792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_2
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 195
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227a063be6bcaf5a0800000000000000
+      internalID: -6486648636957481182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_3
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 195
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0d4015dc446d4c0800000000000000
+      internalID: -4263144348641341261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_4
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 195
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c5514313fc8ca10800000000000000
+      internalID: 1930020250562419851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_5
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 195
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6f75c7950d78d60800000000000000
+      internalID: 7892505954746889900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_6
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 195
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6671a71ba10b7580800000000000000
+      internalID: -8828460810182232468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_7
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 195
+        width: 48
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f5c0a1dc86a2120800000000000000
+      internalID: 2389837782388072194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_8
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 132
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507034d8b5ca25680800000000000000
+      internalID: -8767756015324952827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_9
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 132
+        width: 47
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23e9bc0c8f505e60800000000000000
+      internalID: 7948958397422494508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_10
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 131
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a3b51002fc08b30800000000000000
+      internalID: 4287654581625371287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_11
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 132
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff27d4399ee0c9c70800000000000000
+      internalID: 8979068153431421695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_12
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 132
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb59684d99f52840800000000000000
+      internalID: 5198835798789151727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_13
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 132
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b170effa5707690800000000000000
+      internalID: -7606450371887162611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 132
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931bfa1c0acd8be80800000000000000
+      internalID: -8162531741606629063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_15
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 131
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464423931630eb150800000000000000
+      internalID: 5890149078753494116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_16
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 67
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46df14ef0f993bd50800000000000000
+      internalID: 6751909526695443812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_17
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 67
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8607429c38a1a44c0800000000000000
+      internalID: -4302597340681441176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_18
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 67
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ada2cdc4864eee0800000000000000
+      internalID: -1232745718672074129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_19
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 67
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa4ee79ff5bbf710800000000000000
+      internalID: 1728174991396981496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_20
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 67
+        width: 48
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e8b7e7894d1fb50800000000000000
+      internalID: 6625310278260854406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_21
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 67
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c408e1260074c4f0800000000000000
+      internalID: -809398861378878268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_22
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 67
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24cd6dfae19dc99b0800000000000000
+      internalID: -5071940354503680958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_23
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 68
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a55bb4f525860240800000000000000
+      internalID: 4757636454429709730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_24
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 4
+        width: 47
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a68f32ff08cabfe0800000000000000
+      internalID: -1172404782162278745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_25
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 4
+        width: 49
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d43b63f60b957270800000000000000
+      internalID: 8247668746754929881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_26
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 3
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789981b2d74b620e0800000000000000
+      internalID: -2294948510411744889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_27
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 3
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5459a3392cdcfd0800000000000000
+      internalID: -2319984295427095073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_28
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 3
+        width: 47
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd3895074dee4c9c0800000000000000
+      internalID: -3907735980465355809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_nopalette_29
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 3
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e6d63ec0961dd90800000000000000
+      internalID: -7074758035546214827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Iron_Ore_Chunk_nopalette_0: 7666614868322399750
+      Iron_Ore_Chunk_nopalette_1: -7765493729842044792
+      Iron_Ore_Chunk_nopalette_10: 4287654581625371287
+      Iron_Ore_Chunk_nopalette_11: 8979068153431421695
+      Iron_Ore_Chunk_nopalette_12: 5198835798789151727
+      Iron_Ore_Chunk_nopalette_13: -7606450371887162611
+      Iron_Ore_Chunk_nopalette_14: -8162531741606629063
+      Iron_Ore_Chunk_nopalette_15: 5890149078753494116
+      Iron_Ore_Chunk_nopalette_16: 6751909526695443812
+      Iron_Ore_Chunk_nopalette_17: -4302597340681441176
+      Iron_Ore_Chunk_nopalette_18: -1232745718672074129
+      Iron_Ore_Chunk_nopalette_19: 1728174991396981496
+      Iron_Ore_Chunk_nopalette_2: -6486648636957481182
+      Iron_Ore_Chunk_nopalette_20: 6625310278260854406
+      Iron_Ore_Chunk_nopalette_21: -809398861378878268
+      Iron_Ore_Chunk_nopalette_22: -5071940354503680958
+      Iron_Ore_Chunk_nopalette_23: 4757636454429709730
+      Iron_Ore_Chunk_nopalette_24: -1172404782162278745
+      Iron_Ore_Chunk_nopalette_25: 8247668746754929881
+      Iron_Ore_Chunk_nopalette_26: -2294948510411744889
+      Iron_Ore_Chunk_nopalette_27: -2319984295427095073
+      Iron_Ore_Chunk_nopalette_28: -3907735980465355809
+      Iron_Ore_Chunk_nopalette_29: -7074758035546214827
+      Iron_Ore_Chunk_nopalette_3: -4263144348641341261
+      Iron_Ore_Chunk_nopalette_4: 1930020250562419851
+      Iron_Ore_Chunk_nopalette_5: 7892505954746889900
+      Iron_Ore_Chunk_nopalette_6: -8828460810182232468
+      Iron_Ore_Chunk_nopalette_7: 2389837782388072194
+      Iron_Ore_Chunk_nopalette_8: -8767756015324952827
+      Iron_Ore_Chunk_nopalette_9: 7948958397422494508
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

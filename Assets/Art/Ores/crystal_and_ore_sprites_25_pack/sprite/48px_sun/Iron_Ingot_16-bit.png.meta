@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 19f11af6908f9ba439a4fe12e38e77ba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -939057922945461766
+    second: Iron_Ingot_16-bit_0
+  - first:
+      213: -7035622355701454613
+    second: Iron_Ingot_16-bit_1
+  - first:
+      213: -6584145058659050313
+    second: Iron_Ingot_16-bit_2
+  - first:
+      213: 3231268482730573754
+    second: Iron_Ingot_16-bit_3
+  - first:
+      213: -7727050485179766560
+    second: Iron_Ingot_16-bit_4
+  - first:
+      213: 8626718323853735331
+    second: Iron_Ingot_16-bit_5
+  - first:
+      213: -6567143492767177082
+    second: Iron_Ingot_16-bit_6
+  - first:
+      213: -7272466696831737954
+    second: Iron_Ingot_16-bit_7
+  - first:
+      213: 2267364474025253199
+    second: Iron_Ingot_16-bit_8
+  - first:
+      213: -8233390346526207005
+    second: Iron_Ingot_16-bit_9
+  - first:
+      213: 5193761485983702688
+    second: Iron_Ingot_16-bit_10
+  - first:
+      213: -5530130975727790797
+    second: Iron_Ingot_16-bit_11
+  - first:
+      213: -4702503531434593695
+    second: Iron_Ingot_16-bit_12
+  - first:
+      213: -5614073496580221799
+    second: Iron_Ingot_16-bit_13
+  - first:
+      213: -705436030507571756
+    second: Iron_Ingot_16-bit_14
+  - first:
+      213: 195693946286513633
+    second: Iron_Ingot_16-bit_15
+  - first:
+      213: -6139468223588116030
+    second: Iron_Ingot_16-bit_16
+  - first:
+      213: 3364440977087088875
+    second: Iron_Ingot_16-bit_17
+  - first:
+      213: 4066746532612158408
+    second: Iron_Ingot_16-bit_18
+  - first:
+      213: 9213082454207768299
+    second: Iron_Ingot_16-bit_19
+  - first:
+      213: -4345083060828703137
+    second: Iron_Ingot_16-bit_20
+  - first:
+      213: -1686124540672982948
+    second: Iron_Ingot_16-bit_21
+  - first:
+      213: 5380654733884067167
+    second: Iron_Ingot_16-bit_22
+  - first:
+      213: -6861018099926825268
+    second: Iron_Ingot_16-bit_23
+  - first:
+      213: 2204530995103121581
+    second: Iron_Ingot_16-bit_24
+  - first:
+      213: -5489515374276908223
+    second: Iron_Ingot_16-bit_25
+  - first:
+      213: -8251739838315139891
+    second: Iron_Ingot_16-bit_26
+  - first:
+      213: -4467067187774421368
+    second: Iron_Ingot_16-bit_27
+  - first:
+      213: -2566939669449951001
+    second: Iron_Ingot_16-bit_28
+  - first:
+      213: -8397909930422942839
+    second: Iron_Ingot_16-bit_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 153
+        width: 42
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1d15f5bcbc7f2f0800000000000000
+      internalID: -939057922945461766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_1
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 153
+        width: 44
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be82e9a6eb27c5e90800000000000000
+      internalID: -7035622355701454613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_2
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 153
+        width: 44
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bcdbf414fa60a4a0800000000000000
+      internalID: -6584145058659050313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_3
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 152
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf3217a095c7dc20800000000000000
+      internalID: 3231268482730573754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_4
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 151
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8a95df58004c490800000000000000
+      internalID: -7727050485179766560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_5
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 150
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5b7a6fb9248b770800000000000000
+      internalID: 8626718323853735331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_6
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 150
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686289c99c1dcd4a0800000000000000
+      internalID: -6567143492767177082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_7
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 151
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f5c760212031b90800000000000000
+      internalID: -7272466696831737954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 103
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f499d92e9fb477f10800000000000000
+      internalID: 2267364474025253199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_9
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 102
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3dc2a2a1f1dbd80800000000000000
+      internalID: -8233390346526207005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_10
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 102
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aed924cd82f31840800000000000000
+      internalID: 5193761485983702688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_11
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 103
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3355c5e6d270143b0800000000000000
+      internalID: -5530130975727790797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_12
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 103
+        width: 44
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16232ddf3f95dbeb0800000000000000
+      internalID: -4702503531434593695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_13
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 104
+        width: 45
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994966546edc612b0800000000000000
+      internalID: -5614073496580221799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_14
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 105
+        width: 44
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5a5d5faa9c536f0800000000000000
+      internalID: -705436030507571756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_15
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 106
+        width: 42
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed1a197b9e37b200800000000000000
+      internalID: 195693946286513633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_16
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 57
+        width: 44
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c95b3fcd2a3ccaa0800000000000000
+      internalID: -6139468223588116030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_17
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 56
+        width: 44
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be84b0b3e35e0be20800000000000000
+      internalID: 3364440977087088875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_18
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 55
+        width: 43
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c336e3cc6cff6830800000000000000
+      internalID: 4066746532612158408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_19
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 55
+        width: 40
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be62079dda17bdf70800000000000000
+      internalID: 9213082454207768299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_20
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 54
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56fcb73af923b3c0800000000000000
+      internalID: -4345083060828703137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_21
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 54
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c504e1ae9aea998e0800000000000000
+      internalID: -1686124540672982948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_22
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 55
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d0f28f8fcebaa40800000000000000
+      internalID: 5380654733884067167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_23
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 54
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6065ca364c8c0a0800000000000000
+      internalID: -6861018099926825268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 6
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0c57b8241189e10800000000000000
+      internalID: 2204530995103121581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_25
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 7
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14bed2f0ad251d3b0800000000000000
+      internalID: -5489515374276908223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_26
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 7
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc694e265eeb7d80800000000000000
+      internalID: -8251739838315139891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_27
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 8
+        width: 44
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88607ec6f0ac102c0800000000000000
+      internalID: -4467067187774421368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_28
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 8
+        width: 45
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8b39a88f5606cd0800000000000000
+      internalID: -2566939669449951001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_29
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 9
+        width: 44
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9834a6d8961a47b80800000000000000
+      internalID: -8397909930422942839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Iron_Ingot_16-bit_0: -939057922945461766
+      Iron_Ingot_16-bit_1: -7035622355701454613
+      Iron_Ingot_16-bit_10: 5193761485983702688
+      Iron_Ingot_16-bit_11: -5530130975727790797
+      Iron_Ingot_16-bit_12: -4702503531434593695
+      Iron_Ingot_16-bit_13: -5614073496580221799
+      Iron_Ingot_16-bit_14: -705436030507571756
+      Iron_Ingot_16-bit_15: 195693946286513633
+      Iron_Ingot_16-bit_16: -6139468223588116030
+      Iron_Ingot_16-bit_17: 3364440977087088875
+      Iron_Ingot_16-bit_18: 4066746532612158408
+      Iron_Ingot_16-bit_19: 9213082454207768299
+      Iron_Ingot_16-bit_2: -6584145058659050313
+      Iron_Ingot_16-bit_20: -4345083060828703137
+      Iron_Ingot_16-bit_21: -1686124540672982948
+      Iron_Ingot_16-bit_22: 5380654733884067167
+      Iron_Ingot_16-bit_23: -6861018099926825268
+      Iron_Ingot_16-bit_24: 2204530995103121581
+      Iron_Ingot_16-bit_25: -5489515374276908223
+      Iron_Ingot_16-bit_26: -8251739838315139891
+      Iron_Ingot_16-bit_27: -4467067187774421368
+      Iron_Ingot_16-bit_28: -2566939669449951001
+      Iron_Ingot_16-bit_29: -8397909930422942839
+      Iron_Ingot_16-bit_3: 3231268482730573754
+      Iron_Ingot_16-bit_4: -7727050485179766560
+      Iron_Ingot_16-bit_5: 8626718323853735331
+      Iron_Ingot_16-bit_6: -6567143492767177082
+      Iron_Ingot_16-bit_7: -7272466696831737954
+      Iron_Ingot_16-bit_8: 2267364474025253199
+      Iron_Ingot_16-bit_9: -8233390346526207005
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

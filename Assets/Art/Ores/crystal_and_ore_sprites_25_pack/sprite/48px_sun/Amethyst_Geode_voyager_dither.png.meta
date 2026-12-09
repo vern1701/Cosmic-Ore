@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 558ca80d7b5c8cd4fac942988d2e8a52
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6148708356924787629
+    second: Amethyst_Geode_voyager_dither_0
+  - first:
+      213: 2067187054515410687
+    second: Amethyst_Geode_voyager_dither_1
+  - first:
+      213: 6045419761051437834
+    second: Amethyst_Geode_voyager_dither_2
+  - first:
+      213: -8533625584446316698
+    second: Amethyst_Geode_voyager_dither_3
+  - first:
+      213: 723107307338826545
+    second: Amethyst_Geode_voyager_dither_4
+  - first:
+      213: -6270224691702777364
+    second: Amethyst_Geode_voyager_dither_5
+  - first:
+      213: -7724043502542317672
+    second: Amethyst_Geode_voyager_dither_6
+  - first:
+      213: -3916789966731555248
+    second: Amethyst_Geode_voyager_dither_7
+  - first:
+      213: -1070034879464743502
+    second: Amethyst_Geode_voyager_dither_8
+  - first:
+      213: 63301662595701949
+    second: Amethyst_Geode_voyager_dither_9
+  - first:
+      213: -6671955119995983466
+    second: Amethyst_Geode_voyager_dither_10
+  - first:
+      213: 5038540525771476521
+    second: Amethyst_Geode_voyager_dither_11
+  - first:
+      213: -5941827716107170646
+    second: Amethyst_Geode_voyager_dither_12
+  - first:
+      213: 6107554299058916042
+    second: Amethyst_Geode_voyager_dither_13
+  - first:
+      213: -935411462920821344
+    second: Amethyst_Geode_voyager_dither_14
+  - first:
+      213: 1755839634081569768
+    second: Amethyst_Geode_voyager_dither_15
+  - first:
+      213: -7409382305848298960
+    second: Amethyst_Geode_voyager_dither_16
+  - first:
+      213: -2332349767517792288
+    second: Amethyst_Geode_voyager_dither_17
+  - first:
+      213: -9003872328603948825
+    second: Amethyst_Geode_voyager_dither_18
+  - first:
+      213: -891332908080551438
+    second: Amethyst_Geode_voyager_dither_19
+  - first:
+      213: -3761204273760901741
+    second: Amethyst_Geode_voyager_dither_20
+  - first:
+      213: -3835826530916952727
+    second: Amethyst_Geode_voyager_dither_21
+  - first:
+      213: 1394709737638313060
+    second: Amethyst_Geode_voyager_dither_22
+  - first:
+      213: -5342931374936757085
+    second: Amethyst_Geode_voyager_dither_23
+  - first:
+      213: -8528703245051210643
+    second: Amethyst_Geode_voyager_dither_24
+  - first:
+      213: 5186010948930658943
+    second: Amethyst_Geode_voyager_dither_25
+  - first:
+      213: 1986885716642059981
+    second: Amethyst_Geode_voyager_dither_26
+  - first:
+      213: -513846757814686755
+    second: Amethyst_Geode_voyager_dither_27
+  - first:
+      213: 4931315621796747396
+    second: Amethyst_Geode_voyager_dither_28
+  - first:
+      213: 8206612811602128224
+    second: Amethyst_Geode_voyager_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 148
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354b50e93566baaa0800000000000000
+      internalID: -6148708356924787629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_1
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 149
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff65da47caf10bc10800000000000000
+      internalID: 2067187054515410687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_2
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 149
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b099f1e35a5e350800000000000000
+      internalID: 6045419761051437834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_3
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 149
+        width: 37
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f54e87eb8729980800000000000000
+      internalID: -8533625584446316698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_4
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 149
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1338b6cc34ef80a00800000000000000
+      internalID: 723107307338826545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_5
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 148
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce93c2d2ddfabf8a0800000000000000
+      internalID: -6270224691702777364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_6
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 148
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8971d41bb5faec490800000000000000
+      internalID: -7724043502542317672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_7
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 149
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ec62df644c4a9c0800000000000000
+      internalID: -3916789966731555248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_8
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 101
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bdd93842f87621f0800000000000000
+      internalID: -1070034879464743502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_9
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 100
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc55b8d684e0e000800000000000000
+      internalID: 63301662595701949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_10
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 100
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6996a4bfa247863a0800000000000000
+      internalID: -6671955119995983466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_11
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 100
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ec401b9ed7ce540800000000000000
+      internalID: 5038540525771476521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_12
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 101
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac8cd06c236a8da0800000000000000
+      internalID: -5941827716107170646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_13
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 101
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca01d9964462c450800000000000000
+      internalID: 6107554299058916042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_14
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 101
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5a6c10b30c403f0800000000000000
+      internalID: -935411462920821344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_15
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 101
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ebdbf728defd5810800000000000000
+      internalID: 1755839634081569768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_16
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 53
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032f8d6ac069c2990800000000000000
+      internalID: -7409382305848298960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_17
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 54
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e713276e34d1afd0800000000000000
+      internalID: -2332349767517792288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_18
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 54
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8a79a52d1db0380800000000000000
+      internalID: -9003872328603948825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_19
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 53
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f92e3d417951a3f0800000000000000
+      internalID: -891332908080551438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_20
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 53
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395ecc604a48dcbc0800000000000000
+      internalID: -3761204273760901741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_21
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 53
+        width: 37
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9651dacd71864cac0800000000000000
+      internalID: -3835826530916952727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_22
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 53
+        width: 37
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46cb5bced110b5310800000000000000
+      internalID: 1394709737638313060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_23
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 52
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3acea99f8381ad5b0800000000000000
+      internalID: -5342931374936757085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_24
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 4
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64500ce595f3a980800000000000000
+      internalID: -8528703245051210643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_25
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 4
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f726c4c3b7968f740800000000000000
+      internalID: 5186010948930658943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_26
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 4
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc65fb54806d29b10800000000000000
+      internalID: 1986885716642059981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_27
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 4
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb2873a8137ed8f0800000000000000
+      internalID: -513846757814686755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_28
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 4
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48897884e6d8f6440800000000000000
+      internalID: 4931315621796747396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_voyager_dither_29
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 4
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06de6b42fdeb3e170800000000000000
+      internalID: 8206612811602128224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Amethyst_Geode_voyager_dither_0: -6148708356924787629
+      Amethyst_Geode_voyager_dither_1: 2067187054515410687
+      Amethyst_Geode_voyager_dither_10: -6671955119995983466
+      Amethyst_Geode_voyager_dither_11: 5038540525771476521
+      Amethyst_Geode_voyager_dither_12: -5941827716107170646
+      Amethyst_Geode_voyager_dither_13: 6107554299058916042
+      Amethyst_Geode_voyager_dither_14: -935411462920821344
+      Amethyst_Geode_voyager_dither_15: 1755839634081569768
+      Amethyst_Geode_voyager_dither_16: -7409382305848298960
+      Amethyst_Geode_voyager_dither_17: -2332349767517792288
+      Amethyst_Geode_voyager_dither_18: -9003872328603948825
+      Amethyst_Geode_voyager_dither_19: -891332908080551438
+      Amethyst_Geode_voyager_dither_2: 6045419761051437834
+      Amethyst_Geode_voyager_dither_20: -3761204273760901741
+      Amethyst_Geode_voyager_dither_21: -3835826530916952727
+      Amethyst_Geode_voyager_dither_22: 1394709737638313060
+      Amethyst_Geode_voyager_dither_23: -5342931374936757085
+      Amethyst_Geode_voyager_dither_24: -8528703245051210643
+      Amethyst_Geode_voyager_dither_25: 5186010948930658943
+      Amethyst_Geode_voyager_dither_26: 1986885716642059981
+      Amethyst_Geode_voyager_dither_27: -513846757814686755
+      Amethyst_Geode_voyager_dither_28: 4931315621796747396
+      Amethyst_Geode_voyager_dither_29: 8206612811602128224
+      Amethyst_Geode_voyager_dither_3: -8533625584446316698
+      Amethyst_Geode_voyager_dither_4: 723107307338826545
+      Amethyst_Geode_voyager_dither_5: -6270224691702777364
+      Amethyst_Geode_voyager_dither_6: -7724043502542317672
+      Amethyst_Geode_voyager_dither_7: -3916789966731555248
+      Amethyst_Geode_voyager_dither_8: -1070034879464743502
+      Amethyst_Geode_voyager_dither_9: 63301662595701949
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

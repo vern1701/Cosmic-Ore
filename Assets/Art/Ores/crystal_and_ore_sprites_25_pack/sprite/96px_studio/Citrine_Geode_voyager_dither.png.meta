@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 19d369a3f3cdfde41b879b5b3a87a02d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4761535728368762390
+    second: Citrine_Geode_voyager_dither_0
+  - first:
+      213: 5192236142565117787
+    second: Citrine_Geode_voyager_dither_1
+  - first:
+      213: -1970182504924608196
+    second: Citrine_Geode_voyager_dither_2
+  - first:
+      213: 8948550363703985935
+    second: Citrine_Geode_voyager_dither_3
+  - first:
+      213: -3123345162218782355
+    second: Citrine_Geode_voyager_dither_4
+  - first:
+      213: -4990839150198224734
+    second: Citrine_Geode_voyager_dither_5
+  - first:
+      213: -7024468596692371785
+    second: Citrine_Geode_voyager_dither_6
+  - first:
+      213: -3871757913634403765
+    second: Citrine_Geode_voyager_dither_7
+  - first:
+      213: -7603174546244229940
+    second: Citrine_Geode_voyager_dither_8
+  - first:
+      213: 18643981424265742
+    second: Citrine_Geode_voyager_dither_9
+  - first:
+      213: 7638120649298598774
+    second: Citrine_Geode_voyager_dither_10
+  - first:
+      213: -6265668197790333598
+    second: Citrine_Geode_voyager_dither_11
+  - first:
+      213: 6684200539234255295
+    second: Citrine_Geode_voyager_dither_12
+  - first:
+      213: -6086315155509594345
+    second: Citrine_Geode_voyager_dither_13
+  - first:
+      213: 12413954715692705
+    second: Citrine_Geode_voyager_dither_14
+  - first:
+      213: -6930999073171831671
+    second: Citrine_Geode_voyager_dither_15
+  - first:
+      213: -366434461229347769
+    second: Citrine_Geode_voyager_dither_16
+  - first:
+      213: -3869808006979482149
+    second: Citrine_Geode_voyager_dither_17
+  - first:
+      213: -7072833219539932591
+    second: Citrine_Geode_voyager_dither_18
+  - first:
+      213: -9114229219002842643
+    second: Citrine_Geode_voyager_dither_19
+  - first:
+      213: -8846752696246695721
+    second: Citrine_Geode_voyager_dither_20
+  - first:
+      213: -8001080270615171241
+    second: Citrine_Geode_voyager_dither_21
+  - first:
+      213: -2626059298613118542
+    second: Citrine_Geode_voyager_dither_22
+  - first:
+      213: -9030940067723651091
+    second: Citrine_Geode_voyager_dither_23
+  - first:
+      213: 2139145326379064444
+    second: Citrine_Geode_voyager_dither_24
+  - first:
+      213: 235523966504861811
+    second: Citrine_Geode_voyager_dither_25
+  - first:
+      213: -5186991440968851
+    second: Citrine_Geode_voyager_dither_26
+  - first:
+      213: -9046423263898808569
+    second: Citrine_Geode_voyager_dither_27
+  - first:
+      213: 4876629062179004824
+    second: Citrine_Geode_voyager_dither_28
+  - first:
+      213: -5420415587575245744
+    second: Citrine_Geode_voyager_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 297
+        width: 66
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e30ca648f541240800000000000000
+      internalID: 4761535728368762390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 298
+        width: 69
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fc98313478e0840800000000000000
+      internalID: 5192236142565117787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_2
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 298
+        width: 72
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c398743437188a4e0800000000000000
+      internalID: -1970182504924608196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_3
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 298
+        width: 75
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07c443f423af2c70800000000000000
+      internalID: 8948550363703985935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_4
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 298
+        width: 75
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61c3078f16a7a4d0800000000000000
+      internalID: -3123345162218782355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_5
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 298
+        width: 75
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a882594c3afcbab0800000000000000
+      internalID: -4990839150198224734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_6
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 300
+        width: 74
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6b34e4703148e90800000000000000
+      internalID: -7024468596692371785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_7
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 300
+        width: 73
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a8385e0b0c44ac0800000000000000
+      internalID: -3871757913634403765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 203
+        width: 73
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc422d598091c7690800000000000000
+      internalID: -7603174546244229940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_9
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 202
+        width: 72
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a0ef13a9c324000800000000000000
+      internalID: 18643981424265742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_10
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 202
+        width: 70
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bd405134e000a60800000000000000
+      internalID: 7638120649298598774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_11
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 202
+        width: 70
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265ce3698ffdb09a0800000000000000
+      internalID: -6265668197790333598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_12
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 201
+        width: 69
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1488cd9fc03cc50800000000000000
+      internalID: 6684200539234255295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_13
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 202
+        width: 68
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71736ccdc90198ba0800000000000000
+      internalID: -6086315155509594345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_14
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 202
+        width: 68
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae26111d6a1c2000800000000000000
+      internalID: 12413954715692705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_15
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 202
+        width: 66
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9840801a01520df90800000000000000
+      internalID: -6930999073171831671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 107
+        width: 69
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c86f88cc92aeaf0800000000000000
+      internalID: -366434461229347769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_17
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 107
+        width: 72
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd860bee1eab4ac0800000000000000
+      internalID: -3869808006979482149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_18
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 107
+        width: 75
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a6db909af38dd90800000000000000
+      internalID: -7072833219539932591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_19
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 107
+        width: 75
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de189d780d0c38180800000000000000
+      internalID: -9114229219002842643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_20
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 107
+        width: 75
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d88c7c7b450a3580800000000000000
+      internalID: -8846752696246695721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_21
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 107
+        width: 74
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fa89aa2e376f090800000000000000
+      internalID: -8001080270615171241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_22
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 107
+        width: 73
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9bd0b3bfc5e8bd0800000000000000
+      internalID: -2626059298613118542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_23
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 107
+        width: 73
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de75d7b3bd7aba280800000000000000
+      internalID: -9030940067723651091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_24
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 11
+        width: 72
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7cd2c53755cfad10800000000000000
+      internalID: 2139145326379064444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_25
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 11
+        width: 70
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3700d97bccfb44300800000000000000
+      internalID: 235523966504861811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_26
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 11
+        width: 70
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6345b175729deff0800000000000000
+      internalID: -5186991440968851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_27
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 10
+        width: 69
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f4b73b8f5a47280800000000000000
+      internalID: -9046423263898808569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_28
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 10
+        width: 68
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891a6886b444da340800000000000000
+      internalID: 4876629062179004824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_dither_29
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 10
+        width: 68
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054569fddb0d6c4b0800000000000000
+      internalID: -5420415587575245744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Citrine_Geode_voyager_dither_0: 4761535728368762390
+      Citrine_Geode_voyager_dither_1: 5192236142565117787
+      Citrine_Geode_voyager_dither_10: 7638120649298598774
+      Citrine_Geode_voyager_dither_11: -6265668197790333598
+      Citrine_Geode_voyager_dither_12: 6684200539234255295
+      Citrine_Geode_voyager_dither_13: -6086315155509594345
+      Citrine_Geode_voyager_dither_14: 12413954715692705
+      Citrine_Geode_voyager_dither_15: -6930999073171831671
+      Citrine_Geode_voyager_dither_16: -366434461229347769
+      Citrine_Geode_voyager_dither_17: -3869808006979482149
+      Citrine_Geode_voyager_dither_18: -7072833219539932591
+      Citrine_Geode_voyager_dither_19: -9114229219002842643
+      Citrine_Geode_voyager_dither_2: -1970182504924608196
+      Citrine_Geode_voyager_dither_20: -8846752696246695721
+      Citrine_Geode_voyager_dither_21: -8001080270615171241
+      Citrine_Geode_voyager_dither_22: -2626059298613118542
+      Citrine_Geode_voyager_dither_23: -9030940067723651091
+      Citrine_Geode_voyager_dither_24: 2139145326379064444
+      Citrine_Geode_voyager_dither_25: 235523966504861811
+      Citrine_Geode_voyager_dither_26: -5186991440968851
+      Citrine_Geode_voyager_dither_27: -9046423263898808569
+      Citrine_Geode_voyager_dither_28: 4876629062179004824
+      Citrine_Geode_voyager_dither_29: -5420415587575245744
+      Citrine_Geode_voyager_dither_3: 8948550363703985935
+      Citrine_Geode_voyager_dither_4: -3123345162218782355
+      Citrine_Geode_voyager_dither_5: -4990839150198224734
+      Citrine_Geode_voyager_dither_6: -7024468596692371785
+      Citrine_Geode_voyager_dither_7: -3871757913634403765
+      Citrine_Geode_voyager_dither_8: -7603174546244229940
+      Citrine_Geode_voyager_dither_9: 18643981424265742
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

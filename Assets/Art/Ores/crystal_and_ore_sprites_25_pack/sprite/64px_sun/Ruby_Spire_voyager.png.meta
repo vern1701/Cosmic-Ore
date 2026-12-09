@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 7617f04cc1d2b8045830329da55c3095
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8849074481710291397
+    second: Ruby_Spire_voyager_0
+  - first:
+      213: 4040658469406922820
+    second: Ruby_Spire_voyager_1
+  - first:
+      213: -8509401816426765693
+    second: Ruby_Spire_voyager_2
+  - first:
+      213: -500789599997432497
+    second: Ruby_Spire_voyager_3
+  - first:
+      213: 5511927540207386464
+    second: Ruby_Spire_voyager_4
+  - first:
+      213: -6653858065343467236
+    second: Ruby_Spire_voyager_5
+  - first:
+      213: -4555313957913340720
+    second: Ruby_Spire_voyager_6
+  - first:
+      213: 331914632035815138
+    second: Ruby_Spire_voyager_7
+  - first:
+      213: 2289991447597373608
+    second: Ruby_Spire_voyager_8
+  - first:
+      213: 7580072534414554449
+    second: Ruby_Spire_voyager_9
+  - first:
+      213: -1718886534007202828
+    second: Ruby_Spire_voyager_10
+  - first:
+      213: -1218049068505109360
+    second: Ruby_Spire_voyager_11
+  - first:
+      213: -8237795139561736548
+    second: Ruby_Spire_voyager_12
+  - first:
+      213: 2601026688491419226
+    second: Ruby_Spire_voyager_13
+  - first:
+      213: 2606462892202389309
+    second: Ruby_Spire_voyager_14
+  - first:
+      213: 4856016292996020430
+    second: Ruby_Spire_voyager_15
+  - first:
+      213: -1351186181354299539
+    second: Ruby_Spire_voyager_16
+  - first:
+      213: -5952814270450583083
+    second: Ruby_Spire_voyager_17
+  - first:
+      213: 1874144577975015702
+    second: Ruby_Spire_voyager_18
+  - first:
+      213: -510064072477798208
+    second: Ruby_Spire_voyager_19
+  - first:
+      213: 3792218053805472184
+    second: Ruby_Spire_voyager_20
+  - first:
+      213: -6437998533762376379
+    second: Ruby_Spire_voyager_21
+  - first:
+      213: 8494423856900700579
+    second: Ruby_Spire_voyager_22
+  - first:
+      213: -7565616273792732876
+    second: Ruby_Spire_voyager_23
+  - first:
+      213: -6173046065190084979
+    second: Ruby_Spire_voyager_24
+  - first:
+      213: 8668109086914865652
+    second: Ruby_Spire_voyager_25
+  - first:
+      213: 4563204797492441760
+    second: Ruby_Spire_voyager_26
+  - first:
+      213: -946368327639047082
+    second: Ruby_Spire_voyager_27
+  - first:
+      213: -3246487328699784892
+    second: Ruby_Spire_voyager_28
+  - first:
+      213: -7767844832180033801
+    second: Ruby_Spire_voyager_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 195
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b362faea4a5c13580800000000000000
+      internalID: -8849074481710291397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 195
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4485ca7387d431830800000000000000
+      internalID: 4040658469406922820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_2
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 194
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382a1d8f12888e980800000000000000
+      internalID: -8509401816426765693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_3
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 194
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d61f81386dc09f0800000000000000
+      internalID: -500789599997432497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_4
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 194
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ff0c5f4ec4e7c40800000000000000
+      internalID: 5511927540207386464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_5
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 194
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11b55dd75fb8a3a0800000000000000
+      internalID: -6653858065343467236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_6
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 194
+        width: 28
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d45232271648c0c0800000000000000
+      internalID: -4555313957913340720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_7
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 194
+        width: 29
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eecf3a69923b9400800000000000000
+      internalID: 331914632035815138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_8
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 130
+        width: 29
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a859b4b61fa7cf10800000000000000
+      internalID: 2289991447597373608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_9
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 130
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15579712fc3d13960800000000000000
+      internalID: 7580072534414554449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_10
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 130
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb5c4bedc94528e0800000000000000
+      internalID: -1718886534007202828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_11
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 131
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ce1c063de981fe0800000000000000
+      internalID: -1218049068505109360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_12
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 131
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96bbfd57f87dad80800000000000000
+      internalID: -8237795139561736548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_13
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 131
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5677da0ef3b81420800000000000000
+      internalID: 2601026688491419226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_14
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 131
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3fe5f9d0340c2420800000000000000
+      internalID: 2606462892202389309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_15
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 131
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec879871719046340800000000000000
+      internalID: 4856016292996020430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_16
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 67
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fd5f2b35f9f3de0800000000000000
+      internalID: -1351186181354299539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_17
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 66
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9baebd5fa536da0800000000000000
+      internalID: -5952814270450583083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_18
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 66
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619dce3609c420a10800000000000000
+      internalID: 1874144577975015702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_19
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 66
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c09543bd63ebe8f0800000000000000
+      internalID: -510064072477798208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_20
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 66
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9f5e75a3aa0a430800000000000000
+      internalID: 3792218053805472184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_21
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 66
+        width: 28
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d9b9a8172a7a6a0800000000000000
+      internalID: -6437998533762376379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_22
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 66
+        width: 29
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a97b221e7142e570800000000000000
+      internalID: 8494423856900700579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_23
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 66
+        width: 29
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4317ba55518810790800000000000000
+      internalID: -7565616273792732876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_24
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ed8365f4fe45aa0800000000000000
+      internalID: -6173046065190084979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_25
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 2
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f965e7f94f4b4870800000000000000
+      internalID: 8668109086914865652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_26
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 2
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a235ef1692c35f30800000000000000
+      internalID: 4563204797492441760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_27
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654e4642503ddd2f0800000000000000
+      internalID: -946368327639047082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_28
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 3
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441ea05a9f822f2d0800000000000000
+      internalID: -3246487328699784892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_29
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 3
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f62e8be742133490800000000000000
+      internalID: -7767844832180033801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ruby_Spire_voyager_0: -8849074481710291397
+      Ruby_Spire_voyager_1: 4040658469406922820
+      Ruby_Spire_voyager_10: -1718886534007202828
+      Ruby_Spire_voyager_11: -1218049068505109360
+      Ruby_Spire_voyager_12: -8237795139561736548
+      Ruby_Spire_voyager_13: 2601026688491419226
+      Ruby_Spire_voyager_14: 2606462892202389309
+      Ruby_Spire_voyager_15: 4856016292996020430
+      Ruby_Spire_voyager_16: -1351186181354299539
+      Ruby_Spire_voyager_17: -5952814270450583083
+      Ruby_Spire_voyager_18: 1874144577975015702
+      Ruby_Spire_voyager_19: -510064072477798208
+      Ruby_Spire_voyager_2: -8509401816426765693
+      Ruby_Spire_voyager_20: 3792218053805472184
+      Ruby_Spire_voyager_21: -6437998533762376379
+      Ruby_Spire_voyager_22: 8494423856900700579
+      Ruby_Spire_voyager_23: -7565616273792732876
+      Ruby_Spire_voyager_24: -6173046065190084979
+      Ruby_Spire_voyager_25: 8668109086914865652
+      Ruby_Spire_voyager_26: 4563204797492441760
+      Ruby_Spire_voyager_27: -946368327639047082
+      Ruby_Spire_voyager_28: -3246487328699784892
+      Ruby_Spire_voyager_29: -7767844832180033801
+      Ruby_Spire_voyager_3: -500789599997432497
+      Ruby_Spire_voyager_4: 5511927540207386464
+      Ruby_Spire_voyager_5: -6653858065343467236
+      Ruby_Spire_voyager_6: -4555313957913340720
+      Ruby_Spire_voyager_7: 331914632035815138
+      Ruby_Spire_voyager_8: 2289991447597373608
+      Ruby_Spire_voyager_9: 7580072534414554449
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 146380e42c0bb2346b8c7625bd6a038c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4942123349160573
+    second: Ruby_Spire_16-bit_0
+  - first:
+      213: -8185010470517121717
+    second: Ruby_Spire_16-bit_1
+  - first:
+      213: 4992433690739031079
+    second: Ruby_Spire_16-bit_2
+  - first:
+      213: 3654606008363971102
+    second: Ruby_Spire_16-bit_3
+  - first:
+      213: 7409997500740761917
+    second: Ruby_Spire_16-bit_4
+  - first:
+      213: -4574093956520938466
+    second: Ruby_Spire_16-bit_5
+  - first:
+      213: 6485355934684990967
+    second: Ruby_Spire_16-bit_6
+  - first:
+      213: 8329053769909879354
+    second: Ruby_Spire_16-bit_7
+  - first:
+      213: -5164471371981436703
+    second: Ruby_Spire_16-bit_8
+  - first:
+      213: -3541020645640666540
+    second: Ruby_Spire_16-bit_9
+  - first:
+      213: -6228619834603539104
+    second: Ruby_Spire_16-bit_10
+  - first:
+      213: 3322761529619434706
+    second: Ruby_Spire_16-bit_11
+  - first:
+      213: -7858229930650498309
+    second: Ruby_Spire_16-bit_12
+  - first:
+      213: 7041492672086288168
+    second: Ruby_Spire_16-bit_13
+  - first:
+      213: -494218884994105807
+    second: Ruby_Spire_16-bit_14
+  - first:
+      213: -48544330459349266
+    second: Ruby_Spire_16-bit_15
+  - first:
+      213: 8945094010462552627
+    second: Ruby_Spire_16-bit_16
+  - first:
+      213: 6835244079988709564
+    second: Ruby_Spire_16-bit_17
+  - first:
+      213: 8846825038103006625
+    second: Ruby_Spire_16-bit_18
+  - first:
+      213: -6898475381978620586
+    second: Ruby_Spire_16-bit_19
+  - first:
+      213: 3543125094593308582
+    second: Ruby_Spire_16-bit_20
+  - first:
+      213: -8636505302056693244
+    second: Ruby_Spire_16-bit_21
+  - first:
+      213: 4615551465667827131
+    second: Ruby_Spire_16-bit_22
+  - first:
+      213: -1064899941344206485
+    second: Ruby_Spire_16-bit_23
+  - first:
+      213: 3686279045790620065
+    second: Ruby_Spire_16-bit_24
+  - first:
+      213: 2041259090802725151
+    second: Ruby_Spire_16-bit_25
+  - first:
+      213: -2973350045262213112
+    second: Ruby_Spire_16-bit_26
+  - first:
+      213: -3243313531165291794
+    second: Ruby_Spire_16-bit_27
+  - first:
+      213: -4171597904419043344
+    second: Ruby_Spire_16-bit_28
+  - first:
+      213: -9214960518232959483
+    second: Ruby_Spire_16-bit_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 195
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72b9a2c5de811000800000000000000
+      internalID: 4942123349160573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 195
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d59f5d750096e80800000000000000
+      internalID: -8185010470517121717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_2
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 194
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c313d9dffa84540800000000000000
+      internalID: 4992433690739031079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_3
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 194
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12fa8a3dc4c7b230800000000000000
+      internalID: 3654606008363971102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_4
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 194
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d397f22977995d660800000000000000
+      internalID: 7409997500740761917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_5
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 194
+        width: 30
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14fe48f7cd8580c0800000000000000
+      internalID: -4574093956520938466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_6
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 194
+        width: 28
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdced89cdc900a50800000000000000
+      internalID: 6485355934684990967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_7
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 194
+        width: 29
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a324b96464eb69370800000000000000
+      internalID: 8329053769909879354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_8
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 130
+        width: 29
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e84f5456ac1458b0800000000000000
+      internalID: -5164471371981436703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_9
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 130
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4528342eb74cbdec0800000000000000
+      internalID: -3541020645640666540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_10
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 130
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065f085d24f7f89a0800000000000000
+      internalID: -6228619834603539104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_11
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 131
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dccc46a102dc1e20800000000000000
+      internalID: 3322761529619434706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_12
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 131
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa0c344385f1f290800000000000000
+      internalID: -7858229930650498309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_13
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 131
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8272830274868b160800000000000000
+      internalID: 7041492672086288168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_14
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 131
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ef2a6ea8e2429f0800000000000000
+      internalID: -494218884994105807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_15
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 131
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee7c1b4039835ff0800000000000000
+      internalID: -48544330459349266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_16
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 67
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33248100c9b532c70800000000000000
+      internalID: 8945094010462552627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_17
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 66
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb891dca64aabde50800000000000000
+      internalID: 6835244079988709564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_18
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 66
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad492aef7c36ca70800000000000000
+      internalID: 8846825038103006625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_19
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 66
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d13659031b340a0800000000000000
+      internalID: -6898475381978620586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_20
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 66
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7a1025085bb2130800000000000000
+      internalID: 3543125094593308582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_21
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 66
+        width: 28
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402122a9f28f42880800000000000000
+      internalID: -8636505302056693244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_22
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 66
+        width: 29
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb51aa19a9bbd0040800000000000000
+      internalID: 4615551465667827131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_23
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 66
+        width: 29
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6128da3527b831f0800000000000000
+      internalID: -1064899941344206485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_24
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9d05be24b482330800000000000000
+      internalID: 3686279045790620065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_25
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 2
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1155d9f352045c10800000000000000
+      internalID: 2041259090802725151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_26
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 2
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800114723e98cb6d0800000000000000
+      internalID: -2973350045262213112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_27
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeacca7f68f6df2d0800000000000000
+      internalID: -3243313531165291794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_28
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 3
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7c659dec18b16c0800000000000000
+      internalID: -4171597904419043344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_16-bit_29
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 3
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506997b4b32ed1080800000000000000
+      internalID: -9214960518232959483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ruby_Spire_16-bit_0: 4942123349160573
+      Ruby_Spire_16-bit_1: -8185010470517121717
+      Ruby_Spire_16-bit_10: -6228619834603539104
+      Ruby_Spire_16-bit_11: 3322761529619434706
+      Ruby_Spire_16-bit_12: -7858229930650498309
+      Ruby_Spire_16-bit_13: 7041492672086288168
+      Ruby_Spire_16-bit_14: -494218884994105807
+      Ruby_Spire_16-bit_15: -48544330459349266
+      Ruby_Spire_16-bit_16: 8945094010462552627
+      Ruby_Spire_16-bit_17: 6835244079988709564
+      Ruby_Spire_16-bit_18: 8846825038103006625
+      Ruby_Spire_16-bit_19: -6898475381978620586
+      Ruby_Spire_16-bit_2: 4992433690739031079
+      Ruby_Spire_16-bit_20: 3543125094593308582
+      Ruby_Spire_16-bit_21: -8636505302056693244
+      Ruby_Spire_16-bit_22: 4615551465667827131
+      Ruby_Spire_16-bit_23: -1064899941344206485
+      Ruby_Spire_16-bit_24: 3686279045790620065
+      Ruby_Spire_16-bit_25: 2041259090802725151
+      Ruby_Spire_16-bit_26: -2973350045262213112
+      Ruby_Spire_16-bit_27: -3243313531165291794
+      Ruby_Spire_16-bit_28: -4171597904419043344
+      Ruby_Spire_16-bit_29: -9214960518232959483
+      Ruby_Spire_16-bit_3: 3654606008363971102
+      Ruby_Spire_16-bit_4: 7409997500740761917
+      Ruby_Spire_16-bit_5: -4574093956520938466
+      Ruby_Spire_16-bit_6: 6485355934684990967
+      Ruby_Spire_16-bit_7: 8329053769909879354
+      Ruby_Spire_16-bit_8: -5164471371981436703
+      Ruby_Spire_16-bit_9: -3541020645640666540
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

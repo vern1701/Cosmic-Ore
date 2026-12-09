@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 60d6af58d0c52a74eba39f16907e8f8d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2675736283187067845
+    second: Obsidian_Shard_voyager_0
+  - first:
+      213: -1241959068967087320
+    second: Obsidian_Shard_voyager_1
+  - first:
+      213: 5733703569303611725
+    second: Obsidian_Shard_voyager_2
+  - first:
+      213: 2462945020725250637
+    second: Obsidian_Shard_voyager_3
+  - first:
+      213: -5260520539400238973
+    second: Obsidian_Shard_voyager_4
+  - first:
+      213: -3125134047264117339
+    second: Obsidian_Shard_voyager_5
+  - first:
+      213: 2581718384880208349
+    second: Obsidian_Shard_voyager_6
+  - first:
+      213: -1385471546803676942
+    second: Obsidian_Shard_voyager_7
+  - first:
+      213: -6377281624699664406
+    second: Obsidian_Shard_voyager_8
+  - first:
+      213: -9019333620986136278
+    second: Obsidian_Shard_voyager_9
+  - first:
+      213: -6377129918080742378
+    second: Obsidian_Shard_voyager_10
+  - first:
+      213: -6330708718121541933
+    second: Obsidian_Shard_voyager_11
+  - first:
+      213: 5382069704490280127
+    second: Obsidian_Shard_voyager_12
+  - first:
+      213: 2183025673357331613
+    second: Obsidian_Shard_voyager_13
+  - first:
+      213: -6361318338210458945
+    second: Obsidian_Shard_voyager_14
+  - first:
+      213: 5160279978331632960
+    second: Obsidian_Shard_voyager_15
+  - first:
+      213: -5865026758633165535
+    second: Obsidian_Shard_voyager_16
+  - first:
+      213: 7613214491789745148
+    second: Obsidian_Shard_voyager_17
+  - first:
+      213: -2838637540345429310
+    second: Obsidian_Shard_voyager_18
+  - first:
+      213: -1294105355010204948
+    second: Obsidian_Shard_voyager_19
+  - first:
+      213: 8170690316345754626
+    second: Obsidian_Shard_voyager_20
+  - first:
+      213: -3164505195678928916
+    second: Obsidian_Shard_voyager_21
+  - first:
+      213: -5769131939873785562
+    second: Obsidian_Shard_voyager_22
+  - first:
+      213: 1505025020208518364
+    second: Obsidian_Shard_voyager_23
+  - first:
+      213: 6103440866575080274
+    second: Obsidian_Shard_voyager_24
+  - first:
+      213: 2854478171011168733
+    second: Obsidian_Shard_voyager_25
+  - first:
+      213: -1334637347725937012
+    second: Obsidian_Shard_voyager_26
+  - first:
+      213: -70749013547452237
+    second: Obsidian_Shard_voyager_27
+  - first:
+      213: -7651849633326780339
+    second: Obsidian_Shard_voyager_28
+  - first:
+      213: 1357996571421164817
+    second: Obsidian_Shard_voyager_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 293
+        width: 62
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb3dff09ff122520800000000000000
+      internalID: 2675736283187067845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 292
+        width: 64
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82354a49ecca3cee0800000000000000
+      internalID: -1241959068967087320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_2
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 292
+        width: 66
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d492bbf8405329f40800000000000000
+      internalID: 5733703569303611725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_3
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 293
+        width: 66
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a45a572732e2220800000000000000
+      internalID: 2462945020725250637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_4
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 293
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388076bd070eef6b0800000000000000
+      internalID: -5260520539400238973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_5
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 293
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ade755442b41a4d0800000000000000
+      internalID: -3125134047264117339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_6
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 293
+        width: 69
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd941e8413b14d320800000000000000
+      internalID: 2581718384880208349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_7
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 293
+        width: 65
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f81b5ef7f0d5cce0800000000000000
+      internalID: -1385471546803676942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_8
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 197
+        width: 64
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7862f86285f77a0800000000000000
+      internalID: -6377281624699664406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_9
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 197
+        width: 64
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a293262bbd3e4d280800000000000000
+      internalID: -9019333620986136278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_10
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 197
+        width: 64
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c08428022ef77a0800000000000000
+      internalID: -6377129918080742378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_11
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 197
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de95ef56fdc428a0800000000000000
+      internalID: -6330708718121541933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_12
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 196
+        width: 69
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4e88c71e3f0ba40800000000000000
+      internalID: 5382069704490280127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_13
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 196
+        width: 68
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c8504a84aab4e10800000000000000
+      internalID: 2183025673357331613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_14
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 197
+        width: 65
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb299c3dcae08b7a0800000000000000
+      internalID: -6361318338210458945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_15
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 197
+        width: 62
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045740acc4ffc9740800000000000000
+      internalID: 5160279978331632960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_16
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 101
+        width: 63
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d628dbc3d3b9ea0800000000000000
+      internalID: -5865026758633165535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_17
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 101
+        width: 66
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfbdbf56e3297a960800000000000000
+      internalID: 7613214491789745148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_18
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 101
+        width: 66
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c24f9162322b98d0800000000000000
+      internalID: -2838637540345429310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_19
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 100
+        width: 71
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea9fac390a6a0ee0800000000000000
+      internalID: -1294105355010204948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_20
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 100
+        width: 71
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20443837d8f146170800000000000000
+      internalID: 8170690316345754626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_21
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 101
+        width: 69
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cefeda17a4b6514d0800000000000000
+      internalID: -3164505195678928916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_22
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 101
+        width: 65
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629767d111defefa0800000000000000
+      internalID: -5769131939873785562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_23
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 101
+        width: 64
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd49a9b284ce2e410800000000000000
+      internalID: 1505025020208518364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_24
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 5
+        width: 64
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b5fc77127c3b450800000000000000
+      internalID: 6103440866575080274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_25
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 5
+        width: 64
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd93a3ad5c42d9720800000000000000
+      internalID: 2854478171011168733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_26
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 4
+        width: 68
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8673d8476a6a7de0800000000000000
+      internalID: -1334637347725937012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_27
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 4
+        width: 69
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b87b43a526a40ff0800000000000000
+      internalID: -70749013547452237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_28
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 4
+        width: 68
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40badabc4b2fc590800000000000000
+      internalID: -7651849633326780339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_29
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 5
+        width: 65
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115c1cdcfa298d210800000000000000
+      internalID: 1357996571421164817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Obsidian_Shard_voyager_0: 2675736283187067845
+      Obsidian_Shard_voyager_1: -1241959068967087320
+      Obsidian_Shard_voyager_10: -6377129918080742378
+      Obsidian_Shard_voyager_11: -6330708718121541933
+      Obsidian_Shard_voyager_12: 5382069704490280127
+      Obsidian_Shard_voyager_13: 2183025673357331613
+      Obsidian_Shard_voyager_14: -6361318338210458945
+      Obsidian_Shard_voyager_15: 5160279978331632960
+      Obsidian_Shard_voyager_16: -5865026758633165535
+      Obsidian_Shard_voyager_17: 7613214491789745148
+      Obsidian_Shard_voyager_18: -2838637540345429310
+      Obsidian_Shard_voyager_19: -1294105355010204948
+      Obsidian_Shard_voyager_2: 5733703569303611725
+      Obsidian_Shard_voyager_20: 8170690316345754626
+      Obsidian_Shard_voyager_21: -3164505195678928916
+      Obsidian_Shard_voyager_22: -5769131939873785562
+      Obsidian_Shard_voyager_23: 1505025020208518364
+      Obsidian_Shard_voyager_24: 6103440866575080274
+      Obsidian_Shard_voyager_25: 2854478171011168733
+      Obsidian_Shard_voyager_26: -1334637347725937012
+      Obsidian_Shard_voyager_27: -70749013547452237
+      Obsidian_Shard_voyager_28: -7651849633326780339
+      Obsidian_Shard_voyager_29: 1357996571421164817
+      Obsidian_Shard_voyager_3: 2462945020725250637
+      Obsidian_Shard_voyager_4: -5260520539400238973
+      Obsidian_Shard_voyager_5: -3125134047264117339
+      Obsidian_Shard_voyager_6: 2581718384880208349
+      Obsidian_Shard_voyager_7: -1385471546803676942
+      Obsidian_Shard_voyager_8: -6377281624699664406
+      Obsidian_Shard_voyager_9: -9019333620986136278
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

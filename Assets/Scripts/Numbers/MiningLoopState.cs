@@ -3,10 +3,10 @@ using System;
 namespace CosmicOre.Numbers
 {
     /// <summary>
-    /// Core Phase 3 Local Orbit mining state backed by HyperDouble.
+    /// Core Phase 3/4 Local Orbit mining state backed by HyperDouble.
     /// Manages 10-rock standard floors, 0.5x-1.5x variable Gold drops,
     /// 30-second timed bosses every 10th floor, shielded bosses every 100th floor,
-    /// per-click Taskium rewards, and Blessing modifier hooks.
+    /// per-click Taskium rewards, dual-precision HyperDouble floor tracking, and Blessing modifier hooks.
     /// </summary>
     public class MiningLoopState
     {
@@ -17,9 +17,11 @@ namespace CosmicOre.Numbers
         private readonly CurrencyWallet _wallet;
         private readonly Random _rng;
 
-        // Core Floor & Rock Progress
-        public int CurrentFloor { get; private set; }
-        public int HighestUnlockedFloor { get; private set; }
+        // Core Floor & Rock Progress (HyperDouble primary + int compatibility)
+        public HyperDouble ExactCurrentFloor { get; private set; }
+        public HyperDouble ExactHighestUnlockedFloor { get; private set; }
+        public int CurrentFloor => ToSafeIntFloor(ExactCurrentFloor);
+        public int HighestUnlockedFloor => ToSafeIntFloor(ExactHighestUnlockedFloor);
         public int RocksBrokenOnFloor { get; private set; }
         public bool AutoAdvance { get; set; }
 
@@ -71,8 +73,8 @@ namespace CosmicOre.Numbers
         public event Action<int> OnBossTimedOut;
         public event Action<HyperDouble, bool> OnClickProcessed;
 
-        public bool IsBossFloor => CurrentFloor % 10 == 0;
-        public bool IsShieldedBossFloor => CurrentFloor % 100 == 0;
+        public bool IsBossFloor => IsMultipleOfFloor(ExactCurrentFloor, 10);
+        public bool IsShieldedBossFloor => IsMultipleOfFloor(ExactCurrentFloor, 100);
         public int RocksRequiredForFloor => IsBossFloor ? 1 : RocksPerStandardFloor;
         public bool HasActiveShield => CurrentShieldHp > HyperDouble.Zero;
 
@@ -84,8 +86,8 @@ namespace CosmicOre.Numbers
             _wallet = wallet ?? throw new ArgumentNullException(nameof(wallet));
             _rng = new Random(seed);
 
-            CurrentFloor = 1;
-            HighestUnlockedFloor = 1;
+            ExactCurrentFloor = (HyperDouble)1.0;
+            ExactHighestUnlockedFloor = (HyperDouble)1.0;
             RocksBrokenOnFloor = 0;
             AutoAdvance = true;
 
@@ -207,58 +209,97 @@ namespace CosmicOre.Numbers
                 }
             }
         }
-
         public void SetFloor(int floor)
         {
-            if (floor < 1) floor = 1;
-            if (floor > HighestUnlockedFloor) floor = HighestUnlockedFloor;
+            SetExactFloor((HyperDouble)Math.Max(1, floor));
+        }
 
-            CurrentFloor = floor;
+        public void SetExactFloor(HyperDouble floor)
+        {
+            if (floor < (HyperDouble)1.0) floor = (HyperDouble)1.0;
+            if (floor > ExactHighestUnlockedFloor) floor = ExactHighestUnlockedFloor;
+
+            ExactCurrentFloor = floor;
             RocksBrokenOnFloor = 0;
             SpawnCurrentOre();
             OnFloorChanged?.Invoke(CurrentFloor);
         }
+        public void RestoreState(
+            HyperDouble exactCurrentFloor,
+            HyperDouble exactHighestUnlockedFloor,
+            int rocksBrokenOnFloor,
+            bool autoAdvance,
+            HyperDouble currentOreMaxHp,
+            HyperDouble currentOreHp,
+            HyperDouble currentShieldMaxHp,
+            HyperDouble currentShieldHp,
+            double bossTimerRemaining,
+            double bossTimerMax)
+        {
+            ExactCurrentFloor = exactCurrentFloor < (HyperDouble)1.0 ? (HyperDouble)1.0 : exactCurrentFloor;
+            ExactHighestUnlockedFloor = exactHighestUnlockedFloor < ExactCurrentFloor ? ExactCurrentFloor : exactHighestUnlockedFloor;
+            RocksBrokenOnFloor = Math.Max(0, rocksBrokenOnFloor);
+            AutoAdvance = autoAdvance;
 
-        public HyperDouble CalculateOreMaxHp(int floor)
+            CurrentOreMaxHp = currentOreMaxHp > HyperDouble.Zero ? currentOreMaxHp : CalculateOreMaxHp(ExactCurrentFloor);
+            CurrentOreHp = currentOreHp < HyperDouble.Zero ? HyperDouble.Zero : currentOreHp;
+            CurrentShieldMaxHp = currentShieldMaxHp < HyperDouble.Zero ? HyperDouble.Zero : currentShieldMaxHp;
+            CurrentShieldHp = currentShieldHp < HyperDouble.Zero ? HyperDouble.Zero : currentShieldHp;
+
+            BossTimerRemaining = Math.Max(0.0, bossTimerRemaining);
+            BossTimerMax = Math.Max(0.0, bossTimerMax);
+            OnFloorChanged?.Invoke(CurrentFloor);
+        }
+
+        public HyperDouble CalculateOreMaxHp(int floor) => CalculateOreMaxHp((HyperDouble)floor);
+
+        public HyperDouble CalculateOreMaxHp(HyperDouble floor)
         {
             // Floor 1 = 10 HP, scaling by 1.55x per floor; Boss floors (every 10th) have 5x HP
-            HyperDouble baseHp = (HyperDouble)10.0 * PowBase(1.55, floor - 1);
-            if (floor % 10 == 0)
+            HyperDouble exponent = floor - (HyperDouble)1.0;
+            HyperDouble baseHp = (HyperDouble)10.0 * PowBase(1.55, exponent);
+            if (IsMultipleOfFloor(floor, 10))
             {
                 baseHp *= (HyperDouble)5.0;
             }
             return baseHp;
         }
 
-        public HyperDouble CalculateBaseGoldDrop(int floor)
+        public HyperDouble CalculateBaseGoldDrop(int floor) => CalculateBaseGoldDrop((HyperDouble)floor);
+
+        public HyperDouble CalculateBaseGoldDrop(HyperDouble floor)
         {
             // Floor 1 = 2 Gold base, scaling by 1.40x per floor; Boss floors drop 3x base Gold
-            HyperDouble baseGold = (HyperDouble)2.0 * PowBase(1.40, floor - 1);
-            if (floor % 10 == 0)
+            HyperDouble exponent = floor - (HyperDouble)1.0;
+            HyperDouble baseGold = (HyperDouble)2.0 * PowBase(1.40, exponent);
+            if (IsMultipleOfFloor(floor, 10))
             {
                 baseGold *= (HyperDouble)3.0;
             }
             return baseGold * GoldMultiplier;
         }
 
-        public HyperDouble CalculateCosmicShardDrop(int floor)
+        public HyperDouble CalculateCosmicShardDrop(int floor) => CalculateCosmicShardDrop((HyperDouble)floor);
+
+        public HyperDouble CalculateCosmicShardDrop(HyperDouble floor)
         {
             // 1 Cosmic Shard per standard ore break; Boss floors drop 5 Shards, 100th-floor bosses drop 25 Shards
-            if (floor % 100 == 0) return (HyperDouble)25.0;
-            if (floor % 10 == 0) return (HyperDouble)5.0;
+            if (IsMultipleOfFloor(floor, 100)) return (HyperDouble)25.0;
+            if (IsMultipleOfFloor(floor, 10)) return (HyperDouble)5.0;
             return (HyperDouble)1.0;
         }
 
         private void HandleOreBroken(double? fixedGoldVariance, double? fixedSkipRoll)
         {
             int defeatedFloor = CurrentFloor;
+            HyperDouble exactDefeatedFloor = ExactCurrentFloor;
             bool wasBoss = IsBossFloor;
             bool wasShieldedBoss = IsShieldedBossFloor;
 
             // Variable Gold drop between 0.5x and 1.5x
             double variance = fixedGoldVariance ?? (0.5 + _rng.NextDouble());
-            HyperDouble goldDropped = CalculateBaseGoldDrop(defeatedFloor) * (HyperDouble)variance;
-            HyperDouble shardsDropped = CalculateCosmicShardDrop(defeatedFloor);
+            HyperDouble goldDropped = CalculateBaseGoldDrop(exactDefeatedFloor) * (HyperDouble)variance;
+            HyperDouble shardsDropped = CalculateCosmicShardDrop(exactDefeatedFloor);
 
             _wallet.Add(CurrencyType.Gold, goldDropped);
             _wallet.Add(CurrencyType.CosmicShards, shardsDropped);
@@ -287,31 +328,39 @@ namespace CosmicOre.Numbers
                         }
                     }
 
-                    CurrentFloor += floorsToAdvance;
-                    if (CurrentFloor > HighestUnlockedFloor)
+                    ExactCurrentFloor += (HyperDouble)floorsToAdvance;
+                    if (ExactCurrentFloor.Exponent < 15)
                     {
-                        HighestUnlockedFloor = CurrentFloor;
+                        double snapped = Math.Round(ExactCurrentFloor.Mantissa * Math.Pow(10.0, (long)ExactCurrentFloor.Exponent));
+                        ExactCurrentFloor = (HyperDouble)snapped;
                     }
-                    RocksBrokenOnFloor = 0;
-                    OnFloorChanged?.Invoke(CurrentFloor);
+                    if (ExactCurrentFloor > ExactHighestUnlockedFloor)
+                    {
+                        ExactHighestUnlockedFloor = ExactCurrentFloor;
+                    }
+
+                    {
+                        // Farming sweet-spot floor
+                        RocksBrokenOnFloor = 0;
+
                 }
-                else
-                {
-                    // Farming sweet-spot floor
-                    RocksBrokenOnFloor = 0;
                 }
             }
 
             SpawnCurrentOre();
         }
-
-        private void HandleBossTimeout()
+                private void HandleBossTimeout()
         {
             int failedFloor = CurrentFloor;
             AutoAdvance = false;
-            if (CurrentFloor > 1)
+            if (ExactCurrentFloor > (HyperDouble)1.0)
             {
-                CurrentFloor--;
+                ExactCurrentFloor -= (HyperDouble)1.0;
+                if (ExactCurrentFloor.Exponent < 15)
+                {
+                    double snapped = Math.Round(ExactCurrentFloor.Mantissa * Math.Pow(10.0, (long)ExactCurrentFloor.Exponent));
+                    ExactCurrentFloor = (HyperDouble)snapped;
+                }
             }
             RocksBrokenOnFloor = 0;
             SpawnCurrentOre();
@@ -321,7 +370,7 @@ namespace CosmicOre.Numbers
 
         private void SpawnCurrentOre()
         {
-            CurrentOreMaxHp = CalculateOreMaxHp(CurrentFloor);
+            CurrentOreMaxHp = CalculateOreMaxHp(ExactCurrentFloor);
             CurrentOreHp = CurrentOreMaxHp;
 
             if (IsShieldedBossFloor)
@@ -347,10 +396,34 @@ namespace CosmicOre.Numbers
             }
         }
 
-        private static HyperDouble PowBase(double baseValue, int exponent)
+        private static bool IsMultipleOfFloor(HyperDouble floor, int divisor)
         {
-            if (exponent <= 0) return (HyperDouble)1.0;
-            double totalLog10 = exponent * Math.Log10(baseValue);
+            if (floor <= HyperDouble.Zero || divisor <= 0) return false;
+            // Astronomical floors (>= 1e15) have >= 15 trailing zeros, so every integer step is divisible by 10 and 100
+            if (floor.Exponent >= 15) return true;
+            long exact = (long)Math.Round(floor.Mantissa * Math.Pow(10.0, (long)floor.Exponent));
+            return exact > 0 && exact % divisor == 0;
+        }
+
+        private static int ToSafeIntFloor(HyperDouble floor)
+        {
+            if (floor <= HyperDouble.Zero) return 0;
+            if (floor.Exponent >= 10) return int.MaxValue;
+            double val = floor.Mantissa * Math.Pow(10.0, (long)floor.Exponent);
+            return val >= int.MaxValue ? int.MaxValue : (int)Math.Round(val);
+        }
+
+        private static HyperDouble PowBase(double baseValue, HyperDouble exponent)
+        {
+            if (exponent <= HyperDouble.Zero) return (HyperDouble)1.0;
+            double expAsDouble = exponent.Exponent >= 300
+                ? double.MaxValue
+                : exponent.Mantissa * Math.Pow(10.0, (long)exponent.Exponent);
+            double totalLog10 = expAsDouble * Math.Log10(baseValue);
+            if (double.IsInfinity(totalLog10) || totalLog10 >= (double)long.MaxValue)
+            {
+                return HyperDouble.Pow10(long.MaxValue);
+            }
             long wholeExp = (long)Math.Floor(totalLog10);
             double frac = totalLog10 - wholeExp;
             double mantissa = Math.Pow(10.0, frac);
@@ -358,3 +431,4 @@ namespace CosmicOre.Numbers
         }
     }
 }
+

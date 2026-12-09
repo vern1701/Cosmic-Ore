@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: cdd306ca64d1ee84ebfab9641341ceab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3463697575269024566
+    second: Amethyst_Cluster_16-bit_0
+  - first:
+      213: 7811551862458748778
+    second: Amethyst_Cluster_16-bit_1
+  - first:
+      213: -7480688288765739521
+    second: Amethyst_Cluster_16-bit_2
+  - first:
+      213: -2514690515383772260
+    second: Amethyst_Cluster_16-bit_3
+  - first:
+      213: 7750928334068542624
+    second: Amethyst_Cluster_16-bit_4
+  - first:
+      213: -22181528002507434
+    second: Amethyst_Cluster_16-bit_5
+  - first:
+      213: -7338537737146358182
+    second: Amethyst_Cluster_16-bit_6
+  - first:
+      213: 1659125878771277327
+    second: Amethyst_Cluster_16-bit_7
+  - first:
+      213: -646147887265747265
+    second: Amethyst_Cluster_16-bit_8
+  - first:
+      213: -3559338698594459392
+    second: Amethyst_Cluster_16-bit_9
+  - first:
+      213: -5809076341248070607
+    second: Amethyst_Cluster_16-bit_10
+  - first:
+      213: -4971024399992364289
+    second: Amethyst_Cluster_16-bit_11
+  - first:
+      213: -2558713846277817949
+    second: Amethyst_Cluster_16-bit_12
+  - first:
+      213: -1607016281515077643
+    second: Amethyst_Cluster_16-bit_13
+  - first:
+      213: 3765507420298865284
+    second: Amethyst_Cluster_16-bit_14
+  - first:
+      213: -6244920423158652283
+    second: Amethyst_Cluster_16-bit_15
+  - first:
+      213: 4208825588691887775
+    second: Amethyst_Cluster_16-bit_16
+  - first:
+      213: -4892203010619204322
+    second: Amethyst_Cluster_16-bit_17
+  - first:
+      213: -7124944800340861743
+    second: Amethyst_Cluster_16-bit_18
+  - first:
+      213: -5269156694704479523
+    second: Amethyst_Cluster_16-bit_19
+  - first:
+      213: 7974370225164053479
+    second: Amethyst_Cluster_16-bit_20
+  - first:
+      213: -2814107155150205179
+    second: Amethyst_Cluster_16-bit_21
+  - first:
+      213: -4584835803311763179
+    second: Amethyst_Cluster_16-bit_22
+  - first:
+      213: 11436413112954434
+    second: Amethyst_Cluster_16-bit_23
+  - first:
+      213: -4800231013416490080
+    second: Amethyst_Cluster_16-bit_24
+  - first:
+      213: 1894885408756596006
+    second: Amethyst_Cluster_16-bit_25
+  - first:
+      213: 4591329693393239918
+    second: Amethyst_Cluster_16-bit_26
+  - first:
+      213: 8500799667379149516
+    second: Amethyst_Cluster_16-bit_27
+  - first:
+      213: 7715117746556957031
+    second: Amethyst_Cluster_16-bit_28
+  - first:
+      213: -4980047502017557997
+    second: Amethyst_Cluster_16-bit_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 146
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc35b028697eefc0800000000000000
+      internalID: -3463697575269024566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_1
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 147
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f05621805386c60800000000000000
+      internalID: 7811551862458748778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 147
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd71b0c2a14f2890800000000000000
+      internalID: -7480688288765739521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_3
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 146
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b9186bc460a1dd0800000000000000
+      internalID: -2514690515383772260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_4
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 146
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac6aafe044d09b60800000000000000
+      internalID: 7750928334068542624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_5
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 146
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65dc5de840231bff0800000000000000
+      internalID: -22181528002507434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_6
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 146
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a56a79e2fc6482a90800000000000000
+      internalID: -7338537737146358182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_7
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 146
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ed1d14236660710800000000000000
+      internalID: 1659125878771277327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 98
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbee7238beb6807f0800000000000000
+      internalID: -646147887265747265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_9
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 98
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001e9f2df40ba9ec0800000000000000
+      internalID: -3559338698594459392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_10
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 99
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c68ce68d3026fa0800000000000000
+      internalID: -5809076341248070607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_11
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 99
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2e7a455af530bb0800000000000000
+      internalID: -4971024399992364289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_12
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 99
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9bcbe305f9d7cd0800000000000000
+      internalID: -2558713846277817949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_13
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 99
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff4600d43bb2b9e0800000000000000
+      internalID: -1607016281515077643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_14
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 99
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ae20a5c05c14430800000000000000
+      internalID: 3765507420298865284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_15
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 99
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582eb0f46f59559a0800000000000000
+      internalID: -6244920423158652283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_16
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 51
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f96ed87d290c86a30800000000000000
+      internalID: 4208825588691887775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_17
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 51
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d12f628476b1cb0800000000000000
+      internalID: -4892203010619204322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_18
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 51
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc9a63247c1f1d90800000000000000
+      internalID: -7124944800340861743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_19
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 50
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2a44247e130e6b0800000000000000
+      internalID: -5269156694704479523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_20
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 50
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebea524877aaae60800000000000000
+      internalID: 7974370225164053479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_21
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 50
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f0361c37842f8d0800000000000000
+      internalID: -2814107155150205179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_22
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 50
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5111c1ed0246f50c0800000000000000
+      internalID: -4584835803311763179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_23
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 50
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e2a1d6b51a82000800000000000000
+      internalID: 11436413112954434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_24
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 2
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab2f757357226db0800000000000000
+      internalID: -4800231013416490080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_25
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 2
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62df10f5d3cfb4a10800000000000000
+      internalID: 1894885408756596006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_26
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 2
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f386db70ea7bf30800000000000000
+      internalID: 4591329693393239918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_27
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 2
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca94e02248e8f570800000000000000
+      internalID: 8500799667379149516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_28
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 2
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761f6dbc6ba911b60800000000000000
+      internalID: 7715117746556957031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Cluster_16-bit_29
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 2
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a0cadae2153eab0800000000000000
+      internalID: -4980047502017557997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Amethyst_Cluster_16-bit_0: -3463697575269024566
+      Amethyst_Cluster_16-bit_1: 7811551862458748778
+      Amethyst_Cluster_16-bit_10: -5809076341248070607
+      Amethyst_Cluster_16-bit_11: -4971024399992364289
+      Amethyst_Cluster_16-bit_12: -2558713846277817949
+      Amethyst_Cluster_16-bit_13: -1607016281515077643
+      Amethyst_Cluster_16-bit_14: 3765507420298865284
+      Amethyst_Cluster_16-bit_15: -6244920423158652283
+      Amethyst_Cluster_16-bit_16: 4208825588691887775
+      Amethyst_Cluster_16-bit_17: -4892203010619204322
+      Amethyst_Cluster_16-bit_18: -7124944800340861743
+      Amethyst_Cluster_16-bit_19: -5269156694704479523
+      Amethyst_Cluster_16-bit_2: -7480688288765739521
+      Amethyst_Cluster_16-bit_20: 7974370225164053479
+      Amethyst_Cluster_16-bit_21: -2814107155150205179
+      Amethyst_Cluster_16-bit_22: -4584835803311763179
+      Amethyst_Cluster_16-bit_23: 11436413112954434
+      Amethyst_Cluster_16-bit_24: -4800231013416490080
+      Amethyst_Cluster_16-bit_25: 1894885408756596006
+      Amethyst_Cluster_16-bit_26: 4591329693393239918
+      Amethyst_Cluster_16-bit_27: 8500799667379149516
+      Amethyst_Cluster_16-bit_28: 7715117746556957031
+      Amethyst_Cluster_16-bit_29: -4980047502017557997
+      Amethyst_Cluster_16-bit_3: -2514690515383772260
+      Amethyst_Cluster_16-bit_4: 7750928334068542624
+      Amethyst_Cluster_16-bit_5: -22181528002507434
+      Amethyst_Cluster_16-bit_6: -7338537737146358182
+      Amethyst_Cluster_16-bit_7: 1659125878771277327
+      Amethyst_Cluster_16-bit_8: -646147887265747265
+      Amethyst_Cluster_16-bit_9: -3559338698594459392
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

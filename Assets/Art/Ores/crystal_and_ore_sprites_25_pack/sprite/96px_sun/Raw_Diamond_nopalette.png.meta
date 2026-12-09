@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: b8d43b04f42b8c44ab4efb4b425d2a26
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7619395720324113818
+    second: Raw_Diamond_nopalette_0
+  - first:
+      213: -8217510377066123893
+    second: Raw_Diamond_nopalette_1
+  - first:
+      213: -4852815905244121875
+    second: Raw_Diamond_nopalette_2
+  - first:
+      213: 3785490248708085520
+    second: Raw_Diamond_nopalette_3
+  - first:
+      213: -5346640996511438349
+    second: Raw_Diamond_nopalette_4
+  - first:
+      213: -7160735758563620742
+    second: Raw_Diamond_nopalette_5
+  - first:
+      213: -520951009321701340
+    second: Raw_Diamond_nopalette_6
+  - first:
+      213: 7814598742343275030
+    second: Raw_Diamond_nopalette_7
+  - first:
+      213: -4777126700358638245
+    second: Raw_Diamond_nopalette_8
+  - first:
+      213: -5121135547376219094
+    second: Raw_Diamond_nopalette_9
+  - first:
+      213: -3471669642698539248
+    second: Raw_Diamond_nopalette_10
+  - first:
+      213: 7201342804748421714
+    second: Raw_Diamond_nopalette_11
+  - first:
+      213: 3916484572141743416
+    second: Raw_Diamond_nopalette_12
+  - first:
+      213: 4791229260311267505
+    second: Raw_Diamond_nopalette_13
+  - first:
+      213: -3687987774848075653
+    second: Raw_Diamond_nopalette_14
+  - first:
+      213: -8401869195453545436
+    second: Raw_Diamond_nopalette_15
+  - first:
+      213: 458368592089381281
+    second: Raw_Diamond_nopalette_16
+  - first:
+      213: -3490585355872504087
+    second: Raw_Diamond_nopalette_17
+  - first:
+      213: 8948612778791093212
+    second: Raw_Diamond_nopalette_18
+  - first:
+      213: -4036509909322855349
+    second: Raw_Diamond_nopalette_19
+  - first:
+      213: -3933182893050936139
+    second: Raw_Diamond_nopalette_20
+  - first:
+      213: -3242298912860357971
+    second: Raw_Diamond_nopalette_21
+  - first:
+      213: -698082468886291238
+    second: Raw_Diamond_nopalette_22
+  - first:
+      213: -8115775609043527305
+    second: Raw_Diamond_nopalette_23
+  - first:
+      213: 6964559999575883548
+    second: Raw_Diamond_nopalette_24
+  - first:
+      213: 5527305501467334893
+    second: Raw_Diamond_nopalette_25
+  - first:
+      213: 4819303984077628347
+    second: Raw_Diamond_nopalette_26
+  - first:
+      213: -4661093950974770614
+    second: Raw_Diamond_nopalette_27
+  - first:
+      213: -7763342679647166635
+    second: Raw_Diamond_nopalette_28
+  - first:
+      213: -4445358820460383090
+    second: Raw_Diamond_nopalette_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 293
+        width: 66
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95ec01d9088db960800000000000000
+      internalID: 7619395720324113818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 292
+        width: 66
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d23eca9d985fd80800000000000000
+      internalID: -8217510377066123893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_2
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 292
+        width: 68
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4fe8f35a557acb0800000000000000
+      internalID: -4852815905244121875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_3
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 291
+        width: 68
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01753f62353c88430800000000000000
+      internalID: 3785490248708085520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_4
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 292
+        width: 71
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f92565675aecc5b0800000000000000
+      internalID: -5346640996511438349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_5
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 292
+        width: 70
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a78c06c44c4ff9c90800000000000000
+      internalID: -7160735758563620742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_6
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 293
+        width: 67
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420bfff21d535c8f0800000000000000
+      internalID: -520951009321701340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_7
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 293
+        width: 66
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612d5931728037c60800000000000000
+      internalID: 7814598742343275030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_8
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 197
+        width: 66
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55e61a839c34bdb0800000000000000
+      internalID: -4777126700358638245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_9
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 197
+        width: 67
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cc3044a521ee8b0800000000000000
+      internalID: -5121135547376219094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_10
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 197
+        width: 68
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f32798ad622dfc0800000000000000
+      internalID: -3471669642698539248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_11
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 197
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a48d6602f40f360800000000000000
+      internalID: 7201342804748421714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_12
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 196
+        width: 68
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d6ecac7f52a5630800000000000000
+      internalID: 3916484572141743416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_13
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 196
+        width: 65
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b88f4290addd7240800000000000000
+      internalID: 4791229260311267505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_14
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 197
+        width: 65
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78723898a2a1dcc0800000000000000
+      internalID: -3687987774848075653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_15
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 197
+        width: 66
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424c1b35b70966b80800000000000000
+      internalID: -8401869195453545436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_16
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 101
+        width: 66
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9fea35ec37c5600800000000000000
+      internalID: 458368592089381281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_17
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 101
+        width: 68
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6f90ddc13fe8fc0800000000000000
+      internalID: -3490585355872504087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_18
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 101
+        width: 68
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd34d5819ebdf2c70800000000000000
+      internalID: 8948612778791093212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_19
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 101
+        width: 71
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c8772bf9f6bf7c0800000000000000
+      internalID: -4036509909322855349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_20
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 101
+        width: 70
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b44e076ff68a69c0800000000000000
+      internalID: -3933182893050936139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_21
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 101
+        width: 67
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daab253315a0103d0800000000000000
+      internalID: -3242298912860357971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_22
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 101
+        width: 66
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adcda1271b9ef46f0800000000000000
+      internalID: -698082468886291238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_23
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 101
+        width: 66
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7795e223519fe5f80800000000000000
+      internalID: -8115775609043527305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_24
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 5
+        width: 67
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f7d977b6617a060800000000000000
+      internalID: 6964559999575883548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_25
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 5
+        width: 69
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8d504911fe4bc40800000000000000
+      internalID: 5527305501467334893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_26
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 4
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb36293907b91e240800000000000000
+      internalID: 4819303984077628347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_27
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 4
+        width: 68
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a424d634fb7705fb0800000000000000
+      internalID: -4661093950974770614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_28
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 5
+        width: 65
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f500ef6f0134490800000000000000
+      internalID: -7763342679647166635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_nopalette_29
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 5
+        width: 65
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e843f4f84b9ee42c0800000000000000
+      internalID: -4445358820460383090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Raw_Diamond_nopalette_0: 7619395720324113818
+      Raw_Diamond_nopalette_1: -8217510377066123893
+      Raw_Diamond_nopalette_10: -3471669642698539248
+      Raw_Diamond_nopalette_11: 7201342804748421714
+      Raw_Diamond_nopalette_12: 3916484572141743416
+      Raw_Diamond_nopalette_13: 4791229260311267505
+      Raw_Diamond_nopalette_14: -3687987774848075653
+      Raw_Diamond_nopalette_15: -8401869195453545436
+      Raw_Diamond_nopalette_16: 458368592089381281
+      Raw_Diamond_nopalette_17: -3490585355872504087
+      Raw_Diamond_nopalette_18: 8948612778791093212
+      Raw_Diamond_nopalette_19: -4036509909322855349
+      Raw_Diamond_nopalette_2: -4852815905244121875
+      Raw_Diamond_nopalette_20: -3933182893050936139
+      Raw_Diamond_nopalette_21: -3242298912860357971
+      Raw_Diamond_nopalette_22: -698082468886291238
+      Raw_Diamond_nopalette_23: -8115775609043527305
+      Raw_Diamond_nopalette_24: 6964559999575883548
+      Raw_Diamond_nopalette_25: 5527305501467334893
+      Raw_Diamond_nopalette_26: 4819303984077628347
+      Raw_Diamond_nopalette_27: -4661093950974770614
+      Raw_Diamond_nopalette_28: -7763342679647166635
+      Raw_Diamond_nopalette_29: -4445358820460383090
+      Raw_Diamond_nopalette_3: 3785490248708085520
+      Raw_Diamond_nopalette_4: -5346640996511438349
+      Raw_Diamond_nopalette_5: -7160735758563620742
+      Raw_Diamond_nopalette_6: -520951009321701340
+      Raw_Diamond_nopalette_7: 7814598742343275030
+      Raw_Diamond_nopalette_8: -4777126700358638245
+      Raw_Diamond_nopalette_9: -5121135547376219094
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

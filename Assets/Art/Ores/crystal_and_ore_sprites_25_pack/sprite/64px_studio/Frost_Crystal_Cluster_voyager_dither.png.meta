@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: ce17e67a1bbed314696c96a43e96d896
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6711511048747421641
+    second: Frost_Crystal_Cluster_voyager_dither_0
+  - first:
+      213: 680694559102209805
+    second: Frost_Crystal_Cluster_voyager_dither_1
+  - first:
+      213: -2655995604269170406
+    second: Frost_Crystal_Cluster_voyager_dither_2
+  - first:
+      213: -1405860362067861811
+    second: Frost_Crystal_Cluster_voyager_dither_3
+  - first:
+      213: 6088969763851116797
+    second: Frost_Crystal_Cluster_voyager_dither_4
+  - first:
+      213: 2597937014289227337
+    second: Frost_Crystal_Cluster_voyager_dither_5
+  - first:
+      213: 2381592957740133320
+    second: Frost_Crystal_Cluster_voyager_dither_6
+  - first:
+      213: -5309294293608571409
+    second: Frost_Crystal_Cluster_voyager_dither_7
+  - first:
+      213: -7180062132709489874
+    second: Frost_Crystal_Cluster_voyager_dither_8
+  - first:
+      213: -8515913595236711074
+    second: Frost_Crystal_Cluster_voyager_dither_9
+  - first:
+      213: -3962148291629092314
+    second: Frost_Crystal_Cluster_voyager_dither_10
+  - first:
+      213: 5504874715430282846
+    second: Frost_Crystal_Cluster_voyager_dither_11
+  - first:
+      213: 3442172046018709221
+    second: Frost_Crystal_Cluster_voyager_dither_12
+  - first:
+      213: -5697605749752016864
+    second: Frost_Crystal_Cluster_voyager_dither_13
+  - first:
+      213: 4328355888377047044
+    second: Frost_Crystal_Cluster_voyager_dither_14
+  - first:
+      213: 1673850992356222399
+    second: Frost_Crystal_Cluster_voyager_dither_15
+  - first:
+      213: -9033779801578787390
+    second: Frost_Crystal_Cluster_voyager_dither_16
+  - first:
+      213: -1303486534418427077
+    second: Frost_Crystal_Cluster_voyager_dither_17
+  - first:
+      213: -3184928560748971639
+    second: Frost_Crystal_Cluster_voyager_dither_18
+  - first:
+      213: -9193550989230520076
+    second: Frost_Crystal_Cluster_voyager_dither_19
+  - first:
+      213: 4741593353219102592
+    second: Frost_Crystal_Cluster_voyager_dither_20
+  - first:
+      213: -3221582258756704080
+    second: Frost_Crystal_Cluster_voyager_dither_21
+  - first:
+      213: -8305934503002862183
+    second: Frost_Crystal_Cluster_voyager_dither_22
+  - first:
+      213: 1061994949154445681
+    second: Frost_Crystal_Cluster_voyager_dither_23
+  - first:
+      213: 6483518624432463750
+    second: Frost_Crystal_Cluster_voyager_dither_24
+  - first:
+      213: 8303256449973681799
+    second: Frost_Crystal_Cluster_voyager_dither_25
+  - first:
+      213: -1307419805388663170
+    second: Frost_Crystal_Cluster_voyager_dither_26
+  - first:
+      213: 1207490804592538866
+    second: Frost_Crystal_Cluster_voyager_dither_27
+  - first:
+      213: -9088550252244739370
+    second: Frost_Crystal_Cluster_voyager_dither_28
+  - first:
+      213: -3381770687633324667
+    second: Frost_Crystal_Cluster_voyager_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 195
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730fc41a24cebd2a0800000000000000
+      internalID: -6711511048747421641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_1
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 194
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f04d35810527900800000000000000
+      internalID: 680694559102209805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_2
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 194
+        width: 41
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11898ae112042bd0800000000000000
+      internalID: -2655995604269170406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 194
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce942303716d7ce0800000000000000
+      internalID: -1405860362067861811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_4
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 194
+        width: 41
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0a07e4dbd508450800000000000000
+      internalID: 6088969763851116797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_5
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 195
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e5c8533f9bd0420800000000000000
+      internalID: 2597937014289227337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_6
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 195
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb2ca54d2e1d0120800000000000000
+      internalID: 2381592957740133320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_7
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 195
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fedd37548f89156b0800000000000000
+      internalID: -5309294293608571409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 131
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e230e9a288b4b5c90800000000000000
+      internalID: -7180062132709489874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_9
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 131
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e550ff154b561d980800000000000000
+      internalID: -8515913595236711074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_10
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 131
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622f6020f1f9309c0800000000000000
+      internalID: -3962148291629092314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_11
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 130
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56604a336e356c40800000000000000
+      internalID: 5504874715430282846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_12
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 130
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e689ba0d3d05cf20800000000000000
+      internalID: 3442172046018709221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_13
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 130
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020decff1c90ee0b0800000000000000
+      internalID: -5697605749752016864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_14
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 130
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4082f247fb8611c30800000000000000
+      internalID: 4328355888377047044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_15
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 130
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5e35eeb96ba3710800000000000000
+      internalID: 1673850992356222399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 66
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd2ccb222191a280800000000000000
+      internalID: -9033779801578787390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_17
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 66
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b331c7237e519ede0800000000000000
+      internalID: -1303486534418427077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_18
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 66
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989bf85395cdcc3d0800000000000000
+      internalID: -3184928560748971639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_19
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 66
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f84976b512f96080800000000000000
+      internalID: -9193550989230520076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_20
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 67
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0875aff58068dc140800000000000000
+      internalID: 4741593353219102592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_21
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 67
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b82b1c1104aa43d0800000000000000
+      internalID: -3221582258756704080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_22
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 67
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d8ad483946bbc80800000000000000
+      internalID: -8305934503002862183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_23
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 67
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1791c9197c6fcbe00800000000000000
+      internalID: 1061994949154445681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_24
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 3
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f1de776d51af950800000000000000
+      internalID: 6483518624432463750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_25
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 3
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ef6abafb71b3370800000000000000
+      internalID: 8303256449973681799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_26
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 3
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e769f7f2d9c1bdde0800000000000000
+      internalID: -1307419805388663170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_27
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 3
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4f94d3d7ed1c010800000000000000
+      internalID: 1207490804592538866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_28
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 3
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da5aa3e2bbfed180800000000000000
+      internalID: -9088550252244739370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_dither_29
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 3
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58589cb1a798111d0800000000000000
+      internalID: -3381770687633324667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Frost_Crystal_Cluster_voyager_dither_0: -6711511048747421641
+      Frost_Crystal_Cluster_voyager_dither_1: 680694559102209805
+      Frost_Crystal_Cluster_voyager_dither_10: -3962148291629092314
+      Frost_Crystal_Cluster_voyager_dither_11: 5504874715430282846
+      Frost_Crystal_Cluster_voyager_dither_12: 3442172046018709221
+      Frost_Crystal_Cluster_voyager_dither_13: -5697605749752016864
+      Frost_Crystal_Cluster_voyager_dither_14: 4328355888377047044
+      Frost_Crystal_Cluster_voyager_dither_15: 1673850992356222399
+      Frost_Crystal_Cluster_voyager_dither_16: -9033779801578787390
+      Frost_Crystal_Cluster_voyager_dither_17: -1303486534418427077
+      Frost_Crystal_Cluster_voyager_dither_18: -3184928560748971639
+      Frost_Crystal_Cluster_voyager_dither_19: -9193550989230520076
+      Frost_Crystal_Cluster_voyager_dither_2: -2655995604269170406
+      Frost_Crystal_Cluster_voyager_dither_20: 4741593353219102592
+      Frost_Crystal_Cluster_voyager_dither_21: -3221582258756704080
+      Frost_Crystal_Cluster_voyager_dither_22: -8305934503002862183
+      Frost_Crystal_Cluster_voyager_dither_23: 1061994949154445681
+      Frost_Crystal_Cluster_voyager_dither_24: 6483518624432463750
+      Frost_Crystal_Cluster_voyager_dither_25: 8303256449973681799
+      Frost_Crystal_Cluster_voyager_dither_26: -1307419805388663170
+      Frost_Crystal_Cluster_voyager_dither_27: 1207490804592538866
+      Frost_Crystal_Cluster_voyager_dither_28: -9088550252244739370
+      Frost_Crystal_Cluster_voyager_dither_29: -3381770687633324667
+      Frost_Crystal_Cluster_voyager_dither_3: -1405860362067861811
+      Frost_Crystal_Cluster_voyager_dither_4: 6088969763851116797
+      Frost_Crystal_Cluster_voyager_dither_5: 2597937014289227337
+      Frost_Crystal_Cluster_voyager_dither_6: 2381592957740133320
+      Frost_Crystal_Cluster_voyager_dither_7: -5309294293608571409
+      Frost_Crystal_Cluster_voyager_dither_8: -7180062132709489874
+      Frost_Crystal_Cluster_voyager_dither_9: -8515913595236711074
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

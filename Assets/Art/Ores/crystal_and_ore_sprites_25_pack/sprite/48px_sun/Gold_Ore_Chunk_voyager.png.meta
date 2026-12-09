@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 5880815dbf2a62041b15f8d9dbf2a4d2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5862958287472275993
+    second: Gold_Ore_Chunk_voyager_0
+  - first:
+      213: 469158293905426885
+    second: Gold_Ore_Chunk_voyager_1
+  - first:
+      213: 565395528463431465
+    second: Gold_Ore_Chunk_voyager_2
+  - first:
+      213: 5956856723939375411
+    second: Gold_Ore_Chunk_voyager_3
+  - first:
+      213: 2370014163956235014
+    second: Gold_Ore_Chunk_voyager_4
+  - first:
+      213: 6436820476086384716
+    second: Gold_Ore_Chunk_voyager_5
+  - first:
+      213: -4750848437583837916
+    second: Gold_Ore_Chunk_voyager_6
+  - first:
+      213: 773829619699708295
+    second: Gold_Ore_Chunk_voyager_7
+  - first:
+      213: -3964146970072566681
+    second: Gold_Ore_Chunk_voyager_8
+  - first:
+      213: 2179485957596909574
+    second: Gold_Ore_Chunk_voyager_9
+  - first:
+      213: -9032155094305482932
+    second: Gold_Ore_Chunk_voyager_10
+  - first:
+      213: 8730163825991172249
+    second: Gold_Ore_Chunk_voyager_11
+  - first:
+      213: -2012541497887620061
+    second: Gold_Ore_Chunk_voyager_12
+  - first:
+      213: -8445966809992117502
+    second: Gold_Ore_Chunk_voyager_13
+  - first:
+      213: -5955800158518443992
+    second: Gold_Ore_Chunk_voyager_14
+  - first:
+      213: -6501281667394810573
+    second: Gold_Ore_Chunk_voyager_15
+  - first:
+      213: -6774019042127644854
+    second: Gold_Ore_Chunk_voyager_16
+  - first:
+      213: -1191670369808584817
+    second: Gold_Ore_Chunk_voyager_17
+  - first:
+      213: 4300673831235044078
+    second: Gold_Ore_Chunk_voyager_18
+  - first:
+      213: 5073863066629119564
+    second: Gold_Ore_Chunk_voyager_19
+  - first:
+      213: -5687503480970055854
+    second: Gold_Ore_Chunk_voyager_20
+  - first:
+      213: -7378590038100785649
+    second: Gold_Ore_Chunk_voyager_21
+  - first:
+      213: -811698999439130523
+    second: Gold_Ore_Chunk_voyager_22
+  - first:
+      213: -9121786683321651381
+    second: Gold_Ore_Chunk_voyager_23
+  - first:
+      213: 5964548266251947187
+    second: Gold_Ore_Chunk_voyager_24
+  - first:
+      213: -3956380740219861151
+    second: Gold_Ore_Chunk_voyager_25
+  - first:
+      213: -1114023462622729003
+    second: Gold_Ore_Chunk_voyager_26
+  - first:
+      213: -2638712141029033487
+    second: Gold_Ore_Chunk_voyager_27
+  - first:
+      213: 7792696349288507243
+    second: Gold_Ore_Chunk_voyager_28
+  - first:
+      213: -379260791129836618
+    second: Gold_Ore_Chunk_voyager_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 146
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912b7b9cf796d5150800000000000000
+      internalID: 5862958287472275993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 145
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c949ab8bf8c28600800000000000000
+      internalID: 469158293905426885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_2
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 145
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92738afcc30b8d700800000000000000
+      internalID: 565395528463431465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_3
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 145
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339bd4031a10ba250800000000000000
+      internalID: 5956856723939375411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_4
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 145
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b7143435bf3e020800000000000000
+      internalID: 2370014163956235014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_5
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 145
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48f6188e1e245950800000000000000
+      internalID: 6436820476086384716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_6
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 146
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42588106488911eb0800000000000000
+      internalID: -4750848437583837916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_7
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 146
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78170ee60f13dba00800000000000000
+      internalID: 773829619699708295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_8
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 98
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764326b65558cf8c0800000000000000
+      internalID: -3964146970072566681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_9
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 98
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60014875ee61f3e10800000000000000
+      internalID: 2179485957596909574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_10
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 98
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47dfafcbc657a280800000000000000
+      internalID: -9032155094305482932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_11
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 98
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9904b2fceb5c72970800000000000000
+      internalID: 8730163825991172249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_12
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 97
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3240daaab240214e0800000000000000
+      internalID: -2012541497887620061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_13
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 97
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2034ea95fe5e9ca80800000000000000
+      internalID: -8445966809992117502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_14
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 97
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8200b4e9f4fb85da0800000000000000
+      internalID: -5955800158518443992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_15
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 98
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d4c2ec4cec6c5a0800000000000000
+      internalID: -6501281667394810573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 50
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47ff3c4299ddf1a0800000000000000
+      internalID: -6774019042127644854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_17
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 50
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f6336cc16567fe0800000000000000
+      internalID: -1191670369808584817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_18
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 49
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2459540101fab30800000000000000
+      internalID: 4300673831235044078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_19
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 49
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e176d939bf96640800000000000000
+      internalID: 5073863066629119564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_20
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 50
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f6bfdb7bde111b0800000000000000
+      internalID: -5687503480970055854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_21
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 50
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0644cb247bf99990800000000000000
+      internalID: -7378590038100785649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_22
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 50
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56004e18f044cb4f0800000000000000
+      internalID: -811698999439130523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_23
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 50
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f69bf3757e86180800000000000000
+      internalID: -9121786683321651381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_24
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 2
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc8e9feb0556c250800000000000000
+      internalID: 5964548266251947187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_25
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1
+        width: 37
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1678ff6bdac1819c0800000000000000
+      internalID: -3956380740219861151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_26
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dcebe620913a80f0800000000000000
+      internalID: -1114023462622729003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_27
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1
+        width: 37
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f93479c949616bd0800000000000000
+      internalID: -2638712141029033487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_28
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 2
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6723ddca08352c60800000000000000
+      internalID: 7792696349288507243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_voyager_29
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 2
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3f873e1589cbaf0800000000000000
+      internalID: -379260791129836618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gold_Ore_Chunk_voyager_0: 5862958287472275993
+      Gold_Ore_Chunk_voyager_1: 469158293905426885
+      Gold_Ore_Chunk_voyager_10: -9032155094305482932
+      Gold_Ore_Chunk_voyager_11: 8730163825991172249
+      Gold_Ore_Chunk_voyager_12: -2012541497887620061
+      Gold_Ore_Chunk_voyager_13: -8445966809992117502
+      Gold_Ore_Chunk_voyager_14: -5955800158518443992
+      Gold_Ore_Chunk_voyager_15: -6501281667394810573
+      Gold_Ore_Chunk_voyager_16: -6774019042127644854
+      Gold_Ore_Chunk_voyager_17: -1191670369808584817
+      Gold_Ore_Chunk_voyager_18: 4300673831235044078
+      Gold_Ore_Chunk_voyager_19: 5073863066629119564
+      Gold_Ore_Chunk_voyager_2: 565395528463431465
+      Gold_Ore_Chunk_voyager_20: -5687503480970055854
+      Gold_Ore_Chunk_voyager_21: -7378590038100785649
+      Gold_Ore_Chunk_voyager_22: -811698999439130523
+      Gold_Ore_Chunk_voyager_23: -9121786683321651381
+      Gold_Ore_Chunk_voyager_24: 5964548266251947187
+      Gold_Ore_Chunk_voyager_25: -3956380740219861151
+      Gold_Ore_Chunk_voyager_26: -1114023462622729003
+      Gold_Ore_Chunk_voyager_27: -2638712141029033487
+      Gold_Ore_Chunk_voyager_28: 7792696349288507243
+      Gold_Ore_Chunk_voyager_29: -379260791129836618
+      Gold_Ore_Chunk_voyager_3: 5956856723939375411
+      Gold_Ore_Chunk_voyager_4: 2370014163956235014
+      Gold_Ore_Chunk_voyager_5: 6436820476086384716
+      Gold_Ore_Chunk_voyager_6: -4750848437583837916
+      Gold_Ore_Chunk_voyager_7: 773829619699708295
+      Gold_Ore_Chunk_voyager_8: -3964146970072566681
+      Gold_Ore_Chunk_voyager_9: 2179485957596909574
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

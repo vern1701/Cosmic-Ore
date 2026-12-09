@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: dad36b9308ed75e439c23f3426c1ab4d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2922713021968300240
+    second: Mana_Crystal_voyager_0
+  - first:
+      213: 1211662811986068428
+    second: Mana_Crystal_voyager_1
+  - first:
+      213: 8138005383464441246
+    second: Mana_Crystal_voyager_2
+  - first:
+      213: -6391159260641433447
+    second: Mana_Crystal_voyager_3
+  - first:
+      213: 2580214217242588575
+    second: Mana_Crystal_voyager_4
+  - first:
+      213: -6371798537403774927
+    second: Mana_Crystal_voyager_5
+  - first:
+      213: 1811615990364633544
+    second: Mana_Crystal_voyager_6
+  - first:
+      213: 7491926227865787350
+    second: Mana_Crystal_voyager_7
+  - first:
+      213: -4009272934786255912
+    second: Mana_Crystal_voyager_8
+  - first:
+      213: 4190018310476059283
+    second: Mana_Crystal_voyager_9
+  - first:
+      213: 3264094540230201126
+    second: Mana_Crystal_voyager_10
+  - first:
+      213: 3063392440707212514
+    second: Mana_Crystal_voyager_11
+  - first:
+      213: -1364363829469949728
+    second: Mana_Crystal_voyager_12
+  - first:
+      213: 8157717720065529560
+    second: Mana_Crystal_voyager_13
+  - first:
+      213: 2412499353177012602
+    second: Mana_Crystal_voyager_14
+  - first:
+      213: -2766795853899510766
+    second: Mana_Crystal_voyager_15
+  - first:
+      213: -287235682373447841
+    second: Mana_Crystal_voyager_16
+  - first:
+      213: -1808041040997500182
+    second: Mana_Crystal_voyager_17
+  - first:
+      213: 8431245017088222864
+    second: Mana_Crystal_voyager_18
+  - first:
+      213: 5748255212647522979
+    second: Mana_Crystal_voyager_19
+  - first:
+      213: 9024098720308925382
+    second: Mana_Crystal_voyager_20
+  - first:
+      213: 9008267188519020247
+    second: Mana_Crystal_voyager_21
+  - first:
+      213: -5781834950270762473
+    second: Mana_Crystal_voyager_22
+  - first:
+      213: -3537023278175469789
+    second: Mana_Crystal_voyager_23
+  - first:
+      213: -54012934340411584
+    second: Mana_Crystal_voyager_24
+  - first:
+      213: 1365695309816100937
+    second: Mana_Crystal_voyager_25
+  - first:
+      213: 1253673113802788966
+    second: Mana_Crystal_voyager_26
+  - first:
+      213: -1727756672175905707
+    second: Mana_Crystal_voyager_27
+  - first:
+      213: 3030064736271814891
+    second: Mana_Crystal_voyager_28
+  - first:
+      213: -8298770139996853977
+    second: Mana_Crystal_voyager_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 194
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d834de12009f8820800000000000000
+      internalID: 2922713021968300240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 195
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc30bf768e0b0d010800000000000000
+      internalID: 1211662811986068428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_2
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 194
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e955d9d77c000f070800000000000000
+      internalID: 8138005383464441246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_3
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 194
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998e486a38a0e47a0800000000000000
+      internalID: -6391159260641433447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_4
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 194
+        width: 41
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f953827f823cec320800000000000000
+      internalID: 2580214217242588575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_5
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 194
+        width: 41
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138c1bd4df2d297a0800000000000000
+      internalID: -6371798537403774927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_6
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 195
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9f9171527242910800000000000000
+      internalID: 1811615990364633544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_7
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 195
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db5f57d53ba8f760800000000000000
+      internalID: 7491926227865787350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_8
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 131
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d33a7202833c58c0800000000000000
+      internalID: -4009272934786255912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_9
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 130
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392de46247fe52a30800000000000000
+      internalID: 4190018310476059283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_10
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 130
+        width: 39
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f86bfb0b46c4d20800000000000000
+      internalID: 3264094540230201126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_11
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 130
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e468fbb13b538a20800000000000000
+      internalID: 3063392440707212514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_12
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 130
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e05d08635ec01de0800000000000000
+      internalID: -1364363829469949728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_13
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 130
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d65a628b09063170800000000000000
+      internalID: 8157717720065529560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_14
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 131
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79b9f6316bea7120800000000000000
+      internalID: 2412499353177012602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_15
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 131
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ccb4a74dd5a99d0800000000000000
+      internalID: -2766795853899510766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 67
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f40513ba8830cf0800000000000000
+      internalID: -287235682373447841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_17
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 66
+        width: 39
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea340ca04c88e6e0800000000000000
+      internalID: -1808041040997500182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_18
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 66
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09663d12cacc10570800000000000000
+      internalID: 8431245017088222864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_19
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 66
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2a42c09a7e5cf40800000000000000
+      internalID: 5748255212647522979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_20
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 67
+        width: 41
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3121279f90c3d70800000000000000
+      internalID: 9024098720308925382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_21
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 67
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6ab75b74bc30d70800000000000000
+      internalID: 9008267188519020247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_22
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 67
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7124c270fbbc2cfa0800000000000000
+      internalID: -5781834950270762473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_23
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 66
+        width: 36
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f30168118f9eec0800000000000000
+      internalID: -3537023278175469789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_24
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 3
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ffc5bb58b104ff0800000000000000
+      internalID: -54012934340411584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_25
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 2
+        width: 39
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948710506ace3f210800000000000000
+      internalID: 1365695309816100937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_26
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 2
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6605ca40e01f56110800000000000000
+      internalID: 1253673113802788966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_27
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 2
+        width: 39
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554e4a0f576c508e0800000000000000
+      internalID: -1727756672175905707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_28
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 2
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be05bebd2d3fc0a20800000000000000
+      internalID: 3030064736271814891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_29
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 2
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7296ed4c688d4dc80800000000000000
+      internalID: -8298770139996853977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mana_Crystal_voyager_0: 2922713021968300240
+      Mana_Crystal_voyager_1: 1211662811986068428
+      Mana_Crystal_voyager_10: 3264094540230201126
+      Mana_Crystal_voyager_11: 3063392440707212514
+      Mana_Crystal_voyager_12: -1364363829469949728
+      Mana_Crystal_voyager_13: 8157717720065529560
+      Mana_Crystal_voyager_14: 2412499353177012602
+      Mana_Crystal_voyager_15: -2766795853899510766
+      Mana_Crystal_voyager_16: -287235682373447841
+      Mana_Crystal_voyager_17: -1808041040997500182
+      Mana_Crystal_voyager_18: 8431245017088222864
+      Mana_Crystal_voyager_19: 5748255212647522979
+      Mana_Crystal_voyager_2: 8138005383464441246
+      Mana_Crystal_voyager_20: 9024098720308925382
+      Mana_Crystal_voyager_21: 9008267188519020247
+      Mana_Crystal_voyager_22: -5781834950270762473
+      Mana_Crystal_voyager_23: -3537023278175469789
+      Mana_Crystal_voyager_24: -54012934340411584
+      Mana_Crystal_voyager_25: 1365695309816100937
+      Mana_Crystal_voyager_26: 1253673113802788966
+      Mana_Crystal_voyager_27: -1727756672175905707
+      Mana_Crystal_voyager_28: 3030064736271814891
+      Mana_Crystal_voyager_29: -8298770139996853977
+      Mana_Crystal_voyager_3: -6391159260641433447
+      Mana_Crystal_voyager_4: 2580214217242588575
+      Mana_Crystal_voyager_5: -6371798537403774927
+      Mana_Crystal_voyager_6: 1811615990364633544
+      Mana_Crystal_voyager_7: 7491926227865787350
+      Mana_Crystal_voyager_8: -4009272934786255912
+      Mana_Crystal_voyager_9: 4190018310476059283
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

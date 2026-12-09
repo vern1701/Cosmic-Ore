@@ -12,7 +12,8 @@ namespace CosmicOre.Numbers
         [SerializeField] private Text damageText;
         [SerializeField] private Button buyButton;
         [SerializeField] private Text costText;
-
+        [SerializeField] private CosmicOreIconLibrary iconLibrary;
+        [SerializeField] private Image pickaxeIconImage;
         private int _pickaxeIndex;
         private Action<int> _onBuyClicked;
 
@@ -43,6 +44,11 @@ namespace CosmicOre.Numbers
             if (model == null || _pickaxeIndex < 0 || _pickaxeIndex >= model.Count) return;
 
             PickaxeEntry entry = model.Pickaxes[_pickaxeIndex];
+            if (pickaxeIconImage != null && iconLibrary != null)
+            {
+                pickaxeIconImage.sprite = iconLibrary.GetPickaxeIcon(entry.Name, _pickaxeIndex);
+                pickaxeIconImage.enabled = pickaxeIconImage.sprite != null;
+            }
             bool isAvailable = model.IsPickaxeAvailableToBuy(_pickaxeIndex);
 
             if (!isAvailable)

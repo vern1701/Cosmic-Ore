@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: cb4c5119fba77cc499ae2348c6b95944
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7575960987031427799
+    second: Silver_Ore_Chunk_16-bit_dither_0
+  - first:
+      213: 5204191756694486490
+    second: Silver_Ore_Chunk_16-bit_dither_1
+  - first:
+      213: 1944092944381887845
+    second: Silver_Ore_Chunk_16-bit_dither_2
+  - first:
+      213: -8758611354518951050
+    second: Silver_Ore_Chunk_16-bit_dither_3
+  - first:
+      213: -1616821372958621120
+    second: Silver_Ore_Chunk_16-bit_dither_4
+  - first:
+      213: -3247638272864050656
+    second: Silver_Ore_Chunk_16-bit_dither_5
+  - first:
+      213: -1107514073638018617
+    second: Silver_Ore_Chunk_16-bit_dither_6
+  - first:
+      213: -6139896635542513414
+    second: Silver_Ore_Chunk_16-bit_dither_7
+  - first:
+      213: 1979899232172198236
+    second: Silver_Ore_Chunk_16-bit_dither_8
+  - first:
+      213: 5280618691829065268
+    second: Silver_Ore_Chunk_16-bit_dither_9
+  - first:
+      213: -1140480071075467233
+    second: Silver_Ore_Chunk_16-bit_dither_10
+  - first:
+      213: -5339011480134135650
+    second: Silver_Ore_Chunk_16-bit_dither_11
+  - first:
+      213: 2548964387145173466
+    second: Silver_Ore_Chunk_16-bit_dither_12
+  - first:
+      213: -4037545762973917822
+    second: Silver_Ore_Chunk_16-bit_dither_13
+  - first:
+      213: 4295613701584992032
+    second: Silver_Ore_Chunk_16-bit_dither_14
+  - first:
+      213: 2848799694618290553
+    second: Silver_Ore_Chunk_16-bit_dither_15
+  - first:
+      213: 6430270421416652451
+    second: Silver_Ore_Chunk_16-bit_dither_16
+  - first:
+      213: -1094625574348732483
+    second: Silver_Ore_Chunk_16-bit_dither_17
+  - first:
+      213: -7150797887127962454
+    second: Silver_Ore_Chunk_16-bit_dither_18
+  - first:
+      213: -1203368725861556540
+    second: Silver_Ore_Chunk_16-bit_dither_19
+  - first:
+      213: -2736713325924772822
+    second: Silver_Ore_Chunk_16-bit_dither_20
+  - first:
+      213: -1454952321005515630
+    second: Silver_Ore_Chunk_16-bit_dither_21
+  - first:
+      213: -5715627496329736255
+    second: Silver_Ore_Chunk_16-bit_dither_22
+  - first:
+      213: -597016378515252444
+    second: Silver_Ore_Chunk_16-bit_dither_23
+  - first:
+      213: -3745090463663314394
+    second: Silver_Ore_Chunk_16-bit_dither_24
+  - first:
+      213: -4660480970614554483
+    second: Silver_Ore_Chunk_16-bit_dither_25
+  - first:
+      213: -1557386805861680477
+    second: Silver_Ore_Chunk_16-bit_dither_26
+  - first:
+      213: 3658259661995504760
+    second: Silver_Ore_Chunk_16-bit_dither_27
+  - first:
+      213: -2550194696841248291
+    second: Silver_Ore_Chunk_16-bit_dither_28
+  - first:
+      213: 2353969905125825808
+    second: Silver_Ore_Chunk_16-bit_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 196
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92526c71f97ccd690800000000000000
+      internalID: -7575960987031427799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_1
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 196
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add7ac864d0093840800000000000000
+      internalID: 5204191756694486490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_2
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 196
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565c9309b3ecafa10800000000000000
+      internalID: 1944092944381887845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_3
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 197
+        width: 50
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67be130d069237680800000000000000
+      internalID: -8758611354518951050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_4
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 197
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042ca8f0785ef89e0800000000000000
+      internalID: -1616821372958621120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_5
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 197
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022a9f292321ee2d0800000000000000
+      internalID: -3247638272864050656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_6
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 197
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c16f0161d151a0f0800000000000000
+      internalID: -1107514073638018617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_7
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 197
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af85fd06a84bacaa0800000000000000
+      internalID: -6139896635542513414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_8
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 132
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5941b89cd30a7b10800000000000000
+      internalID: 1979899232172198236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_9
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 132
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43662c8e8b6884940800000000000000
+      internalID: 5280618691829065268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_10
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 132
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10722afa633c20f0800000000000000
+      internalID: -1140480071075467233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_11
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 132
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e905fda985508e5b0800000000000000
+      internalID: -5339011480134135650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_12
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 132
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9c8e8ea9dbf5320800000000000000
+      internalID: 2548964387145173466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_13
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 132
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d5e893581c7f7c0800000000000000
+      internalID: -4037545762973917822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_14
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 132
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027364707e51d9b30800000000000000
+      internalID: 4295613701584992032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_15
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 132
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 979e6f98a38f88720800000000000000
+      internalID: 2848799694618290553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 68
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aead3611e8ec3950800000000000000
+      internalID: 6430270421416652451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_17
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 68
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7c2e6f6db1fc0f0800000000000000
+      internalID: -1094625574348732483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_18
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 67
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aacbf1d453343cc90800000000000000
+      internalID: -7150797887127962454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_19
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 67
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce15310586cc4fe0800000000000000
+      internalID: -1203368725861556540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_20
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 68
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a241d24dabd350ad0800000000000000
+      internalID: -2736713325924772822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_21
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 68
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c065d9298fecbe0800000000000000
+      internalID: -1454952321005515630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_22
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 68
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf8fc423130ea0b0800000000000000
+      internalID: -5715627496329736255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_23
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 68
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b128154c8f6b7f0800000000000000
+      internalID: -597016378515252444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_24
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 4
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a25adc014c60cc0800000000000000
+      internalID: -3745090463663314394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_25
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 4
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d804d00ef35a25fb0800000000000000
+      internalID: -4660480970614554483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_26
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 3
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aafbb293fc036ae0800000000000000
+      internalID: -1557386805861680477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_27
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 3
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874f161c7cfb4c230800000000000000
+      internalID: 3658259661995504760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_28
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 4
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd141ba4f63eb9cd0800000000000000
+      internalID: -2550194696841248291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver_Ore_Chunk_16-bit_dither_29
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 4
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d1cf6282bfaa020800000000000000
+      internalID: 2353969905125825808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Silver_Ore_Chunk_16-bit_dither_0: -7575960987031427799
+      Silver_Ore_Chunk_16-bit_dither_1: 5204191756694486490
+      Silver_Ore_Chunk_16-bit_dither_10: -1140480071075467233
+      Silver_Ore_Chunk_16-bit_dither_11: -5339011480134135650
+      Silver_Ore_Chunk_16-bit_dither_12: 2548964387145173466
+      Silver_Ore_Chunk_16-bit_dither_13: -4037545762973917822
+      Silver_Ore_Chunk_16-bit_dither_14: 4295613701584992032
+      Silver_Ore_Chunk_16-bit_dither_15: 2848799694618290553
+      Silver_Ore_Chunk_16-bit_dither_16: 6430270421416652451
+      Silver_Ore_Chunk_16-bit_dither_17: -1094625574348732483
+      Silver_Ore_Chunk_16-bit_dither_18: -7150797887127962454
+      Silver_Ore_Chunk_16-bit_dither_19: -1203368725861556540
+      Silver_Ore_Chunk_16-bit_dither_2: 1944092944381887845
+      Silver_Ore_Chunk_16-bit_dither_20: -2736713325924772822
+      Silver_Ore_Chunk_16-bit_dither_21: -1454952321005515630
+      Silver_Ore_Chunk_16-bit_dither_22: -5715627496329736255
+      Silver_Ore_Chunk_16-bit_dither_23: -597016378515252444
+      Silver_Ore_Chunk_16-bit_dither_24: -3745090463663314394
+      Silver_Ore_Chunk_16-bit_dither_25: -4660480970614554483
+      Silver_Ore_Chunk_16-bit_dither_26: -1557386805861680477
+      Silver_Ore_Chunk_16-bit_dither_27: 3658259661995504760
+      Silver_Ore_Chunk_16-bit_dither_28: -2550194696841248291
+      Silver_Ore_Chunk_16-bit_dither_29: 2353969905125825808
+      Silver_Ore_Chunk_16-bit_dither_3: -8758611354518951050
+      Silver_Ore_Chunk_16-bit_dither_4: -1616821372958621120
+      Silver_Ore_Chunk_16-bit_dither_5: -3247638272864050656
+      Silver_Ore_Chunk_16-bit_dither_6: -1107514073638018617
+      Silver_Ore_Chunk_16-bit_dither_7: -6139896635542513414
+      Silver_Ore_Chunk_16-bit_dither_8: 1979899232172198236
+      Silver_Ore_Chunk_16-bit_dither_9: 5280618691829065268
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

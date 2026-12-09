@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 187f33aab9589f14fb13902d361e0211
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 771792476436272360
+    second: Cut_Emerald_16-bit_0
+  - first:
+      213: 9497780228358281
+    second: Cut_Emerald_16-bit_1
+  - first:
+      213: -4067089528812189520
+    second: Cut_Emerald_16-bit_2
+  - first:
+      213: -2445103702481376847
+    second: Cut_Emerald_16-bit_3
+  - first:
+      213: -3258918394952245132
+    second: Cut_Emerald_16-bit_4
+  - first:
+      213: -9092948821316419200
+    second: Cut_Emerald_16-bit_5
+  - first:
+      213: -6155990353948411087
+    second: Cut_Emerald_16-bit_6
+  - first:
+      213: 73311859084838743
+    second: Cut_Emerald_16-bit_7
+  - first:
+      213: -7173366331706672697
+    second: Cut_Emerald_16-bit_8
+  - first:
+      213: 5479016502984494606
+    second: Cut_Emerald_16-bit_9
+  - first:
+      213: 4987880814973802095
+    second: Cut_Emerald_16-bit_10
+  - first:
+      213: -5938093366536664337
+    second: Cut_Emerald_16-bit_11
+  - first:
+      213: 2789038294533967598
+    second: Cut_Emerald_16-bit_12
+  - first:
+      213: 1791809052503743966
+    second: Cut_Emerald_16-bit_13
+  - first:
+      213: -2688013320986516720
+    second: Cut_Emerald_16-bit_14
+  - first:
+      213: -8637959140999055663
+    second: Cut_Emerald_16-bit_15
+  - first:
+      213: -7809984411789018850
+    second: Cut_Emerald_16-bit_16
+  - first:
+      213: 5420865733772316901
+    second: Cut_Emerald_16-bit_17
+  - first:
+      213: 3379412345404017553
+    second: Cut_Emerald_16-bit_18
+  - first:
+      213: -7120307462758692701
+    second: Cut_Emerald_16-bit_19
+  - first:
+      213: -2717132321722521624
+    second: Cut_Emerald_16-bit_20
+  - first:
+      213: -4008463006148366658
+    second: Cut_Emerald_16-bit_21
+  - first:
+      213: -1530519118348696664
+    second: Cut_Emerald_16-bit_22
+  - first:
+      213: -7810661138790626435
+    second: Cut_Emerald_16-bit_23
+  - first:
+      213: -5062274958123863200
+    second: Cut_Emerald_16-bit_24
+  - first:
+      213: -9183927297565740426
+    second: Cut_Emerald_16-bit_25
+  - first:
+      213: -9186154656969453062
+    second: Cut_Emerald_16-bit_26
+  - first:
+      213: -2159815658033194220
+    second: Cut_Emerald_16-bit_27
+  - first:
+      213: -2523565495072801930
+    second: Cut_Emerald_16-bit_28
+  - first:
+      213: -5716350063157854290
+    second: Cut_Emerald_16-bit_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 300
+        width: 68
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e49d4e0b25f5ba00800000000000000
+      internalID: 771792476436272360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_1
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 301
+        width: 69
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9808aa84e2eb12000800000000000000
+      internalID: 9497780228358281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_2
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 301
+        width: 70
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b840753f9bce87c0800000000000000
+      internalID: -4067089528812189520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_3
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 301
+        width: 69
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9ea96232f311ed0800000000000000
+      internalID: -2445103702481376847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_4
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 301
+        width: 70
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470a2ec7cfef5c2d0800000000000000
+      internalID: -3258918394952245132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_5
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 302
+        width: 70
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081c0a8393b5fc180800000000000000
+      internalID: -9092948821316419200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_6
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 301
+        width: 70
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b7c209367819aa0800000000000000
+      internalID: -6155990353948411087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_7
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 301
+        width: 71
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75743965fb4740100800000000000000
+      internalID: 73311859084838743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_8
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 205
+        width: 70
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c970e2d355137c90800000000000000
+      internalID: -7173366331706672697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_9
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 205
+        width: 69
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ec4eafa70690c40800000000000000
+      internalID: 5479016502984494606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_10
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 204
+        width: 70
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66df7e9c23883540800000000000000
+      internalID: 4987880814973802095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_11
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 204
+        width: 69
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea8a746b87a79da0800000000000000
+      internalID: -5938093366536664337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_12
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 204
+        width: 67
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee88aa4d87a4b620800000000000000
+      internalID: 2789038294533967598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_13
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 205
+        width: 68
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd90dff6d8cdd810800000000000000
+      internalID: 1791809052503743966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_14
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 205
+        width: 68
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013a413502242bad0800000000000000
+      internalID: -2688013320986516720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_15
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 205
+        width: 68
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6b9685dedcf1880800000000000000
+      internalID: -8637959140999055663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_16
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 109
+        width: 69
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e193af97e8c5d9390800000000000000
+      internalID: -7809984411789018850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_17
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 109
+        width: 70
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e01694f9a8ca3b40800000000000000
+      internalID: 5420865733772316901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_18
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 109
+        width: 69
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b406d8f9516ee20800000000000000
+      internalID: 3379412345404017553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_19
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 109
+        width: 70
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a884be66169f2d90800000000000000
+      internalID: -7120307462758692701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_20
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 109
+        width: 70
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e72ff3ac8eca4ad0800000000000000
+      internalID: -2717132321722521624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_21
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 109
+        width: 70
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe6b3732241f58c0800000000000000
+      internalID: -4008463006148366658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_22
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 109
+        width: 71
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3c1ec88f082cae0800000000000000
+      internalID: -1530519118348696664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_23
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 109
+        width: 70
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7bcf61b315fa9390800000000000000
+      internalID: -7810661138790626435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_24
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 13
+        width: 69
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063fba52fbf2fb9b0800000000000000
+      internalID: -5062274958123863200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_25
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 13
+        width: 71
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672b49908c22c8080800000000000000
+      internalID: -9183927297565740426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_26
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 13
+        width: 69
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af119838209348080800000000000000
+      internalID: -9186154656969453062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_27
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 13
+        width: 67
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41bda9a2a1bc602e0800000000000000
+      internalID: -2159815658033194220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_28
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 13
+        width: 68
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bb0ca7d8e7afcd0800000000000000
+      internalID: -2523565495072801930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_16-bit_29
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 13
+        width: 68
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eafb1b177e17ba0b0800000000000000
+      internalID: -5716350063157854290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cut_Emerald_16-bit_0: 771792476436272360
+      Cut_Emerald_16-bit_1: 9497780228358281
+      Cut_Emerald_16-bit_10: 4987880814973802095
+      Cut_Emerald_16-bit_11: -5938093366536664337
+      Cut_Emerald_16-bit_12: 2789038294533967598
+      Cut_Emerald_16-bit_13: 1791809052503743966
+      Cut_Emerald_16-bit_14: -2688013320986516720
+      Cut_Emerald_16-bit_15: -8637959140999055663
+      Cut_Emerald_16-bit_16: -7809984411789018850
+      Cut_Emerald_16-bit_17: 5420865733772316901
+      Cut_Emerald_16-bit_18: 3379412345404017553
+      Cut_Emerald_16-bit_19: -7120307462758692701
+      Cut_Emerald_16-bit_2: -4067089528812189520
+      Cut_Emerald_16-bit_20: -2717132321722521624
+      Cut_Emerald_16-bit_21: -4008463006148366658
+      Cut_Emerald_16-bit_22: -1530519118348696664
+      Cut_Emerald_16-bit_23: -7810661138790626435
+      Cut_Emerald_16-bit_24: -5062274958123863200
+      Cut_Emerald_16-bit_25: -9183927297565740426
+      Cut_Emerald_16-bit_26: -9186154656969453062
+      Cut_Emerald_16-bit_27: -2159815658033194220
+      Cut_Emerald_16-bit_28: -2523565495072801930
+      Cut_Emerald_16-bit_29: -5716350063157854290
+      Cut_Emerald_16-bit_3: -2445103702481376847
+      Cut_Emerald_16-bit_4: -3258918394952245132
+      Cut_Emerald_16-bit_5: -9092948821316419200
+      Cut_Emerald_16-bit_6: -6155990353948411087
+      Cut_Emerald_16-bit_7: 73311859084838743
+      Cut_Emerald_16-bit_8: -7173366331706672697
+      Cut_Emerald_16-bit_9: 5479016502984494606
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

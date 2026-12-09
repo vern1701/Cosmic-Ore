@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 3852e7fd899ef1c4fb56c34102b7c741
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6141059312167726567
+    second: Corrupted_Crystal_voyager_dither_0
+  - first:
+      213: 821048347280243751
+    second: Corrupted_Crystal_voyager_dither_1
+  - first:
+      213: -4238802478940294388
+    second: Corrupted_Crystal_voyager_dither_2
+  - first:
+      213: -1710261174523651173
+    second: Corrupted_Crystal_voyager_dither_3
+  - first:
+      213: 2715106702565613983
+    second: Corrupted_Crystal_voyager_dither_4
+  - first:
+      213: -8101359488466915236
+    second: Corrupted_Crystal_voyager_dither_5
+  - first:
+      213: 1560041190556548856
+    second: Corrupted_Crystal_voyager_dither_6
+  - first:
+      213: -7953443085430628319
+    second: Corrupted_Crystal_voyager_dither_7
+  - first:
+      213: -3306677623922487375
+    second: Corrupted_Crystal_voyager_dither_8
+  - first:
+      213: 7705889415213003046
+    second: Corrupted_Crystal_voyager_dither_9
+  - first:
+      213: 6712434506821360608
+    second: Corrupted_Crystal_voyager_dither_10
+  - first:
+      213: -508618797072933361
+    second: Corrupted_Crystal_voyager_dither_11
+  - first:
+      213: -8577161427286114712
+    second: Corrupted_Crystal_voyager_dither_12
+  - first:
+      213: -4306255705148438557
+    second: Corrupted_Crystal_voyager_dither_13
+  - first:
+      213: 1375128237266303552
+    second: Corrupted_Crystal_voyager_dither_14
+  - first:
+      213: -9151754009559432681
+    second: Corrupted_Crystal_voyager_dither_15
+  - first:
+      213: 4496611947657696468
+    second: Corrupted_Crystal_voyager_dither_16
+  - first:
+      213: 7014702441113230810
+    second: Corrupted_Crystal_voyager_dither_17
+  - first:
+      213: 5939067693424381002
+    second: Corrupted_Crystal_voyager_dither_18
+  - first:
+      213: 2003972956283153915
+    second: Corrupted_Crystal_voyager_dither_19
+  - first:
+      213: -6719072302659300184
+    second: Corrupted_Crystal_voyager_dither_20
+  - first:
+      213: -5932233366166167535
+    second: Corrupted_Crystal_voyager_dither_21
+  - first:
+      213: -9106059054100236301
+    second: Corrupted_Crystal_voyager_dither_22
+  - first:
+      213: 1067832347422685120
+    second: Corrupted_Crystal_voyager_dither_23
+  - first:
+      213: -206159710642615840
+    second: Corrupted_Crystal_voyager_dither_24
+  - first:
+      213: -8714313654789892499
+    second: Corrupted_Crystal_voyager_dither_25
+  - first:
+      213: 2282532550262016713
+    second: Corrupted_Crystal_voyager_dither_26
+  - first:
+      213: 6146941232126186018
+    second: Corrupted_Crystal_voyager_dither_27
+  - first:
+      213: 404368131496556321
+    second: Corrupted_Crystal_voyager_dither_28
+  - first:
+      213: 1764839962885543981
+    second: Corrupted_Crystal_voyager_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 195
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91253a1a71396caa0800000000000000
+      internalID: -6141059312167726567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_1
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 195
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c7f0b2f13f46b00800000000000000
+      internalID: 821048347280243751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_2
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 195
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03f7b18a9fbc25c0800000000000000
+      internalID: -4238802478940294388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 195
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b106be58ee348e0800000000000000
+      internalID: -1710261174523651173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_4
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 195
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91a4b5292ffda520800000000000000
+      internalID: 2715106702565613983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_5
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 195
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c507034d770329f80800000000000000
+      internalID: -8101359488466915236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_6
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 195
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8feb916823166a510800000000000000
+      internalID: 1560041190556548856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_7
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 195
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120ee9727a1bf9190800000000000000
+      internalID: -7953443085430628319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 131
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf0e5778325c12d0800000000000000
+      internalID: -3306677623922487375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_9
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 132
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621b6387891d0fa60800000000000000
+      internalID: 7705889415213003046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_10
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 132
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb5925be9b572d50800000000000000
+      internalID: 6712434506821360608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_11
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 132
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e916a16e501f8f0800000000000000
+      internalID: -508618797072933361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_12
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 132
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ebd69202dc7f880800000000000000
+      internalID: -8577161427286114712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_13
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 131
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7c0ae604b1d34c0800000000000000
+      internalID: -4306255705148438557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_14
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 131
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04afdd698df651310800000000000000
+      internalID: 1375128237266303552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_15
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 131
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712047467307ef080800000000000000
+      internalID: -9151754009559432681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_16
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 67
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d41ae80ebc276e30800000000000000
+      internalID: 4496611947657696468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_17
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 68
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add9e9764ba395160800000000000000
+      internalID: 7014702441113230810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_18
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 68
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c0f83c99ecb6250800000000000000
+      internalID: 5939067693424381002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_19
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 67
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd2fb649ca8fcb10800000000000000
+      internalID: 2003972956283153915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_20
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 67
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a493d3075f01c2a0800000000000000
+      internalID: -6719072302659300184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_21
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 67
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11022fc0f297cada0800000000000000
+      internalID: -5932233366166167535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_22
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 67
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f730a84987c0a180800000000000000
+      internalID: -9106059054100236301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_23
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 67
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7fcc3ccd3b1de00800000000000000
+      internalID: 1067832347422685120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_24
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 4
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e94620e5d2932df0800000000000000
+      internalID: -206159710642615840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_25
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 4
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6699e0c6e9801780800000000000000
+      internalID: -8714313654789892499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_26
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 3
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca42a6d24f2daf10800000000000000
+      internalID: 2282532550262016713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_27
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 3
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22255149b725e4550800000000000000
+      internalID: 6146941232126186018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_28
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 3
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12737545caa9c9500800000000000000
+      internalID: 404368131496556321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_dither_29
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 3
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28d4318898fd7810800000000000000
+      internalID: 1764839962885543981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Corrupted_Crystal_voyager_dither_0: -6141059312167726567
+      Corrupted_Crystal_voyager_dither_1: 821048347280243751
+      Corrupted_Crystal_voyager_dither_10: 6712434506821360608
+      Corrupted_Crystal_voyager_dither_11: -508618797072933361
+      Corrupted_Crystal_voyager_dither_12: -8577161427286114712
+      Corrupted_Crystal_voyager_dither_13: -4306255705148438557
+      Corrupted_Crystal_voyager_dither_14: 1375128237266303552
+      Corrupted_Crystal_voyager_dither_15: -9151754009559432681
+      Corrupted_Crystal_voyager_dither_16: 4496611947657696468
+      Corrupted_Crystal_voyager_dither_17: 7014702441113230810
+      Corrupted_Crystal_voyager_dither_18: 5939067693424381002
+      Corrupted_Crystal_voyager_dither_19: 2003972956283153915
+      Corrupted_Crystal_voyager_dither_2: -4238802478940294388
+      Corrupted_Crystal_voyager_dither_20: -6719072302659300184
+      Corrupted_Crystal_voyager_dither_21: -5932233366166167535
+      Corrupted_Crystal_voyager_dither_22: -9106059054100236301
+      Corrupted_Crystal_voyager_dither_23: 1067832347422685120
+      Corrupted_Crystal_voyager_dither_24: -206159710642615840
+      Corrupted_Crystal_voyager_dither_25: -8714313654789892499
+      Corrupted_Crystal_voyager_dither_26: 2282532550262016713
+      Corrupted_Crystal_voyager_dither_27: 6146941232126186018
+      Corrupted_Crystal_voyager_dither_28: 404368131496556321
+      Corrupted_Crystal_voyager_dither_29: 1764839962885543981
+      Corrupted_Crystal_voyager_dither_3: -1710261174523651173
+      Corrupted_Crystal_voyager_dither_4: 2715106702565613983
+      Corrupted_Crystal_voyager_dither_5: -8101359488466915236
+      Corrupted_Crystal_voyager_dither_6: 1560041190556548856
+      Corrupted_Crystal_voyager_dither_7: -7953443085430628319
+      Corrupted_Crystal_voyager_dither_8: -3306677623922487375
+      Corrupted_Crystal_voyager_dither_9: 7705889415213003046
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

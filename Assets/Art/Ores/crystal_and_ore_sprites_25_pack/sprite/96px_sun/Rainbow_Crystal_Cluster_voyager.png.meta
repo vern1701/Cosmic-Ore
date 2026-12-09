@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: adc3fa14ce4547845a572d3ef4613361
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7469289729699040293
+    second: Rainbow_Crystal_Cluster_voyager_0
+  - first:
+      213: -8137332660112037788
+    second: Rainbow_Crystal_Cluster_voyager_1
+  - first:
+      213: -883611434287128072
+    second: Rainbow_Crystal_Cluster_voyager_2
+  - first:
+      213: -601680279234422930
+    second: Rainbow_Crystal_Cluster_voyager_3
+  - first:
+      213: -4821734967104470825
+    second: Rainbow_Crystal_Cluster_voyager_4
+  - first:
+      213: 6701897689409316086
+    second: Rainbow_Crystal_Cluster_voyager_5
+  - first:
+      213: -1542513857395701799
+    second: Rainbow_Crystal_Cluster_voyager_6
+  - first:
+      213: -1079328165197458032
+    second: Rainbow_Crystal_Cluster_voyager_7
+  - first:
+      213: 6113135663352798354
+    second: Rainbow_Crystal_Cluster_voyager_8
+  - first:
+      213: -3842799638468852215
+    second: Rainbow_Crystal_Cluster_voyager_9
+  - first:
+      213: 3171467208243948216
+    second: Rainbow_Crystal_Cluster_voyager_10
+  - first:
+      213: 4354605264657702448
+    second: Rainbow_Crystal_Cluster_voyager_11
+  - first:
+      213: -8442978927600840603
+    second: Rainbow_Crystal_Cluster_voyager_12
+  - first:
+      213: -1144739861355866677
+    second: Rainbow_Crystal_Cluster_voyager_13
+  - first:
+      213: 7983185985507833283
+    second: Rainbow_Crystal_Cluster_voyager_14
+  - first:
+      213: -8216537018976454316
+    second: Rainbow_Crystal_Cluster_voyager_15
+  - first:
+      213: -7407101584194391939
+    second: Rainbow_Crystal_Cluster_voyager_16
+  - first:
+      213: -7757764908708549909
+    second: Rainbow_Crystal_Cluster_voyager_17
+  - first:
+      213: 7657601858131520944
+    second: Rainbow_Crystal_Cluster_voyager_18
+  - first:
+      213: -979316284979004082
+    second: Rainbow_Crystal_Cluster_voyager_19
+  - first:
+      213: 7612928282503362583
+    second: Rainbow_Crystal_Cluster_voyager_20
+  - first:
+      213: 5325835042282488773
+    second: Rainbow_Crystal_Cluster_voyager_21
+  - first:
+      213: 279179646316985721
+    second: Rainbow_Crystal_Cluster_voyager_22
+  - first:
+      213: 5355485500506772248
+    second: Rainbow_Crystal_Cluster_voyager_23
+  - first:
+      213: 1401322642911492166
+    second: Rainbow_Crystal_Cluster_voyager_24
+  - first:
+      213: 3511929869545658517
+    second: Rainbow_Crystal_Cluster_voyager_25
+  - first:
+      213: 8355713273255455953
+    second: Rainbow_Crystal_Cluster_voyager_26
+  - first:
+      213: 5366510187898640513
+    second: Rainbow_Crystal_Cluster_voyager_27
+  - first:
+      213: -7924477163963415724
+    second: Rainbow_Crystal_Cluster_voyager_28
+  - first:
+      213: -7194360296827023249
+    second: Rainbow_Crystal_Cluster_voyager_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 294
+        width: 64
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c4f276f6f38a760800000000000000
+      internalID: 7469289729699040293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 294
+        width: 65
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46866de1f03621f80800000000000000
+      internalID: -8137332660112037788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_2
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 293
+        width: 66
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1a7d30518ccb3f0800000000000000
+      internalID: -883611434287128072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_3
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 292
+        width: 66
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67dfdf49f666a7f0800000000000000
+      internalID: -601680279234422930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_4
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 292
+        width: 66
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d088a41891c51db0800000000000000
+      internalID: -4821734967104470825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_5
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 293
+        width: 63
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4e04ab07ce10d50800000000000000
+      internalID: 6701897689409316086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_6
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 293
+        width: 61
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7cfccb1d3e79ae0800000000000000
+      internalID: -1542513857395701799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_7
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 294
+        width: 58
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095d45590c47501f0800000000000000
+      internalID: -1079328165197458032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_8
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 197
+        width: 59
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c5aed3f7836d450800000000000000
+      internalID: 6113135663352798354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_9
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 198
+        width: 63
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906801eb612abaac0800000000000000
+      internalID: -3842799638468852215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_10
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 198
+        width: 68
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba2e2c6f90530c20800000000000000
+      internalID: 3171467208243948216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_11
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 198
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ed7f0aa6aae6c30800000000000000
+      internalID: 4354605264657702448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_12
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 198
+        width: 69
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5605e3ee56384da80800000000000000
+      internalID: -8442978927600840603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_13
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 198
+        width: 65
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc557a349211d10f0800000000000000
+      internalID: -1144739861355866677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_14
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 198
+        width: 63
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5321a6b59f9ce60800000000000000
+      internalID: 7983185985507833283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_15
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 198
+        width: 64
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459bf044d1ff8fd80800000000000000
+      internalID: -8216537018976454316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_16
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 102
+        width: 65
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d703cda8a50b43990800000000000000
+      internalID: -7407101584194391939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_17
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 102
+        width: 66
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beaaf6dfae1e65490800000000000000
+      internalID: -7757764908708549909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_18
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 101
+        width: 66
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdec497154454a60800000000000000
+      internalID: 7657601858131520944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_19
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 101
+        width: 66
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d32170705c862f0800000000000000
+      internalID: -979316284979004082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_20
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 101
+        width: 63
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718332b10fd86a960800000000000000
+      internalID: 7612928282503362583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_21
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 101
+        width: 61
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c34393e0ca29e940800000000000000
+      internalID: 5325835042282488773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_22
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 102
+        width: 58
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d3e3fb868dfd300800000000000000
+      internalID: 279179646316985721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_23
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 102
+        width: 59
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813167920b1825a40800000000000000
+      internalID: 5355485500506772248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_24
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 5
+        width: 63
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648737ae48f727310800000000000000
+      internalID: 1401322642911492166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_25
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 5
+        width: 68
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5985a5efb91ecb030800000000000000
+      internalID: 3511929869545658517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_26
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 5
+        width: 70
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc686993f475f370800000000000000
+      internalID: 8355713273255455953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_27
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 5
+        width: 70
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1889639359ca97a40800000000000000
+      internalID: 5366510187898640513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_28
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 5
+        width: 65
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453044b410a960290800000000000000
+      internalID: -7924477163963415724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_29
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 6
+        width: 63
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6093796d6f782c90800000000000000
+      internalID: -7194360296827023249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Rainbow_Crystal_Cluster_voyager_0: 7469289729699040293
+      Rainbow_Crystal_Cluster_voyager_1: -8137332660112037788
+      Rainbow_Crystal_Cluster_voyager_10: 3171467208243948216
+      Rainbow_Crystal_Cluster_voyager_11: 4354605264657702448
+      Rainbow_Crystal_Cluster_voyager_12: -8442978927600840603
+      Rainbow_Crystal_Cluster_voyager_13: -1144739861355866677
+      Rainbow_Crystal_Cluster_voyager_14: 7983185985507833283
+      Rainbow_Crystal_Cluster_voyager_15: -8216537018976454316
+      Rainbow_Crystal_Cluster_voyager_16: -7407101584194391939
+      Rainbow_Crystal_Cluster_voyager_17: -7757764908708549909
+      Rainbow_Crystal_Cluster_voyager_18: 7657601858131520944
+      Rainbow_Crystal_Cluster_voyager_19: -979316284979004082
+      Rainbow_Crystal_Cluster_voyager_2: -883611434287128072
+      Rainbow_Crystal_Cluster_voyager_20: 7612928282503362583
+      Rainbow_Crystal_Cluster_voyager_21: 5325835042282488773
+      Rainbow_Crystal_Cluster_voyager_22: 279179646316985721
+      Rainbow_Crystal_Cluster_voyager_23: 5355485500506772248
+      Rainbow_Crystal_Cluster_voyager_24: 1401322642911492166
+      Rainbow_Crystal_Cluster_voyager_25: 3511929869545658517
+      Rainbow_Crystal_Cluster_voyager_26: 8355713273255455953
+      Rainbow_Crystal_Cluster_voyager_27: 5366510187898640513
+      Rainbow_Crystal_Cluster_voyager_28: -7924477163963415724
+      Rainbow_Crystal_Cluster_voyager_29: -7194360296827023249
+      Rainbow_Crystal_Cluster_voyager_3: -601680279234422930
+      Rainbow_Crystal_Cluster_voyager_4: -4821734967104470825
+      Rainbow_Crystal_Cluster_voyager_5: 6701897689409316086
+      Rainbow_Crystal_Cluster_voyager_6: -1542513857395701799
+      Rainbow_Crystal_Cluster_voyager_7: -1079328165197458032
+      Rainbow_Crystal_Cluster_voyager_8: 6113135663352798354
+      Rainbow_Crystal_Cluster_voyager_9: -3842799638468852215
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

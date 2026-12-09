@@ -1,0 +1,25 @@
+COSMIC ORE: FROM DUST TO STARS AND BEYOND
+ASSET CREDITS & LICENSE LOG
+Last Updated: December 8, 2026
+
+Purpose: Tracks all external and generated visual/audio assets to satisfy the roadmap Presentation Gate and commercial release requirements.
+
+1. SPACE BACKDROPS & SKYBOXES
+- Asset: Free Skyboxes - Space (Unity Asset Store)
+- Location: Assets/Free Skyboxes - Space
+- License: Standard Unity Asset Store EULA (Commercial use permitted)
+- Usage: Converted 1024x1024 cubemap faces to 2D UI sprites for Zone 3 StageBackdropImage.
+
+2. ICONS & SPRITES (ORES, PICKAXES, SKILLS, CURRENCIES, UI_META)
+- Location: Assets/Art/Ores, Assets/Art/Pickaxes, Assets/Art/Skills, Assets/Art/Currencies, Assets/Art/UI_Meta
+- Sources Used (Update with specific pack names as needed):
+  * [ ] Custom / AI-Generated Sprites (Commercial-cleared tools)
+  * [ ] Game-Icons.net (CC BY 3.0 — Attribution required in game credits screen: "Icons by Game-Icons.net")
+  * [ ] Kenney.nl / OpenGameArt.org (CC0 Public Domain — No attribution required)
+  * [ ] Unity Asset Store / Itch.io Icon Packs: [List pack name & author here]
+
+3. PROCEDURAL & IN-HOUSE ASSETS
+- CosmicOreIconLibrary Procedural Fallbacks: Gold-bordered fallback sprites generated in-house via C# script.
+
+4. AUDIO & MUSIC (FUTURE PHASE 6)
+- [None added yet — log track titles, artists, and license terms here before adding audio files.]

@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 1ac90538df9aebb4fa3ef5903327e9d4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7849490253176990167
+    second: Coal_Lump_16-bit_dither_0
+  - first:
+      213: 4832006270697198665
+    second: Coal_Lump_16-bit_dither_1
+  - first:
+      213: -1860401301989354787
+    second: Coal_Lump_16-bit_dither_2
+  - first:
+      213: 2930436714890245506
+    second: Coal_Lump_16-bit_dither_3
+  - first:
+      213: 7410823673816984350
+    second: Coal_Lump_16-bit_dither_4
+  - first:
+      213: 575768971400372279
+    second: Coal_Lump_16-bit_dither_5
+  - first:
+      213: -3997555082386046160
+    second: Coal_Lump_16-bit_dither_6
+  - first:
+      213: 8132804119249582982
+    second: Coal_Lump_16-bit_dither_7
+  - first:
+      213: 6189642178860199335
+    second: Coal_Lump_16-bit_dither_8
+  - first:
+      213: -4241384277833552845
+    second: Coal_Lump_16-bit_dither_9
+  - first:
+      213: 8938790173772149751
+    second: Coal_Lump_16-bit_dither_10
+  - first:
+      213: -7472233432556160392
+    second: Coal_Lump_16-bit_dither_11
+  - first:
+      213: 7809216443120864488
+    second: Coal_Lump_16-bit_dither_12
+  - first:
+      213: 7904037795137217187
+    second: Coal_Lump_16-bit_dither_13
+  - first:
+      213: 5399524460247000848
+    second: Coal_Lump_16-bit_dither_14
+  - first:
+      213: -6919514606764459473
+    second: Coal_Lump_16-bit_dither_15
+  - first:
+      213: -4350170495525767135
+    second: Coal_Lump_16-bit_dither_16
+  - first:
+      213: -8311575965498430695
+    second: Coal_Lump_16-bit_dither_17
+  - first:
+      213: -2071945306904027297
+    second: Coal_Lump_16-bit_dither_18
+  - first:
+      213: 8207042280787182005
+    second: Coal_Lump_16-bit_dither_19
+  - first:
+      213: 2364835210882267507
+    second: Coal_Lump_16-bit_dither_20
+  - first:
+      213: 211377878107988785
+    second: Coal_Lump_16-bit_dither_21
+  - first:
+      213: -8566785677812766891
+    second: Coal_Lump_16-bit_dither_22
+  - first:
+      213: -204969185912803473
+    second: Coal_Lump_16-bit_dither_23
+  - first:
+      213: 1437108803485990298
+    second: Coal_Lump_16-bit_dither_24
+  - first:
+      213: 4174496977218558099
+    second: Coal_Lump_16-bit_dither_25
+  - first:
+      213: 5824558169074702886
+    second: Coal_Lump_16-bit_dither_26
+  - first:
+      213: -7472602950476723559
+    second: Coal_Lump_16-bit_dither_27
+  - first:
+      213: -595891350527241214
+    second: Coal_Lump_16-bit_dither_28
+  - first:
+      213: 445059741063892198
+    second: Coal_Lump_16-bit_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 303
+        width: 68
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9269e7ff332011390800000000000000
+      internalID: -7849490253176990167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_1
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 303
+        width: 71
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944dd552a1cbe0340800000000000000
+      internalID: 4832006270697198665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_2
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 304
+        width: 71
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd210476fd68e26e0800000000000000
+      internalID: -1860401301989354787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_3
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 304
+        width: 74
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285bbc38aa00ba820800000000000000
+      internalID: 2930436714890245506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_4
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 303
+        width: 75
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1baaeafdd888d660800000000000000
+      internalID: 7410823673816984350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_5
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 303
+        width: 72
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730e20534da8df700800000000000000
+      internalID: 575768971400372279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_6
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 304
+        width: 71
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033825025d4d588c0800000000000000
+      internalID: -3997555082386046160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_7
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 304
+        width: 71
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b74bbc1468dd070800000000000000
+      internalID: 8132804119249582982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 209
+        width: 71
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7adacbd74c606e550800000000000000
+      internalID: 6189642178860199335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_9
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 208
+        width: 68
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33cedcb98739325c0800000000000000
+      internalID: -4241384277833552845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_10
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 207
+        width: 70
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3f075ad46fc0c70800000000000000
+      internalID: 8938790173772149751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_11
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 207
+        width: 72
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a31bd584b4d4890800000000000000
+      internalID: -7472233432556160392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_12
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 207
+        width: 72
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eccb52eaf8ef5c60800000000000000
+      internalID: 7809216443120864488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_13
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 207
+        width: 70
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a26a6e4f78c0bd60800000000000000
+      internalID: 7904037795137217187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_14
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 207
+        width: 70
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0172e0183e6feea40800000000000000
+      internalID: 5399524460247000848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_15
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 207
+        width: 68
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a7da55022f8ff90800000000000000
+      internalID: -6919514606764459473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_16
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 112
+        width: 70
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1283dc58bf611a3c0800000000000000
+      internalID: -4350170495525767135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_17
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 112
+        width: 71
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91baacc22b957ac80800000000000000
+      internalID: -8311575965498430695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_18
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 112
+        width: 74
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f92f398b8fe33e0800000000000000
+      internalID: -2071945306904027297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_19
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 111
+        width: 75
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b18eeab87545e170800000000000000
+      internalID: 8207042280787182005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_20
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 112
+        width: 72
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37939f8481591d020800000000000000
+      internalID: 2364835210882267507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_21
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 112
+        width: 71
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133a00a6f07fee200800000000000000
+      internalID: 211377878107988785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_22
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 112
+        width: 71
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557e01790d9ac1980800000000000000
+      internalID: -8566785677812766891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_23
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 111
+        width: 71
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f24c38c9dc72df0800000000000000
+      internalID: -204969185912803473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_24
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 15
+        width: 68
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d7e57b7d2a1f310800000000000000
+      internalID: 1437108803485990298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_25
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 15
+        width: 70
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398dd0322eacee930800000000000000
+      internalID: 4174496977218558099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_26
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 15
+        width: 72
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a1c418bccf4d050800000000000000
+      internalID: 5824558169074702886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_27
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 15
+        width: 72
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a8c45453bfb4890800000000000000
+      internalID: -7472602950476723559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_28
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 15
+        width: 70
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204981f49f7fab7f0800000000000000
+      internalID: -595891350527241214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_16-bit_dither_29
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 16
+        width: 70
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ecc0f9f97b2d2600800000000000000
+      internalID: 445059741063892198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Coal_Lump_16-bit_dither_0: -7849490253176990167
+      Coal_Lump_16-bit_dither_1: 4832006270697198665
+      Coal_Lump_16-bit_dither_10: 8938790173772149751
+      Coal_Lump_16-bit_dither_11: -7472233432556160392
+      Coal_Lump_16-bit_dither_12: 7809216443120864488
+      Coal_Lump_16-bit_dither_13: 7904037795137217187
+      Coal_Lump_16-bit_dither_14: 5399524460247000848
+      Coal_Lump_16-bit_dither_15: -6919514606764459473
+      Coal_Lump_16-bit_dither_16: -4350170495525767135
+      Coal_Lump_16-bit_dither_17: -8311575965498430695
+      Coal_Lump_16-bit_dither_18: -2071945306904027297
+      Coal_Lump_16-bit_dither_19: 8207042280787182005
+      Coal_Lump_16-bit_dither_2: -1860401301989354787
+      Coal_Lump_16-bit_dither_20: 2364835210882267507
+      Coal_Lump_16-bit_dither_21: 211377878107988785
+      Coal_Lump_16-bit_dither_22: -8566785677812766891
+      Coal_Lump_16-bit_dither_23: -204969185912803473
+      Coal_Lump_16-bit_dither_24: 1437108803485990298
+      Coal_Lump_16-bit_dither_25: 4174496977218558099
+      Coal_Lump_16-bit_dither_26: 5824558169074702886
+      Coal_Lump_16-bit_dither_27: -7472602950476723559
+      Coal_Lump_16-bit_dither_28: -595891350527241214
+      Coal_Lump_16-bit_dither_29: 445059741063892198
+      Coal_Lump_16-bit_dither_3: 2930436714890245506
+      Coal_Lump_16-bit_dither_4: 7410823673816984350
+      Coal_Lump_16-bit_dither_5: 575768971400372279
+      Coal_Lump_16-bit_dither_6: -3997555082386046160
+      Coal_Lump_16-bit_dither_7: 8132804119249582982
+      Coal_Lump_16-bit_dither_8: 6189642178860199335
+      Coal_Lump_16-bit_dither_9: -4241384277833552845
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

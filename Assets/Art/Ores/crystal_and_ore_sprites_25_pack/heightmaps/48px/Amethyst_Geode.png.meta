@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 39b382aebf91bbd43b0b759a5614419f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3870536366296421810
+    second: Amethyst_Geode_0
+  - first:
+      213: -1991282300445636204
+    second: Amethyst_Geode_1
+  - first:
+      213: 4675672974029543512
+    second: Amethyst_Geode_2
+  - first:
+      213: -5809174142620089599
+    second: Amethyst_Geode_3
+  - first:
+      213: 4971810214904170765
+    second: Amethyst_Geode_4
+  - first:
+      213: -5483051498844424706
+    second: Amethyst_Geode_5
+  - first:
+      213: -7890997285919069070
+    second: Amethyst_Geode_6
+  - first:
+      213: 4093277239496336543
+    second: Amethyst_Geode_7
+  - first:
+      213: -9027173286481326846
+    second: Amethyst_Geode_8
+  - first:
+      213: -6829330197773092247
+    second: Amethyst_Geode_9
+  - first:
+      213: -1504570574061111910
+    second: Amethyst_Geode_10
+  - first:
+      213: 4120659891845179818
+    second: Amethyst_Geode_11
+  - first:
+      213: 5766667314543686278
+    second: Amethyst_Geode_12
+  - first:
+      213: -4198597307501712130
+    second: Amethyst_Geode_13
+  - first:
+      213: 3320936278889681985
+    second: Amethyst_Geode_14
+  - first:
+      213: 3535088752403795856
+    second: Amethyst_Geode_15
+  - first:
+      213: -8157470929220695553
+    second: Amethyst_Geode_16
+  - first:
+      213: -6306336189065244386
+    second: Amethyst_Geode_17
+  - first:
+      213: 1136316908770595204
+    second: Amethyst_Geode_18
+  - first:
+      213: 7566711101166867248
+    second: Amethyst_Geode_19
+  - first:
+      213: -7994971986042309514
+    second: Amethyst_Geode_20
+  - first:
+      213: 9016363943939060274
+    second: Amethyst_Geode_21
+  - first:
+      213: -239217504794350647
+    second: Amethyst_Geode_22
+  - first:
+      213: 4790411155773398530
+    second: Amethyst_Geode_23
+  - first:
+      213: -3352849457510648290
+    second: Amethyst_Geode_24
+  - first:
+      213: 7529000935277403342
+    second: Amethyst_Geode_25
+  - first:
+      213: 9093410865979245132
+    second: Amethyst_Geode_26
+  - first:
+      213: 6033350703725861847
+    second: Amethyst_Geode_27
+  - first:
+      213: -5250951475730559237
+    second: Amethyst_Geode_28
+  - first:
+      213: -2831078750913406081
+    second: Amethyst_Geode_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Amethyst_Geode_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 148
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b554537158e6b530800000000000000
+      internalID: 3870536366296421810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_1
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 149
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4994a6a4c4b8d54e0800000000000000
+      internalID: -1991282300445636204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_2
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 149
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858dcee0cc353e040800000000000000
+      internalID: 4675672974029543512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_3
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 149
+        width: 37
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103ceb645eaa16fa0800000000000000
+      internalID: -5809174142620089599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_4
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 149
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0985067c0b6ff440800000000000000
+      internalID: 4971810214904170765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_5
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 148
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5743656b948e3b0800000000000000
+      internalID: -5483051498844424706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_6
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 148
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ce839d6cb8d7290800000000000000
+      internalID: -7890997285919069070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_7
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 149
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94ee5356fd3ec830800000000000000
+      internalID: 4093277239496336543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_8
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 101
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d826559b909b280800000000000000
+      internalID: -9027173286481326846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_9
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 100
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96af2e35e585931a0800000000000000
+      internalID: -6829330197773092247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_10
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 100
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95f491d801be1be0800000000000000
+      internalID: -1504570574061111910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_11
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 100
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9a1a5e6568f2930800000000000000
+      internalID: 4120659891845179818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_12
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 101
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6827b359e51570050800000000000000
+      internalID: 5766667314543686278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_13
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 101
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efce2737ef59bb5c0800000000000000
+      internalID: -4198597307501712130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_14
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 101
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1445de853f5561e20800000000000000
+      internalID: 3320936278889681985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_15
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 101
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09fc1889d782f0130800000000000000
+      internalID: 3535088752403795856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_16
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 53
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff98936f867dace80800000000000000
+      internalID: -8157470929220695553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_17
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 54
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11539006a46b78a0800000000000000
+      internalID: -6306336189065244386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_18
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 54
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4819a83453205cf00800000000000000
+      internalID: 1136316908770595204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_19
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 53
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0335e0708ab520960800000000000000
+      internalID: 7566711101166867248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_20
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 53
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674bfbe76572c0190800000000000000
+      internalID: -7994971986042309514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_21
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 53
+        width: 37
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232b02c7c3f802d70800000000000000
+      internalID: 9016363943939060274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_22
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 53
+        width: 37
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb6da262f02eacf0800000000000000
+      internalID: -239217504794350647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_23
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 52
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e11f3c095fa7240800000000000000
+      internalID: 4790411155773398530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_24
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 4
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1677bbbe294871d0800000000000000
+      internalID: -3352849457510648290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_25
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 4
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc1bc4d5726c7860800000000000000
+      internalID: 7529000935277403342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_26
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 4
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42ce5fe009423e70800000000000000
+      internalID: 9093410865979245132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_27
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 4
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbdeecbf74cab350800000000000000
+      internalID: 6033350703725861847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_28
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 4
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe444c147fd027b0800000000000000
+      internalID: -5250951475730559237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amethyst_Geode_29
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 4
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b56a030ecf5b8d0800000000000000
+      internalID: -2831078750913406081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Amethyst_Geode_0: 3870536366296421810
+      Amethyst_Geode_1: -1991282300445636204
+      Amethyst_Geode_10: -1504570574061111910
+      Amethyst_Geode_11: 4120659891845179818
+      Amethyst_Geode_12: 5766667314543686278
+      Amethyst_Geode_13: -4198597307501712130
+      Amethyst_Geode_14: 3320936278889681985
+      Amethyst_Geode_15: 3535088752403795856
+      Amethyst_Geode_16: -8157470929220695553
+      Amethyst_Geode_17: -6306336189065244386
+      Amethyst_Geode_18: 1136316908770595204
+      Amethyst_Geode_19: 7566711101166867248
+      Amethyst_Geode_2: 4675672974029543512
+      Amethyst_Geode_20: -7994971986042309514
+      Amethyst_Geode_21: 9016363943939060274
+      Amethyst_Geode_22: -239217504794350647
+      Amethyst_Geode_23: 4790411155773398530
+      Amethyst_Geode_24: -3352849457510648290
+      Amethyst_Geode_25: 7529000935277403342
+      Amethyst_Geode_26: 9093410865979245132
+      Amethyst_Geode_27: 6033350703725861847
+      Amethyst_Geode_28: -5250951475730559237
+      Amethyst_Geode_29: -2831078750913406081
+      Amethyst_Geode_3: -5809174142620089599
+      Amethyst_Geode_4: 4971810214904170765
+      Amethyst_Geode_5: -5483051498844424706
+      Amethyst_Geode_6: -7890997285919069070
+      Amethyst_Geode_7: 4093277239496336543
+      Amethyst_Geode_8: -9027173286481326846
+      Amethyst_Geode_9: -6829330197773092247
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

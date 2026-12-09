@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: de96b6c8c84cccd41a63403ff04c1827
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5492332386476207553
+    second: Mana_Crystal_voyager_dither_0
+  - first:
+      213: 3066408559058830822
+    second: Mana_Crystal_voyager_dither_1
+  - first:
+      213: 2898109190794091678
+    second: Mana_Crystal_voyager_dither_2
+  - first:
+      213: 1615416628754228691
+    second: Mana_Crystal_voyager_dither_3
+  - first:
+      213: 6877810453571558114
+    second: Mana_Crystal_voyager_dither_4
+  - first:
+      213: 7338761446235370605
+    second: Mana_Crystal_voyager_dither_5
+  - first:
+      213: 2778697085936613941
+    second: Mana_Crystal_voyager_dither_6
+  - first:
+      213: -8645887261045070540
+    second: Mana_Crystal_voyager_dither_7
+  - first:
+      213: -6997430240990463300
+    second: Mana_Crystal_voyager_dither_8
+  - first:
+      213: 5614615108085029431
+    second: Mana_Crystal_voyager_dither_9
+  - first:
+      213: -677387125151533568
+    second: Mana_Crystal_voyager_dither_10
+  - first:
+      213: -2062070470269092969
+    second: Mana_Crystal_voyager_dither_11
+  - first:
+      213: -6177602122636045469
+    second: Mana_Crystal_voyager_dither_12
+  - first:
+      213: 8418116503285648431
+    second: Mana_Crystal_voyager_dither_13
+  - first:
+      213: -1134257303433559847
+    second: Mana_Crystal_voyager_dither_14
+  - first:
+      213: 2823419171476940794
+    second: Mana_Crystal_voyager_dither_15
+  - first:
+      213: 5007190479630557248
+    second: Mana_Crystal_voyager_dither_16
+  - first:
+      213: 4794282859016911933
+    second: Mana_Crystal_voyager_dither_17
+  - first:
+      213: 610341446305075632
+    second: Mana_Crystal_voyager_dither_18
+  - first:
+      213: -5137927885579536131
+    second: Mana_Crystal_voyager_dither_19
+  - first:
+      213: -2172973348952721310
+    second: Mana_Crystal_voyager_dither_20
+  - first:
+      213: -5828025719737279384
+    second: Mana_Crystal_voyager_dither_21
+  - first:
+      213: 131957478375231520
+    second: Mana_Crystal_voyager_dither_22
+  - first:
+      213: -2382087435809451816
+    second: Mana_Crystal_voyager_dither_23
+  - first:
+      213: -7742820674860299717
+    second: Mana_Crystal_voyager_dither_24
+  - first:
+      213: 2665276508206483465
+    second: Mana_Crystal_voyager_dither_25
+  - first:
+      213: 5234278276354403839
+    second: Mana_Crystal_voyager_dither_26
+  - first:
+      213: -3087919762558224575
+    second: Mana_Crystal_voyager_dither_27
+  - first:
+      213: 9131214811434284445
+    second: Mana_Crystal_voyager_dither_28
+  - first:
+      213: 1095283647190720478
+    second: Mana_Crystal_voyager_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 194
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cda944b43fa83c40800000000000000
+      internalID: 5492332386476207553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 195
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e54be286521e8a20800000000000000
+      internalID: 3066408559058830822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_2
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 194
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c939544f6283820800000000000000
+      internalID: 2898109190794091678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_3
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 194
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d5a7217ddc1b6610800000000000000
+      internalID: 1615416628754228691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_4
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 194
+        width: 41
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ead995da24e27f50800000000000000
+      internalID: 6877810453571558114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_5
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 194
+        width: 41
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64f03627a488d560800000000000000
+      internalID: 7338761446235370605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_6
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 195
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a3aa9074aef8620800000000000000
+      internalID: 2778697085936613941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_7
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 195
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435655d0853a30880800000000000000
+      internalID: -8645887261045070540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_8
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 131
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbaff21154224ee90800000000000000
+      internalID: -6997430240990463300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_9
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 130
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a13fb71be1bed40800000000000000
+      internalID: 5614615108085029431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_10
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 130
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0067be5afff6996f0800000000000000
+      internalID: -677387125151533568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_11
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 130
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79bb9c525dd0263e0800000000000000
+      internalID: -2062070470269092969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_12
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 130
+        width: 39
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363549c899fb44aa0800000000000000
+      internalID: -6177602122636045469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_13
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 130
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2cc130db5823d470800000000000000
+      internalID: 8418116503285648431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_14
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 131
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d043f8fdfe4240f0800000000000000
+      internalID: -1134257303433559847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_15
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 131
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af729eff6ccce2720800000000000000
+      internalID: 2823419171476940794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 67
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040e815463d1d7540800000000000000
+      internalID: 5007190479630557248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_17
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 66
+        width: 39
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c727cebd6b88240800000000000000
+      internalID: 4794282859016911933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_18
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 66
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b156bacf4e587800800000000000000
+      internalID: 610341446305075632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_19
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 66
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8357a5fc962b8b0800000000000000
+      internalID: -5137927885579536131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_20
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 67
+        width: 41
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2683845804c08d1e0800000000000000
+      internalID: -2172973348952721310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_21
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 67
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c18317c71be1fa0800000000000000
+      internalID: -5828025719737279384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_22
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 67
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0201300a0aec4d100800000000000000
+      internalID: 131957478375231520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_23
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 66
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d018a4191021fed0800000000000000
+      internalID: -2382087435809451816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_24
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 3
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ac6639e99fb8490800000000000000
+      internalID: -7742820674860299717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_25
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 2
+        width: 39
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90847dbecd6fcf420800000000000000
+      internalID: 2665276508206483465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_26
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 2
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffde5a52c54e3a840800000000000000
+      internalID: 5234278276354403839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_27
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 2
+        width: 39
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147fec126518525d0800000000000000
+      internalID: -3087919762558224575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_28
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 2
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d957353ed7798be70800000000000000
+      internalID: 9131214811434284445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_voyager_dither_29
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 2
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfd81f8caa333f00800000000000000
+      internalID: 1095283647190720478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mana_Crystal_voyager_dither_0: 5492332386476207553
+      Mana_Crystal_voyager_dither_1: 3066408559058830822
+      Mana_Crystal_voyager_dither_10: -677387125151533568
+      Mana_Crystal_voyager_dither_11: -2062070470269092969
+      Mana_Crystal_voyager_dither_12: -6177602122636045469
+      Mana_Crystal_voyager_dither_13: 8418116503285648431
+      Mana_Crystal_voyager_dither_14: -1134257303433559847
+      Mana_Crystal_voyager_dither_15: 2823419171476940794
+      Mana_Crystal_voyager_dither_16: 5007190479630557248
+      Mana_Crystal_voyager_dither_17: 4794282859016911933
+      Mana_Crystal_voyager_dither_18: 610341446305075632
+      Mana_Crystal_voyager_dither_19: -5137927885579536131
+      Mana_Crystal_voyager_dither_2: 2898109190794091678
+      Mana_Crystal_voyager_dither_20: -2172973348952721310
+      Mana_Crystal_voyager_dither_21: -5828025719737279384
+      Mana_Crystal_voyager_dither_22: 131957478375231520
+      Mana_Crystal_voyager_dither_23: -2382087435809451816
+      Mana_Crystal_voyager_dither_24: -7742820674860299717
+      Mana_Crystal_voyager_dither_25: 2665276508206483465
+      Mana_Crystal_voyager_dither_26: 5234278276354403839
+      Mana_Crystal_voyager_dither_27: -3087919762558224575
+      Mana_Crystal_voyager_dither_28: 9131214811434284445
+      Mana_Crystal_voyager_dither_29: 1095283647190720478
+      Mana_Crystal_voyager_dither_3: 1615416628754228691
+      Mana_Crystal_voyager_dither_4: 6877810453571558114
+      Mana_Crystal_voyager_dither_5: 7338761446235370605
+      Mana_Crystal_voyager_dither_6: 2778697085936613941
+      Mana_Crystal_voyager_dither_7: -8645887261045070540
+      Mana_Crystal_voyager_dither_8: -6997430240990463300
+      Mana_Crystal_voyager_dither_9: 5614615108085029431
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

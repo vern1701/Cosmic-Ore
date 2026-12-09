@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 7fe0ed84be33fc54cbdfd847f161b0aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4895287624697284109
+    second: Emerald_Spikes_16-bit_dither_0
+  - first:
+      213: -5469383745324679821
+    second: Emerald_Spikes_16-bit_dither_1
+  - first:
+      213: 7597217896250898536
+    second: Emerald_Spikes_16-bit_dither_2
+  - first:
+      213: 4624945701275657301
+    second: Emerald_Spikes_16-bit_dither_3
+  - first:
+      213: 639517291046505303
+    second: Emerald_Spikes_16-bit_dither_4
+  - first:
+      213: -2101714086215601082
+    second: Emerald_Spikes_16-bit_dither_5
+  - first:
+      213: 3393829557248640422
+    second: Emerald_Spikes_16-bit_dither_6
+  - first:
+      213: -3601966734272776911
+    second: Emerald_Spikes_16-bit_dither_7
+  - first:
+      213: -7128156049241061029
+    second: Emerald_Spikes_16-bit_dither_8
+  - first:
+      213: -9005744871462671441
+    second: Emerald_Spikes_16-bit_dither_9
+  - first:
+      213: 5697350548787312091
+    second: Emerald_Spikes_16-bit_dither_10
+  - first:
+      213: 3020554999001509805
+    second: Emerald_Spikes_16-bit_dither_11
+  - first:
+      213: -8741795648841933920
+    second: Emerald_Spikes_16-bit_dither_12
+  - first:
+      213: -5645765199686611116
+    second: Emerald_Spikes_16-bit_dither_13
+  - first:
+      213: 2165530064586620568
+    second: Emerald_Spikes_16-bit_dither_14
+  - first:
+      213: -1955635656635934221
+    second: Emerald_Spikes_16-bit_dither_15
+  - first:
+      213: 7715932096277274296
+    second: Emerald_Spikes_16-bit_dither_16
+  - first:
+      213: 8124936721307642038
+    second: Emerald_Spikes_16-bit_dither_17
+  - first:
+      213: 2262551139684912014
+    second: Emerald_Spikes_16-bit_dither_18
+  - first:
+      213: 6619541696758193375
+    second: Emerald_Spikes_16-bit_dither_19
+  - first:
+      213: 6009666792845867249
+    second: Emerald_Spikes_16-bit_dither_20
+  - first:
+      213: -8812469458312160105
+    second: Emerald_Spikes_16-bit_dither_21
+  - first:
+      213: 3866295821098483967
+    second: Emerald_Spikes_16-bit_dither_22
+  - first:
+      213: -3034269420315991079
+    second: Emerald_Spikes_16-bit_dither_23
+  - first:
+      213: -1659691607787531922
+    second: Emerald_Spikes_16-bit_dither_24
+  - first:
+      213: -2116606276840392805
+    second: Emerald_Spikes_16-bit_dither_25
+  - first:
+      213: -5253238535450922048
+    second: Emerald_Spikes_16-bit_dither_26
+  - first:
+      213: -8249443453496163382
+    second: Emerald_Spikes_16-bit_dither_27
+  - first:
+      213: 6105378407905285246
+    second: Emerald_Spikes_16-bit_dither_28
+  - first:
+      213: 4981205891366871874
+    second: Emerald_Spikes_16-bit_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 194
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d068277882e8fe340800000000000000
+      internalID: 4895287624697284109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 194
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d70af2678d814b0800000000000000
+      internalID: -5469383745324679821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_2
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 194
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8687643cc6dbe6960800000000000000
+      internalID: 7597217896250898536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_3
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 194
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554610e7c9b1f2040800000000000000
+      internalID: 4624945701275657301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_4
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 194
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b0c80869500e800800000000000000
+      internalID: 639517291046505303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_5
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 194
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6443fa78c2635d2e0800000000000000
+      internalID: -2101714086215601082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_6
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 194
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5c604400e491f20800000000000000
+      internalID: 3393829557248640422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_7
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 195
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135b5e6d65e330ec0800000000000000
+      internalID: -3601966734272776911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_8
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 130
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b594f6df6d3b31d90800000000000000
+      internalID: -7128156049241061029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_9
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 130
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabebaef0ca250380800000000000000
+      internalID: -9005744871462671441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_10
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 130
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd53855632e011f40800000000000000
+      internalID: 5697350548787312091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_11
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 130
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dafe30c94ca2be920800000000000000
+      internalID: 3020554999001509805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_12
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 131
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab98b36c27eea680800000000000000
+      internalID: -8741795648841933920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_13
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 131
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fca63a67636a1b0800000000000000
+      internalID: -5645765199686611116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_14
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 131
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e3d1ace128d0e10800000000000000
+      internalID: 2165530064586620568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_15
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 131
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f990205bbf2cd4e0800000000000000
+      internalID: -1955635656635934221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_16
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be54ad5c5f741b60800000000000000
+      internalID: 7715932096277274296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_17
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 66
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8a11876e291c070800000000000000
+      internalID: 8124936721307642038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_18
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b03172642366f10800000000000000
+      internalID: 2262551139684912014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_19
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc9823f9165ddb50800000000000000
+      internalID: 6619541696758193375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_20
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8f9068b10a66350800000000000000
+      internalID: 6009666792845867249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_21
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 66
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c1357d7b1d3b580800000000000000
+      internalID: -8812469458312160105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_22
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff007259097d7a530800000000000000
+      internalID: 3866295821098483967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_23
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d32c39d90c14e5d0800000000000000
+      internalID: -3034269420315991079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_24
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e619021b64797f8e0800000000000000
+      internalID: -1659691607787531922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_25
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 2
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97f0933ecd40a2e0800000000000000
+      internalID: -2116606276840392805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_26
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 2
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3fd06826fb817b0800000000000000
+      internalID: -5253238535450922048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_27
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 2
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac380bfe2e6148d80800000000000000
+      internalID: -8249443453496163382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_28
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 2
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74d8867059aab450800000000000000
+      internalID: 6105378407905285246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_dither_29
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 2
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243610cdd5cc02540800000000000000
+      internalID: 4981205891366871874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Emerald_Spikes_16-bit_dither_0: 4895287624697284109
+      Emerald_Spikes_16-bit_dither_1: -5469383745324679821
+      Emerald_Spikes_16-bit_dither_10: 5697350548787312091
+      Emerald_Spikes_16-bit_dither_11: 3020554999001509805
+      Emerald_Spikes_16-bit_dither_12: -8741795648841933920
+      Emerald_Spikes_16-bit_dither_13: -5645765199686611116
+      Emerald_Spikes_16-bit_dither_14: 2165530064586620568
+      Emerald_Spikes_16-bit_dither_15: -1955635656635934221
+      Emerald_Spikes_16-bit_dither_16: 7715932096277274296
+      Emerald_Spikes_16-bit_dither_17: 8124936721307642038
+      Emerald_Spikes_16-bit_dither_18: 2262551139684912014
+      Emerald_Spikes_16-bit_dither_19: 6619541696758193375
+      Emerald_Spikes_16-bit_dither_2: 7597217896250898536
+      Emerald_Spikes_16-bit_dither_20: 6009666792845867249
+      Emerald_Spikes_16-bit_dither_21: -8812469458312160105
+      Emerald_Spikes_16-bit_dither_22: 3866295821098483967
+      Emerald_Spikes_16-bit_dither_23: -3034269420315991079
+      Emerald_Spikes_16-bit_dither_24: -1659691607787531922
+      Emerald_Spikes_16-bit_dither_25: -2116606276840392805
+      Emerald_Spikes_16-bit_dither_26: -5253238535450922048
+      Emerald_Spikes_16-bit_dither_27: -8249443453496163382
+      Emerald_Spikes_16-bit_dither_28: 6105378407905285246
+      Emerald_Spikes_16-bit_dither_29: 4981205891366871874
+      Emerald_Spikes_16-bit_dither_3: 4624945701275657301
+      Emerald_Spikes_16-bit_dither_4: 639517291046505303
+      Emerald_Spikes_16-bit_dither_5: -2101714086215601082
+      Emerald_Spikes_16-bit_dither_6: 3393829557248640422
+      Emerald_Spikes_16-bit_dither_7: -3601966734272776911
+      Emerald_Spikes_16-bit_dither_8: -7128156049241061029
+      Emerald_Spikes_16-bit_dither_9: -9005744871462671441
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

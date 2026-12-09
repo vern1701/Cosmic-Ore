@@ -1,0 +1,4502 @@
+[
+ {
+  "id": 1,
+  "name_zh": "火球",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0001.png",
+  "atlas_col": 0,
+  "atlas_row": 0
+ },
+ {
+  "id": 2,
+  "name_zh": "治疗",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0002.png",
+  "atlas_col": 1,
+  "atlas_row": 0
+ },
+ {
+  "id": 3,
+  "name_zh": "冰冻",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0003.png",
+  "atlas_col": 2,
+  "atlas_row": 0
+ },
+ {
+  "id": 4,
+  "name_zh": "沉睡",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0004.png",
+  "atlas_col": 3,
+  "atlas_row": 0
+ },
+ {
+  "id": 5,
+  "name_zh": "闪电",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0005.png",
+  "atlas_col": 4,
+  "atlas_row": 0
+ },
+ {
+  "id": 6,
+  "name_zh": "气泡护盾",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0006.png",
+  "atlas_col": 5,
+  "atlas_row": 0
+ },
+ {
+  "id": 7,
+  "name_zh": "中毒",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0007.png",
+  "atlas_col": 6,
+  "atlas_row": 0
+ },
+ {
+  "id": 8,
+  "name_zh": "疾跑",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0008.png",
+  "atlas_col": 7,
+  "atlas_row": 0
+ },
+ {
+  "id": 9,
+  "name_zh": "挣脱",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0009.png",
+  "atlas_col": 8,
+  "atlas_row": 0
+ },
+ {
+  "id": 10,
+  "name_zh": "急救",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0010.png",
+  "atlas_col": 9,
+  "atlas_row": 0
+ },
+ {
+  "id": 11,
+  "name_zh": "火焰附魔",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0011.png",
+  "atlas_col": 10,
+  "atlas_row": 0
+ },
+ {
+  "id": 12,
+  "name_zh": "漩涡",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0012.png",
+  "atlas_col": 11,
+  "atlas_row": 0
+ },
+ {
+  "id": 13,
+  "name_zh": "眩晕",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0013.png",
+  "atlas_col": 12,
+  "atlas_row": 0
+ },
+ {
+  "id": 14,
+  "name_zh": "沉默",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0014.png",
+  "atlas_col": 13,
+  "atlas_row": 0
+ },
+ {
+  "id": 15,
+  "name_zh": "岩拳",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0015.png",
+  "atlas_col": 14,
+  "atlas_row": 0
+ },
+ {
+  "id": 16,
+  "name_zh": "弹射",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0016.png",
+  "atlas_col": 15,
+  "atlas_row": 0
+ },
+ {
+  "id": 17,
+  "name_zh": "流血",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0017.png",
+  "atlas_col": 16,
+  "atlas_row": 0
+ },
+ {
+  "id": 18,
+  "name_zh": "疾风",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0018.png",
+  "atlas_col": 17,
+  "atlas_row": 0
+ },
+ {
+  "id": 19,
+  "name_zh": "传送门",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0019.png",
+  "atlas_col": 18,
+  "atlas_row": 0
+ },
+ {
+  "id": 20,
+  "name_zh": "缠根",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0020.png",
+  "atlas_col": 19,
+  "atlas_row": 0
+ },
+ {
+  "id": 21,
+  "name_zh": "反射",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0021.png",
+  "atlas_col": 0,
+  "atlas_row": 1
+ },
+ {
+  "id": 22,
+  "name_zh": "潮涌",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0022.png",
+  "atlas_col": 1,
+  "atlas_row": 1
+ },
+ {
+  "id": 23,
+  "name_zh": "迟缓",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0023.png",
+  "atlas_col": 2,
+  "atlas_row": 1
+ },
+ {
+  "id": 24,
+  "name_zh": "侦测",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0024.png",
+  "atlas_col": 3,
+  "atlas_row": 1
+ },
+ {
+  "id": 25,
+  "name_zh": "破甲",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0025.png",
+  "atlas_col": 4,
+  "atlas_row": 1
+ },
+ {
+  "id": 26,
+  "name_zh": "二段跳",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0026.png",
+  "atlas_col": 5,
+  "atlas_row": 1
+ },
+ {
+  "id": 27,
+  "name_zh": "雷云",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0027.png",
+  "atlas_col": 6,
+  "atlas_row": 1
+ },
+ {
+  "id": 28,
+  "name_zh": "磁吸",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0028.png",
+  "atlas_col": 7,
+  "atlas_row": 1
+ },
+ {
+  "id": 29,
+  "name_zh": "潜行",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0029.png",
+  "atlas_col": 8,
+  "atlas_row": 1
+ },
+ {
+  "id": 30,
+  "name_zh": "复生",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0030.png",
+  "atlas_col": 9,
+  "atlas_row": 1
+ },
+ {
+  "id": 31,
+  "name_zh": "识陷阱",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0031.png",
+  "atlas_col": 10,
+  "atlas_row": 1
+ },
+ {
+  "id": 32,
+  "name_zh": "照明术",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0032.png",
+  "atlas_col": 11,
+  "atlas_row": 1
+ },
+ {
+  "id": 33,
+  "name_zh": "施法打断",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0033.png",
+  "atlas_col": 12,
+  "atlas_row": 1
+ },
+ {
+  "id": 34,
+  "name_zh": "净化",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0034.png",
+  "atlas_col": 13,
+  "atlas_row": 1
+ },
+ {
+  "id": 35,
+  "name_zh": "致盲",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0035.png",
+  "atlas_col": 14,
+  "atlas_row": 1
+ },
+ {
+  "id": 36,
+  "name_zh": "缴械",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0036.png",
+  "atlas_col": 15,
+  "atlas_row": 1
+ },
+ {
+  "id": 37,
+  "name_zh": "恐惧",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0037.png",
+  "atlas_col": 16,
+  "atlas_row": 1
+ },
+ {
+  "id": 38,
+  "name_zh": "嘲讽",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0038.png",
+  "atlas_col": 17,
+  "atlas_row": 1
+ },
+ {
+  "id": 39,
+  "name_zh": "石化",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0039.png",
+  "atlas_col": 18,
+  "atlas_row": 1
+ },
+ {
+  "id": 40,
+  "name_zh": "击飞",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0040.png",
+  "atlas_col": 19,
+  "atlas_row": 1
+ },
+ {
+  "id": 41,
+  "name_zh": "击退",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0041.png",
+  "atlas_col": 0,
+  "atlas_row": 2
+ },
+ {
+  "id": 42,
+  "name_zh": "牵引",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0042.png",
+  "atlas_col": 1,
+  "atlas_row": 2
+ },
+ {
+  "id": 43,
+  "name_zh": "麻痹",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0043.png",
+  "atlas_col": 2,
+  "atlas_row": 2
+ },
+ {
+  "id": 44,
+  "name_zh": "混乱",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0044.png",
+  "atlas_col": 3,
+  "atlas_row": 2
+ },
+ {
+  "id": 45,
+  "name_zh": "束手",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0045.png",
+  "atlas_col": 4,
+  "atlas_row": 2
+ },
+ {
+  "id": 46,
+  "name_zh": "定身",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0046.png",
+  "atlas_col": 5,
+  "atlas_row": 2
+ },
+ {
+  "id": 47,
+  "name_zh": "缴声场",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0047.png",
+  "atlas_col": 6,
+  "atlas_row": 2
+ },
+ {
+  "id": 48,
+  "name_zh": "诱捕",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0048.png",
+  "atlas_col": 7,
+  "atlas_row": 2
+ },
+ {
+  "id": 49,
+  "name_zh": "唤醒",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0049.png",
+  "atlas_col": 8,
+  "atlas_row": 2
+ },
+ {
+  "id": 50,
+  "name_zh": "驱散迷雾",
+  "category_en": "Control and release",
+  "category_zh": "控制与解控",
+  "file": "PNG/0050.png",
+  "atlas_col": 9,
+  "atlas_row": 2
+ },
+ {
+  "id": 51,
+  "name_zh": "侧滚",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0051.png",
+  "atlas_col": 10,
+  "atlas_row": 2
+ },
+ {
+  "id": 52,
+  "name_zh": "后撤步",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0052.png",
+  "atlas_col": 11,
+  "atlas_row": 2
+ },
+ {
+  "id": 53,
+  "name_zh": "翻越",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0053.png",
+  "atlas_col": 12,
+  "atlas_row": 2
+ },
+ {
+  "id": 54,
+  "name_zh": "蹬墙跳",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0054.png",
+  "atlas_col": 13,
+  "atlas_row": 2
+ },
+ {
+  "id": 55,
+  "name_zh": "滑铲",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0055.png",
+  "atlas_col": 14,
+  "atlas_row": 2
+ },
+ {
+  "id": 56,
+  "name_zh": "钩索飞渡",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0056.png",
+  "atlas_col": 15,
+  "atlas_row": 2
+ },
+ {
+  "id": 57,
+  "name_zh": "绳降",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0057.png",
+  "atlas_col": 16,
+  "atlas_row": 2
+ },
+ {
+  "id": 58,
+  "name_zh": "滑翔",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0058.png",
+  "atlas_col": 17,
+  "atlas_row": 2
+ },
+ {
+  "id": 59,
+  "name_zh": "缓降",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0059.png",
+  "atlas_col": 18,
+  "atlas_row": 2
+ },
+ {
+  "id": 60,
+  "name_zh": "钻地",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0060.png",
+  "atlas_col": 19,
+  "atlas_row": 2
+ },
+ {
+  "id": 61,
+  "name_zh": "踏波",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0061.png",
+  "atlas_col": 0,
+  "atlas_row": 3
+ },
+ {
+  "id": 62,
+  "name_zh": "踏雪无痕",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0062.png",
+  "atlas_col": 1,
+  "atlas_row": 3
+ },
+ {
+  "id": 63,
+  "name_zh": "滑冰",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0063.png",
+  "atlas_col": 2,
+  "atlas_row": 3
+ },
+ {
+  "id": 64,
+  "name_zh": "骑乘冲锋",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0064.png",
+  "atlas_col": 3,
+  "atlas_row": 3
+ },
+ {
+  "id": 65,
+  "name_zh": "踩踏跳",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0065.png",
+  "atlas_col": 4,
+  "atlas_row": 3
+ },
+ {
+  "id": 66,
+  "name_zh": "藤蔓荡跃",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0066.png",
+  "atlas_col": 5,
+  "atlas_row": 3
+ },
+ {
+  "id": 67,
+  "name_zh": "潜泳",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0067.png",
+  "atlas_col": 6,
+  "atlas_row": 3
+ },
+ {
+  "id": 68,
+  "name_zh": "换位",
+  "category_en": "Mobility and evasion",
+  "category_zh": "移动与闪避",
+  "file": "PNG/0068.png",
+  "atlas_col": 7,
+  "atlas_row": 3
+ },
+ {
+  "id": 69,
+  "name_zh": "伏低",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0069.png",
+  "atlas_col": 8,
+  "atlas_row": 3
+ },
+ {
+  "id": 70,
+  "name_zh": "攀梯",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0070.png",
+  "atlas_col": 9,
+  "atlas_row": 3
+ },
+ {
+  "id": 71,
+  "name_zh": "四肢攀岩",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0071.png",
+  "atlas_col": 10,
+  "atlas_row": 3
+ },
+ {
+  "id": 72,
+  "name_zh": "独木平衡",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0072.png",
+  "atlas_col": 11,
+  "atlas_row": 3
+ },
+ {
+  "id": 73,
+  "name_zh": "空中转身",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0073.png",
+  "atlas_col": 12,
+  "atlas_row": 3
+ },
+ {
+  "id": 74,
+  "name_zh": "借力弹起",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0074.png",
+  "atlas_col": 13,
+  "atlas_row": 3
+ },
+ {
+  "id": 75,
+  "name_zh": "穿隙",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0075.png",
+  "atlas_col": 14,
+  "atlas_row": 3
+ },
+ {
+  "id": 76,
+  "name_zh": "水面起跃",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0076.png",
+  "atlas_col": 15,
+  "atlas_row": 3
+ },
+ {
+  "id": 77,
+  "name_zh": "贴墙移动",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0077.png",
+  "atlas_col": 16,
+  "atlas_row": 3
+ },
+ {
+  "id": 78,
+  "name_zh": "撑杆飞跃",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0078.png",
+  "atlas_col": 17,
+  "atlas_row": 3
+ },
+ {
+  "id": 79,
+  "name_zh": "滑索下行",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0079.png",
+  "atlas_col": 18,
+  "atlas_row": 3
+ },
+ {
+  "id": 80,
+  "name_zh": "盾墙推进",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0080.png",
+  "atlas_col": 19,
+  "atlas_row": 3
+ },
+ {
+  "id": 81,
+  "name_zh": "雁阵",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0081.png",
+  "atlas_col": 0,
+  "atlas_row": 4
+ },
+ {
+  "id": 82,
+  "name_zh": "侧翼包抄",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0082.png",
+  "atlas_col": 1,
+  "atlas_row": 4
+ },
+ {
+  "id": 83,
+  "name_zh": "护送",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0083.png",
+  "atlas_col": 2,
+  "atlas_row": 4
+ },
+ {
+  "id": 84,
+  "name_zh": "紧急集合",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0084.png",
+  "atlas_col": 3,
+  "atlas_row": 4
+ },
+ {
+  "id": 85,
+  "name_zh": "分散阵形",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0085.png",
+  "atlas_col": 4,
+  "atlas_row": 4
+ },
+ {
+  "id": 86,
+  "name_zh": "交棒接力",
+  "category_en": "Stance and formation",
+  "category_zh": "身法与队形",
+  "file": "PNG/0086.png",
+  "atlas_col": 5,
+  "atlas_row": 4
+ },
+ {
+  "id": 87,
+  "name_zh": "招架",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0087.png",
+  "atlas_col": 6,
+  "atlas_row": 4
+ },
+ {
+  "id": 88,
+  "name_zh": "盾击",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0088.png",
+  "atlas_col": 7,
+  "atlas_row": 4
+ },
+ {
+  "id": 89,
+  "name_zh": "横扫",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0089.png",
+  "atlas_col": 8,
+  "atlas_row": 4
+ },
+ {
+  "id": 90,
+  "name_zh": "旋身斩",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0090.png",
+  "atlas_col": 9,
+  "atlas_row": 4
+ },
+ {
+  "id": 91,
+  "name_zh": "上挑",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0091.png",
+  "atlas_col": 10,
+  "atlas_row": 4
+ },
+ {
+  "id": 92,
+  "name_zh": "突刺",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0092.png",
+  "atlas_col": 11,
+  "atlas_row": 4
+ },
+ {
+  "id": 93,
+  "name_zh": "落锤",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0093.png",
+  "atlas_col": 12,
+  "atlas_row": 4
+ },
+ {
+  "id": 94,
+  "name_zh": "蓄势",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0094.png",
+  "atlas_col": 13,
+  "atlas_row": 4
+ },
+ {
+  "id": 95,
+  "name_zh": "重踏",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0095.png",
+  "atlas_col": 14,
+  "atlas_row": 4
+ },
+ {
+  "id": 96,
+  "name_zh": "连击",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0096.png",
+  "atlas_col": 15,
+  "atlas_row": 4
+ },
+ {
+  "id": 97,
+  "name_zh": "冲肩",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0097.png",
+  "atlas_col": 16,
+  "atlas_row": 4
+ },
+ {
+  "id": 98,
+  "name_zh": "擒抱",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0098.png",
+  "atlas_col": 17,
+  "atlas_row": 4
+ },
+ {
+  "id": 99,
+  "name_zh": "卸力",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0099.png",
+  "atlas_col": 18,
+  "atlas_row": 4
+ },
+ {
+  "id": 100,
+  "name_zh": "反手抽击",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0100.png",
+  "atlas_col": 19,
+  "atlas_row": 4
+ },
+ {
+  "id": 101,
+  "name_zh": "投掷回收",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0101.png",
+  "atlas_col": 0,
+  "atlas_row": 5
+ },
+ {
+  "id": 102,
+  "name_zh": "卡位",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0102.png",
+  "atlas_col": 1,
+  "atlas_row": 5
+ },
+ {
+  "id": 103,
+  "name_zh": "破盾",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0103.png",
+  "atlas_col": 2,
+  "atlas_row": 5
+ },
+ {
+  "id": 104,
+  "name_zh": "决斗邀约",
+  "category_en": "Melee actions",
+  "category_zh": "近战动作",
+  "file": "PNG/0104.png",
+  "atlas_col": 3,
+  "atlas_row": 5
+ },
+ {
+  "id": 105,
+  "name_zh": "稳瞄",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0105.png",
+  "atlas_col": 4,
+  "atlas_row": 5
+ },
+ {
+  "id": 106,
+  "name_zh": "散射",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0106.png",
+  "atlas_col": 5,
+  "atlas_row": 5
+ },
+ {
+  "id": 107,
+  "name_zh": "贯穿",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0107.png",
+  "atlas_col": 6,
+  "atlas_row": 5
+ },
+ {
+  "id": 108,
+  "name_zh": "抛物投射",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0108.png",
+  "atlas_col": 7,
+  "atlas_row": 5
+ },
+ {
+  "id": 109,
+  "name_zh": "追踪弹",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0109.png",
+  "atlas_col": 8,
+  "atlas_row": 5
+ },
+ {
+  "id": 110,
+  "name_zh": "锁定",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0110.png",
+  "atlas_col": 9,
+  "atlas_row": 5
+ },
+ {
+  "id": 111,
+  "name_zh": "预判",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0111.png",
+  "atlas_col": 10,
+  "atlas_row": 5
+ },
+ {
+  "id": 112,
+  "name_zh": "标记弱点",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0112.png",
+  "atlas_col": 11,
+  "atlas_row": 5
+ },
+ {
+  "id": 113,
+  "name_zh": "致盲闪光",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0113.png",
+  "atlas_col": 12,
+  "atlas_row": 5
+ },
+ {
+  "id": 114,
+  "name_zh": "束缚箭",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0114.png",
+  "atlas_col": 13,
+  "atlas_row": 5
+ },
+ {
+  "id": 115,
+  "name_zh": "分裂弹",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0115.png",
+  "atlas_col": 14,
+  "atlas_row": 5
+ },
+ {
+  "id": 116,
+  "name_zh": "延时爆发",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0116.png",
+  "atlas_col": 15,
+  "atlas_row": 5
+ },
+ {
+  "id": 117,
+  "name_zh": "连锁命中",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0117.png",
+  "atlas_col": 16,
+  "atlas_row": 5
+ },
+ {
+  "id": 118,
+  "name_zh": "精准蓄射",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0118.png",
+  "atlas_col": 17,
+  "atlas_row": 5
+ },
+ {
+  "id": 119,
+  "name_zh": "诱饵投掷",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0119.png",
+  "atlas_col": 18,
+  "atlas_row": 5
+ },
+ {
+  "id": 120,
+  "name_zh": "弹道偏转",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0120.png",
+  "atlas_col": 19,
+  "atlas_row": 5
+ },
+ {
+  "id": 121,
+  "name_zh": "掩体射击",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0121.png",
+  "atlas_col": 0,
+  "atlas_row": 6
+ },
+ {
+  "id": 122,
+  "name_zh": "远视",
+  "category_en": "Ranged and aiming",
+  "category_zh": "远距与瞄准",
+  "file": "PNG/0122.png",
+  "atlas_col": 1,
+  "atlas_row": 6
+ },
+ {
+  "id": 123,
+  "name_zh": "格挡",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0123.png",
+  "atlas_col": 2,
+  "atlas_row": 6
+ },
+ {
+  "id": 124,
+  "name_zh": "掩护同伴",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0124.png",
+  "atlas_col": 3,
+  "atlas_row": 6
+ },
+ {
+  "id": 125,
+  "name_zh": "分摊伤害",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0125.png",
+  "atlas_col": 4,
+  "atlas_row": 6
+ },
+ {
+  "id": 126,
+  "name_zh": "伤害转移",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0126.png",
+  "atlas_col": 5,
+  "atlas_row": 6
+ },
+ {
+  "id": 127,
+  "name_zh": "魔法吸收",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0127.png",
+  "atlas_col": 6,
+  "atlas_row": 6
+ },
+ {
+  "id": 128,
+  "name_zh": "火焰抗性",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0128.png",
+  "atlas_col": 7,
+  "atlas_row": 6
+ },
+ {
+  "id": 129,
+  "name_zh": "冰霜抗性",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0129.png",
+  "atlas_col": 8,
+  "atlas_row": 6
+ },
+ {
+  "id": 130,
+  "name_zh": "雷电接地",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0130.png",
+  "atlas_col": 9,
+  "atlas_row": 6
+ },
+ {
+  "id": 131,
+  "name_zh": "抗毒",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0131.png",
+  "atlas_col": 10,
+  "atlas_row": 6
+ },
+ {
+  "id": 132,
+  "name_zh": "落地缓冲",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0132.png",
+  "atlas_col": 11,
+  "atlas_row": 6
+ },
+ {
+  "id": 133,
+  "name_zh": "防背刺",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0133.png",
+  "atlas_col": 12,
+  "atlas_row": 6
+ },
+ {
+  "id": 134,
+  "name_zh": "保命符",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0134.png",
+  "atlas_col": 13,
+  "atlas_row": 6
+ },
+ {
+  "id": 135,
+  "name_zh": "一次性挡伤",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0135.png",
+  "atlas_col": 14,
+  "atlas_row": 6
+ },
+ {
+  "id": 136,
+  "name_zh": "护盾转血",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0136.png",
+  "atlas_col": 15,
+  "atlas_row": 6
+ },
+ {
+  "id": 137,
+  "name_zh": "荆棘反伤",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0137.png",
+  "atlas_col": 16,
+  "atlas_row": 6
+ },
+ {
+  "id": 138,
+  "name_zh": "弹道拦截",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0138.png",
+  "atlas_col": 17,
+  "atlas_row": 6
+ },
+ {
+  "id": 139,
+  "name_zh": "守护结界",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0139.png",
+  "atlas_col": 18,
+  "atlas_row": 6
+ },
+ {
+  "id": 140,
+  "name_zh": "巡回护卫",
+  "category_en": "Protection",
+  "category_zh": "守护与替伤",
+  "file": "PNG/0140.png",
+  "atlas_col": 19,
+  "atlas_row": 6
+ },
+ {
+  "id": 141,
+  "name_zh": "止血",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0141.png",
+  "atlas_col": 0,
+  "atlas_row": 7
+ },
+ {
+  "id": 142,
+  "name_zh": "解毒",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0142.png",
+  "atlas_col": 1,
+  "atlas_row": 7
+ },
+ {
+  "id": 143,
+  "name_zh": "解冻",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0143.png",
+  "atlas_col": 2,
+  "atlas_row": 7
+ },
+ {
+  "id": 144,
+  "name_zh": "退烧",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0144.png",
+  "atlas_col": 3,
+  "atlas_row": 7
+ },
+ {
+  "id": 145,
+  "name_zh": "排水整备",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0145.png",
+  "atlas_col": 4,
+  "atlas_row": 7
+ },
+ {
+  "id": 146,
+  "name_zh": "回气",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0146.png",
+  "atlas_col": 5,
+  "atlas_row": 7
+ },
+ {
+  "id": 147,
+  "name_zh": "体力回复",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0147.png",
+  "atlas_col": 6,
+  "atlas_row": 7
+ },
+ {
+  "id": 148,
+  "name_zh": "法力回复",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0148.png",
+  "atlas_col": 7,
+  "atlas_row": 7
+ },
+ {
+  "id": 149,
+  "name_zh": "持续再生",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0149.png",
+  "atlas_col": 8,
+  "atlas_row": 7
+ },
+ {
+  "id": 150,
+  "name_zh": "队伍疗愈",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0150.png",
+  "atlas_col": 9,
+  "atlas_row": 7
+ },
+ {
+  "id": 151,
+  "name_zh": "过量治疗",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0151.png",
+  "atlas_col": 10,
+  "atlas_row": 7
+ },
+ {
+  "id": 152,
+  "name_zh": "急救包扎",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0152.png",
+  "atlas_col": 11,
+  "atlas_row": 7
+ },
+ {
+  "id": 153,
+  "name_zh": "夹板固定",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0153.png",
+  "atlas_col": 12,
+  "atlas_row": 7
+ },
+ {
+  "id": 154,
+  "name_zh": "止咳润喉",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0154.png",
+  "atlas_col": 13,
+  "atlas_row": 7
+ },
+ {
+  "id": 155,
+  "name_zh": "退场救援",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0155.png",
+  "atlas_col": 14,
+  "atlas_row": 7
+ },
+ {
+  "id": 156,
+  "name_zh": "紧急输能",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0156.png",
+  "atlas_col": 15,
+  "atlas_row": 7
+ },
+ {
+  "id": 157,
+  "name_zh": "痛感隔绝",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0157.png",
+  "atlas_col": 16,
+  "atlas_row": 7
+ },
+ {
+  "id": 158,
+  "name_zh": "脱困援手",
+  "category_en": "Healing and rescue",
+  "category_zh": "回复与救援",
+  "file": "PNG/0158.png",
+  "atlas_col": 17,
+  "atlas_row": 7
+ },
+ {
+  "id": 159,
+  "name_zh": "力量增强",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0159.png",
+  "atlas_col": 18,
+  "atlas_row": 7
+ },
+ {
+  "id": 160,
+  "name_zh": "耐力增强",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0160.png",
+  "atlas_col": 19,
+  "atlas_row": 7
+ },
+ {
+  "id": 161,
+  "name_zh": "敏捷增强",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0161.png",
+  "atlas_col": 0,
+  "atlas_row": 8
+ },
+ {
+  "id": 162,
+  "name_zh": "听觉增强",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0162.png",
+  "atlas_col": 1,
+  "atlas_row": 8
+ },
+ {
+  "id": 163,
+  "name_zh": "嗅觉追踪",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0163.png",
+  "atlas_col": 2,
+  "atlas_row": 8
+ },
+ {
+  "id": 164,
+  "name_zh": "鹰眼",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0164.png",
+  "atlas_col": 3,
+  "atlas_row": 8
+ },
+ {
+  "id": 165,
+  "name_zh": "静心",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0165.png",
+  "atlas_col": 4,
+  "atlas_row": 8
+ },
+ {
+  "id": 166,
+  "name_zh": "集中施法",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0166.png",
+  "atlas_col": 5,
+  "atlas_row": 8
+ },
+ {
+  "id": 167,
+  "name_zh": "幸运",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0167.png",
+  "atlas_col": 6,
+  "atlas_row": 8
+ },
+ {
+  "id": 168,
+  "name_zh": "灵感",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0168.png",
+  "atlas_col": 7,
+  "atlas_row": 8
+ },
+ {
+  "id": 169,
+  "name_zh": "士气高涨",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0169.png",
+  "atlas_col": 8,
+  "atlas_row": 8
+ },
+ {
+  "id": 170,
+  "name_zh": "战斗节奏",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0170.png",
+  "atlas_col": 9,
+  "atlas_row": 8
+ },
+ {
+  "id": 171,
+  "name_zh": "协同",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0171.png",
+  "atlas_col": 10,
+  "atlas_row": 8
+ },
+ {
+  "id": 172,
+  "name_zh": "耐寒",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0172.png",
+  "atlas_col": 11,
+  "atlas_row": 8
+ },
+ {
+  "id": 173,
+  "name_zh": "耐热",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0173.png",
+  "atlas_col": 12,
+  "atlas_row": 8
+ },
+ {
+  "id": 174,
+  "name_zh": "负重提升",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0174.png",
+  "atlas_col": 13,
+  "atlas_row": 8
+ },
+ {
+  "id": 175,
+  "name_zh": "夜视",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0175.png",
+  "atlas_col": 14,
+  "atlas_row": 8
+ },
+ {
+  "id": 176,
+  "name_zh": "识字",
+  "category_en": "Buffs and focus",
+  "category_zh": "强化与专注",
+  "file": "PNG/0176.png",
+  "atlas_col": 15,
+  "atlas_row": 8
+ },
+ {
+  "id": 177,
+  "name_zh": "疲劳",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0177.png",
+  "atlas_col": 16,
+  "atlas_row": 8
+ },
+ {
+  "id": 178,
+  "name_zh": "饥饿",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0178.png",
+  "atlas_col": 17,
+  "atlas_row": 8
+ },
+ {
+  "id": 179,
+  "name_zh": "口渴",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0179.png",
+  "atlas_col": 18,
+  "atlas_row": 8
+ },
+ {
+  "id": 180,
+  "name_zh": "过载",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0180.png",
+  "atlas_col": 19,
+  "atlas_row": 8
+ },
+ {
+  "id": 181,
+  "name_zh": "灼烧",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0181.png",
+  "atlas_col": 0,
+  "atlas_row": 9
+ },
+ {
+  "id": 182,
+  "name_zh": "寒颤",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0182.png",
+  "atlas_col": 1,
+  "atlas_row": 9
+ },
+ {
+  "id": 183,
+  "name_zh": "触电",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0183.png",
+  "atlas_col": 2,
+  "atlas_row": 9
+ },
+ {
+  "id": 184,
+  "name_zh": "腐蚀",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0184.png",
+  "atlas_col": 3,
+  "atlas_row": 9
+ },
+ {
+  "id": 185,
+  "name_zh": "脆弱",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0185.png",
+  "atlas_col": 4,
+  "atlas_row": 9
+ },
+ {
+  "id": 186,
+  "name_zh": "失衡",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0186.png",
+  "atlas_col": 5,
+  "atlas_row": 9
+ },
+ {
+  "id": 187,
+  "name_zh": "耳鸣",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0187.png",
+  "atlas_col": 6,
+  "atlas_row": 9
+ },
+ {
+  "id": 188,
+  "name_zh": "失温",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0188.png",
+  "atlas_col": 7,
+  "atlas_row": 9
+ },
+ {
+  "id": 189,
+  "name_zh": "溺水",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0189.png",
+  "atlas_col": 8,
+  "atlas_row": 9
+ },
+ {
+  "id": 190,
+  "name_zh": "窒息",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0190.png",
+  "atlas_col": 9,
+  "atlas_row": 9
+ },
+ {
+  "id": 191,
+  "name_zh": "干涸",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0191.png",
+  "atlas_col": 10,
+  "atlas_row": 9
+ },
+ {
+  "id": 192,
+  "name_zh": "锈蚀",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0192.png",
+  "atlas_col": 11,
+  "atlas_row": 9
+ },
+ {
+  "id": 193,
+  "name_zh": "蒙尘",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0193.png",
+  "atlas_col": 12,
+  "atlas_row": 9
+ },
+ {
+  "id": 194,
+  "name_zh": "咒缚",
+  "category_en": "Ailments",
+  "category_zh": "衰弱与异常",
+  "file": "PNG/0194.png",
+  "atlas_col": 13,
+  "atlas_row": 9
+ },
+ {
+  "id": 195,
+  "name_zh": "时停",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0195.png",
+  "atlas_col": 14,
+  "atlas_row": 9
+ },
+ {
+  "id": 196,
+  "name_zh": "加速施法",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0196.png",
+  "atlas_col": 15,
+  "atlas_row": 9
+ },
+ {
+  "id": 197,
+  "name_zh": "倒带",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0197.png",
+  "atlas_col": 16,
+  "atlas_row": 9
+ },
+ {
+  "id": 198,
+  "name_zh": "延后生效",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0198.png",
+  "atlas_col": 17,
+  "atlas_row": 9
+ },
+ {
+  "id": 199,
+  "name_zh": "预知",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0199.png",
+  "atlas_col": 18,
+  "atlas_row": 9
+ },
+ {
+  "id": 200,
+  "name_zh": "保存时刻",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0200.png",
+  "atlas_col": 19,
+  "atlas_row": 9
+ },
+ {
+  "id": 201,
+  "name_zh": "时间借贷",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0201.png",
+  "atlas_col": 0,
+  "atlas_row": 10
+ },
+ {
+  "id": 202,
+  "name_zh": "日夜互换",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0202.png",
+  "atlas_col": 1,
+  "atlas_row": 10
+ },
+ {
+  "id": 203,
+  "name_zh": "定点闪现",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0203.png",
+  "atlas_col": 2,
+  "atlas_row": 10
+ },
+ {
+  "id": 204,
+  "name_zh": "回城",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0204.png",
+  "atlas_col": 3,
+  "atlas_row": 10
+ },
+ {
+  "id": 205,
+  "name_zh": "返回锚点",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0205.png",
+  "atlas_col": 4,
+  "atlas_row": 10
+ },
+ {
+  "id": 206,
+  "name_zh": "空间折叠",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0206.png",
+  "atlas_col": 5,
+  "atlas_row": 10
+ },
+ {
+  "id": 207,
+  "name_zh": "短程穿壁",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0207.png",
+  "atlas_col": 6,
+  "atlas_row": 10
+ },
+ {
+  "id": 208,
+  "name_zh": "储物口袋",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0208.png",
+  "atlas_col": 7,
+  "atlas_row": 10
+ },
+ {
+  "id": 209,
+  "name_zh": "放逐",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0209.png",
+  "atlas_col": 8,
+  "atlas_row": 10
+ },
+ {
+  "id": 210,
+  "name_zh": "空间封锁",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0210.png",
+  "atlas_col": 9,
+  "atlas_row": 10
+ },
+ {
+  "id": 211,
+  "name_zh": "传送落点",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0211.png",
+  "atlas_col": 10,
+  "atlas_row": 10
+ },
+ {
+  "id": 212,
+  "name_zh": "空间撕裂",
+  "category_en": "Time and space",
+  "category_zh": "时间与空间",
+  "file": "PNG/0212.png",
+  "atlas_col": 11,
+  "atlas_row": 10
+ },
+ {
+  "id": 213,
+  "name_zh": "点燃篝火",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0213.png",
+  "atlas_col": 12,
+  "atlas_row": 10
+ },
+ {
+  "id": 214,
+  "name_zh": "火墙",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0214.png",
+  "atlas_col": 13,
+  "atlas_row": 10
+ },
+ {
+  "id": 215,
+  "name_zh": "流星坠",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0215.png",
+  "atlas_col": 14,
+  "atlas_row": 10
+ },
+ {
+  "id": 216,
+  "name_zh": "焰环",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0216.png",
+  "atlas_col": 15,
+  "atlas_row": 10
+ },
+ {
+  "id": 217,
+  "name_zh": "火柱",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0217.png",
+  "atlas_col": 16,
+  "atlas_row": 10
+ },
+ {
+  "id": 218,
+  "name_zh": "焰翼",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0218.png",
+  "atlas_col": 17,
+  "atlas_row": 10
+ },
+ {
+  "id": 219,
+  "name_zh": "热浪",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0219.png",
+  "atlas_col": 18,
+  "atlas_row": 10
+ },
+ {
+  "id": 220,
+  "name_zh": "熔解",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0220.png",
+  "atlas_col": 19,
+  "atlas_row": 10
+ },
+ {
+  "id": 221,
+  "name_zh": "余烬印",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0221.png",
+  "atlas_col": 0,
+  "atlas_row": 11
+ },
+ {
+  "id": 222,
+  "name_zh": "火种储存",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0222.png",
+  "atlas_col": 1,
+  "atlas_row": 11
+ },
+ {
+  "id": 223,
+  "name_zh": "引燃连锁",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0223.png",
+  "atlas_col": 2,
+  "atlas_row": 11
+ },
+ {
+  "id": 224,
+  "name_zh": "迸裂火种",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0224.png",
+  "atlas_col": 3,
+  "atlas_row": 11
+ },
+ {
+  "id": 225,
+  "name_zh": "火步",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0225.png",
+  "atlas_col": 4,
+  "atlas_row": 11
+ },
+ {
+  "id": 226,
+  "name_zh": "地热泉",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0226.png",
+  "atlas_col": 5,
+  "atlas_row": 11
+ },
+ {
+  "id": 227,
+  "name_zh": "火羽弹",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0227.png",
+  "atlas_col": 6,
+  "atlas_row": 11
+ },
+ {
+  "id": 228,
+  "name_zh": "燃薪续力",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0228.png",
+  "atlas_col": 7,
+  "atlas_row": 11
+ },
+ {
+  "id": 229,
+  "name_zh": "烙印",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0229.png",
+  "atlas_col": 8,
+  "atlas_row": 11
+ },
+ {
+  "id": 230,
+  "name_zh": "烘干",
+  "category_en": "Fire and heat",
+  "category_zh": "火与热",
+  "file": "PNG/0230.png",
+  "atlas_col": 9,
+  "atlas_row": 11
+ },
+ {
+  "id": 231,
+  "name_zh": "冰墙",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0231.png",
+  "atlas_col": 10,
+  "atlas_row": 11
+ },
+ {
+  "id": 232,
+  "name_zh": "冰锥",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0232.png",
+  "atlas_col": 11,
+  "atlas_row": 11
+ },
+ {
+  "id": 233,
+  "name_zh": "霜桥",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0233.png",
+  "atlas_col": 12,
+  "atlas_row": 11
+ },
+ {
+  "id": 234,
+  "name_zh": "冻结水面",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0234.png",
+  "atlas_col": 13,
+  "atlas_row": 11
+ },
+ {
+  "id": 235,
+  "name_zh": "冷雾",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0235.png",
+  "atlas_col": 14,
+  "atlas_row": 11
+ },
+ {
+  "id": 236,
+  "name_zh": "冰茧",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0236.png",
+  "atlas_col": 15,
+  "atlas_row": 11
+ },
+ {
+  "id": 237,
+  "name_zh": "冰镜",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0237.png",
+  "atlas_col": 16,
+  "atlas_row": 11
+ },
+ {
+  "id": 238,
+  "name_zh": "碎冰爆",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0238.png",
+  "atlas_col": 17,
+  "atlas_row": 11
+ },
+ {
+  "id": 239,
+  "name_zh": "融雪",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0239.png",
+  "atlas_col": 18,
+  "atlas_row": 11
+ },
+ {
+  "id": 240,
+  "name_zh": "水弹",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0240.png",
+  "atlas_col": 19,
+  "atlas_row": 11
+ },
+ {
+  "id": 241,
+  "name_zh": "水幕",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0241.png",
+  "atlas_col": 0,
+  "atlas_row": 12
+ },
+ {
+  "id": 242,
+  "name_zh": "召雨",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0242.png",
+  "atlas_col": 1,
+  "atlas_row": 12
+ },
+ {
+  "id": 243,
+  "name_zh": "排洪",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0243.png",
+  "atlas_col": 2,
+  "atlas_row": 12
+ },
+ {
+  "id": 244,
+  "name_zh": "虹吸",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0244.png",
+  "atlas_col": 3,
+  "atlas_row": 12
+ },
+ {
+  "id": 245,
+  "name_zh": "潮汐回流",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0245.png",
+  "atlas_col": 4,
+  "atlas_row": 12
+ },
+ {
+  "id": 246,
+  "name_zh": "浮力提升",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0246.png",
+  "atlas_col": 5,
+  "atlas_row": 12
+ },
+ {
+  "id": 247,
+  "name_zh": "喷泉跳板",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0247.png",
+  "atlas_col": 6,
+  "atlas_row": 12
+ },
+ {
+  "id": 248,
+  "name_zh": "凝露取水",
+  "category_en": "Ice and water",
+  "category_zh": "寒冰与水",
+  "file": "PNG/0248.png",
+  "atlas_col": 7,
+  "atlas_row": 12
+ },
+ {
+  "id": 249,
+  "name_zh": "连锁闪电",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0249.png",
+  "atlas_col": 8,
+  "atlas_row": 12
+ },
+ {
+  "id": 250,
+  "name_zh": "蓄电",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0250.png",
+  "atlas_col": 9,
+  "atlas_row": 12
+ },
+ {
+  "id": 251,
+  "name_zh": "放电环",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0251.png",
+  "atlas_col": 10,
+  "atlas_row": 12
+ },
+ {
+  "id": 252,
+  "name_zh": "避雷引导",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0252.png",
+  "atlas_col": 11,
+  "atlas_row": 12
+ },
+ {
+  "id": 253,
+  "name_zh": "球状闪电",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0253.png",
+  "atlas_col": 12,
+  "atlas_row": 12
+ },
+ {
+  "id": 254,
+  "name_zh": "静电吸附",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0254.png",
+  "atlas_col": 13,
+  "atlas_row": 12
+ },
+ {
+  "id": 255,
+  "name_zh": "短路",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0255.png",
+  "atlas_col": 14,
+  "atlas_row": 12
+ },
+ {
+  "id": 256,
+  "name_zh": "过压",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0256.png",
+  "atlas_col": 15,
+  "atlas_row": 12
+ },
+ {
+  "id": 257,
+  "name_zh": "风墙",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0257.png",
+  "atlas_col": 16,
+  "atlas_row": 12
+ },
+ {
+  "id": 258,
+  "name_zh": "龙卷",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0258.png",
+  "atlas_col": 17,
+  "atlas_row": 12
+ },
+ {
+  "id": 259,
+  "name_zh": "上升气流",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0259.png",
+  "atlas_col": 18,
+  "atlas_row": 12
+ },
+ {
+  "id": 260,
+  "name_zh": "顺风帆",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0260.png",
+  "atlas_col": 19,
+  "atlas_row": 12
+ },
+ {
+  "id": 261,
+  "name_zh": "真空刃",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0261.png",
+  "atlas_col": 0,
+  "atlas_row": 13
+ },
+ {
+  "id": 262,
+  "name_zh": "消声",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0262.png",
+  "atlas_col": 1,
+  "atlas_row": 13
+ },
+ {
+  "id": 263,
+  "name_zh": "回声定位",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0263.png",
+  "atlas_col": 2,
+  "atlas_row": 13
+ },
+ {
+  "id": 264,
+  "name_zh": "共振破碎",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0264.png",
+  "atlas_col": 3,
+  "atlas_row": 13
+ },
+ {
+  "id": 265,
+  "name_zh": "音爆",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0265.png",
+  "atlas_col": 4,
+  "atlas_row": 13
+ },
+ {
+  "id": 266,
+  "name_zh": "定音",
+  "category_en": "Thunder, wind and sound",
+  "category_zh": "雷风与声",
+  "file": "PNG/0266.png",
+  "atlas_col": 5,
+  "atlas_row": 13
+ },
+ {
+  "id": 267,
+  "name_zh": "岩墙",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0267.png",
+  "atlas_col": 6,
+  "atlas_row": 13
+ },
+ {
+  "id": 268,
+  "name_zh": "地震",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0268.png",
+  "atlas_col": 7,
+  "atlas_row": 13
+ },
+ {
+  "id": 269,
+  "name_zh": "流沙",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0269.png",
+  "atlas_col": 8,
+  "atlas_row": 13
+ },
+ {
+  "id": 270,
+  "name_zh": "石肤",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0270.png",
+  "atlas_col": 9,
+  "atlas_row": 13
+ },
+ {
+  "id": 271,
+  "name_zh": "尖岩突起",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0271.png",
+  "atlas_col": 10,
+  "atlas_row": 13
+ },
+ {
+  "id": 272,
+  "name_zh": "黏土封口",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0272.png",
+  "atlas_col": 11,
+  "atlas_row": 13
+ },
+ {
+  "id": 273,
+  "name_zh": "地脉感知",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0273.png",
+  "atlas_col": 12,
+  "atlas_row": 13
+ },
+ {
+  "id": 274,
+  "name_zh": "岩盾萌芽",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0274.png",
+  "atlas_col": 13,
+  "atlas_row": 13
+ },
+ {
+  "id": 275,
+  "name_zh": "荆棘丛",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0275.png",
+  "atlas_col": 14,
+  "atlas_row": 13
+ },
+ {
+  "id": 276,
+  "name_zh": "萌发",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0276.png",
+  "atlas_col": 15,
+  "atlas_row": 13
+ },
+ {
+  "id": 277,
+  "name_zh": "催熟",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0277.png",
+  "atlas_col": 16,
+  "atlas_row": 13
+ },
+ {
+  "id": 278,
+  "name_zh": "花粉云",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0278.png",
+  "atlas_col": 17,
+  "atlas_row": 13
+ },
+ {
+  "id": 279,
+  "name_zh": "播种扩散",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0279.png",
+  "atlas_col": 18,
+  "atlas_row": 13
+ },
+ {
+  "id": 280,
+  "name_zh": "嫁接生长",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0280.png",
+  "atlas_col": 19,
+  "atlas_row": 13
+ },
+ {
+  "id": 281,
+  "name_zh": "菌丝联络",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0281.png",
+  "atlas_col": 0,
+  "atlas_row": 14
+ },
+ {
+  "id": 282,
+  "name_zh": "吸根汲水",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0282.png",
+  "atlas_col": 1,
+  "atlas_row": 14
+ },
+ {
+  "id": 283,
+  "name_zh": "森林伪装",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0283.png",
+  "atlas_col": 2,
+  "atlas_row": 14
+ },
+ {
+  "id": 284,
+  "name_zh": "落叶遮蔽",
+  "category_en": "Earth and nature",
+  "category_zh": "土木与自然",
+  "file": "PNG/0284.png",
+  "atlas_col": 3,
+  "atlas_row": 14
+ },
+ {
+  "id": 285,
+  "name_zh": "折光",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0285.png",
+  "atlas_col": 4,
+  "atlas_row": 14
+ },
+ {
+  "id": 286,
+  "name_zh": "致幻分身",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0286.png",
+  "atlas_col": 5,
+  "atlas_row": 14
+ },
+ {
+  "id": 287,
+  "name_zh": "影缚",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0287.png",
+  "atlas_col": 6,
+  "atlas_row": 14
+ },
+ {
+  "id": 288,
+  "name_zh": "暗幕",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0288.png",
+  "atlas_col": 7,
+  "atlas_row": 14
+ },
+ {
+  "id": 289,
+  "name_zh": "投影",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0289.png",
+  "atlas_col": 8,
+  "atlas_row": 14
+ },
+ {
+  "id": 290,
+  "name_zh": "残像",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0290.png",
+  "atlas_col": 9,
+  "atlas_row": 14
+ },
+ {
+  "id": 291,
+  "name_zh": "暗影储能",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0291.png",
+  "atlas_col": 10,
+  "atlas_row": 14
+ },
+ {
+  "id": 292,
+  "name_zh": "镜像复制",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0292.png",
+  "atlas_col": 11,
+  "atlas_row": 14
+ },
+ {
+  "id": 293,
+  "name_zh": "驱影灯",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0293.png",
+  "atlas_col": 12,
+  "atlas_row": 14
+ },
+ {
+  "id": 294,
+  "name_zh": "光路连接",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0294.png",
+  "atlas_col": 13,
+  "atlas_row": 14
+ },
+ {
+  "id": 295,
+  "name_zh": "聚光",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0295.png",
+  "atlas_col": 14,
+  "atlas_row": 14
+ },
+ {
+  "id": 296,
+  "name_zh": "日蚀",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0296.png",
+  "atlas_col": 15,
+  "atlas_row": 14
+ },
+ {
+  "id": 297,
+  "name_zh": "极光帷幕",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0297.png",
+  "atlas_col": 16,
+  "atlas_row": 14
+ },
+ {
+  "id": 298,
+  "name_zh": "光桥",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0298.png",
+  "atlas_col": 17,
+  "atlas_row": 14
+ },
+ {
+  "id": 299,
+  "name_zh": "影遁",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0299.png",
+  "atlas_col": 18,
+  "atlas_row": 14
+ },
+ {
+  "id": 300,
+  "name_zh": "荧光标路",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0300.png",
+  "atlas_col": 19,
+  "atlas_row": 14
+ },
+ {
+  "id": 301,
+  "name_zh": "窥真",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0301.png",
+  "atlas_col": 0,
+  "atlas_row": 15
+ },
+ {
+  "id": 302,
+  "name_zh": "隐形油墨",
+  "category_en": "Light and illusion",
+  "category_zh": "光影与幻象",
+  "file": "PNG/0302.png",
+  "atlas_col": 1,
+  "atlas_row": 15
+ },
+ {
+  "id": 303,
+  "name_zh": "召唤狼伴",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0303.png",
+  "atlas_col": 2,
+  "atlas_row": 15
+ },
+ {
+  "id": 304,
+  "name_zh": "召唤乌鸦",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0304.png",
+  "atlas_col": 3,
+  "atlas_row": 15
+ },
+ {
+  "id": 305,
+  "name_zh": "石偶唤醒",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0305.png",
+  "atlas_col": 4,
+  "atlas_row": 15
+ },
+ {
+  "id": 306,
+  "name_zh": "唤树灵",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0306.png",
+  "atlas_col": 5,
+  "atlas_row": 15
+ },
+ {
+  "id": 307,
+  "name_zh": "元素图腾",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0307.png",
+  "atlas_col": 6,
+  "atlas_row": 15
+ },
+ {
+  "id": 308,
+  "name_zh": "临时替身",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0308.png",
+  "atlas_col": 7,
+  "atlas_row": 15
+ },
+ {
+  "id": 309,
+  "name_zh": "召回伙伴",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0309.png",
+  "atlas_col": 8,
+  "atlas_row": 15
+ },
+ {
+  "id": 310,
+  "name_zh": "指挥跟随",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0310.png",
+  "atlas_col": 9,
+  "atlas_row": 15
+ },
+ {
+  "id": 311,
+  "name_zh": "原地待命",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0311.png",
+  "atlas_col": 10,
+  "atlas_row": 15
+ },
+ {
+  "id": 312,
+  "name_zh": "伙伴寻物",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0312.png",
+  "atlas_col": 11,
+  "atlas_row": 15
+ },
+ {
+  "id": 313,
+  "name_zh": "亲密度提升",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0313.png",
+  "atlas_col": 12,
+  "atlas_row": 15
+ },
+ {
+  "id": 314,
+  "name_zh": "分食",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0314.png",
+  "atlas_col": 13,
+  "atlas_row": 15
+ },
+ {
+  "id": 315,
+  "name_zh": "坐骑驯服",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0315.png",
+  "atlas_col": 14,
+  "atlas_row": 15
+ },
+ {
+  "id": 316,
+  "name_zh": "蜂群协助",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0316.png",
+  "atlas_col": 15,
+  "atlas_row": 15
+ },
+ {
+  "id": 317,
+  "name_zh": "飞鸟传信",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0317.png",
+  "atlas_col": 16,
+  "atlas_row": 15
+ },
+ {
+  "id": 318,
+  "name_zh": "驮载援助",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0318.png",
+  "atlas_col": 17,
+  "atlas_row": 15
+ },
+ {
+  "id": 319,
+  "name_zh": "幽灵向导",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0319.png",
+  "atlas_col": 18,
+  "atlas_row": 15
+ },
+ {
+  "id": 320,
+  "name_zh": "召唤冷却",
+  "category_en": "Summons and companions",
+  "category_zh": "召唤与伙伴",
+  "file": "PNG/0320.png",
+  "atlas_col": 19,
+  "atlas_row": 15
+ },
+ {
+  "id": 321,
+  "name_zh": "法力消耗减免",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0321.png",
+  "atlas_col": 0,
+  "atlas_row": 16
+ },
+ {
+  "id": 322,
+  "name_zh": "生命换能",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0322.png",
+  "atlas_col": 1,
+  "atlas_row": 16
+ },
+ {
+  "id": 323,
+  "name_zh": "能量溢出",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0323.png",
+  "atlas_col": 2,
+  "atlas_row": 16
+ },
+ {
+  "id": 324,
+  "name_zh": "充能叠层",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0324.png",
+  "atlas_col": 3,
+  "atlas_row": 16
+ },
+ {
+  "id": 325,
+  "name_zh": "连击储点",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0325.png",
+  "atlas_col": 4,
+  "atlas_row": 16
+ },
+ {
+  "id": 326,
+  "name_zh": "释放全部充能",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0326.png",
+  "atlas_col": 5,
+  "atlas_row": 16
+ },
+ {
+  "id": 327,
+  "name_zh": "能量虹吸",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0327.png",
+  "atlas_col": 6,
+  "atlas_row": 16
+ },
+ {
+  "id": 328,
+  "name_zh": "耐力透支",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0328.png",
+  "atlas_col": 7,
+  "atlas_row": 16
+ },
+ {
+  "id": 329,
+  "name_zh": "愤怒积蓄",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0329.png",
+  "atlas_col": 8,
+  "atlas_row": 16
+ },
+ {
+  "id": 330,
+  "name_zh": "怒气倾泻",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0330.png",
+  "atlas_col": 9,
+  "atlas_row": 16
+ },
+ {
+  "id": 331,
+  "name_zh": "护盾回能",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0331.png",
+  "atlas_col": 10,
+  "atlas_row": 16
+ },
+ {
+  "id": 332,
+  "name_zh": "生命上限提升",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0332.png",
+  "atlas_col": 11,
+  "atlas_row": 16
+ },
+ {
+  "id": 333,
+  "name_zh": "容量扩展",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0333.png",
+  "atlas_col": 12,
+  "atlas_row": 16
+ },
+ {
+  "id": 334,
+  "name_zh": "弹药回收",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0334.png",
+  "atlas_col": 13,
+  "atlas_row": 16
+ },
+ {
+  "id": 335,
+  "name_zh": "费用退款",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0335.png",
+  "atlas_col": 14,
+  "atlas_row": 16
+ },
+ {
+  "id": 336,
+  "name_zh": "共享法力",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0336.png",
+  "atlas_col": 15,
+  "atlas_row": 16
+ },
+ {
+  "id": 337,
+  "name_zh": "能量保底",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0337.png",
+  "atlas_col": 16,
+  "atlas_row": 16
+ },
+ {
+  "id": 338,
+  "name_zh": "蓄力过热",
+  "category_en": "Resources and costs",
+  "category_zh": "资源与代价",
+  "file": "PNG/0338.png",
+  "atlas_col": 17,
+  "atlas_row": 16
+ },
+ {
+  "id": 339,
+  "name_zh": "集结号令",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0339.png",
+  "atlas_col": 18,
+  "atlas_row": 16
+ },
+ {
+  "id": 340,
+  "name_zh": "战歌",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0340.png",
+  "atlas_col": 19,
+  "atlas_row": 16
+ },
+ {
+  "id": 341,
+  "name_zh": "安抚",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0341.png",
+  "atlas_col": 0,
+  "atlas_row": 17
+ },
+ {
+  "id": 342,
+  "name_zh": "鼓舞",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0342.png",
+  "atlas_col": 1,
+  "atlas_row": 17
+ },
+ {
+  "id": 343,
+  "name_zh": "援护换位",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0343.png",
+  "atlas_col": 2,
+  "atlas_row": 17
+ },
+ {
+  "id": 344,
+  "name_zh": "优先救治",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0344.png",
+  "atlas_col": 3,
+  "atlas_row": 17
+ },
+ {
+  "id": 345,
+  "name_zh": "共享视野",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0345.png",
+  "atlas_col": 4,
+  "atlas_row": 17
+ },
+ {
+  "id": 346,
+  "name_zh": "转交仇恨",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0346.png",
+  "atlas_col": 5,
+  "atlas_row": 17
+ },
+ {
+  "id": 347,
+  "name_zh": "仇恨消退",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0347.png",
+  "atlas_col": 6,
+  "atlas_row": 17
+ },
+ {
+  "id": 348,
+  "name_zh": "战术暂停",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0348.png",
+  "atlas_col": 7,
+  "atlas_row": 17
+ },
+ {
+  "id": 349,
+  "name_zh": "标记集合点",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0349.png",
+  "atlas_col": 8,
+  "atlas_row": 17
+ },
+ {
+  "id": 350,
+  "name_zh": "援军抵达",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0350.png",
+  "atlas_col": 9,
+  "atlas_row": 17
+ },
+ {
+  "id": 351,
+  "name_zh": "协作抬升",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0351.png",
+  "atlas_col": 10,
+  "atlas_row": 17
+ },
+ {
+  "id": 352,
+  "name_zh": "守望轮替",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0352.png",
+  "atlas_col": 11,
+  "atlas_row": 17
+ },
+ {
+  "id": 353,
+  "name_zh": "替补上场",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0353.png",
+  "atlas_col": 12,
+  "atlas_row": 17
+ },
+ {
+  "id": 354,
+  "name_zh": "接力施法",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0354.png",
+  "atlas_col": 13,
+  "atlas_row": 17
+ },
+ {
+  "id": 355,
+  "name_zh": "合奏",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0355.png",
+  "atlas_col": 14,
+  "atlas_row": 17
+ },
+ {
+  "id": 356,
+  "name_zh": "战利品均分",
+  "category_en": "Team support",
+  "category_zh": "团队支援",
+  "file": "PNG/0356.png",
+  "atlas_col": 15,
+  "atlas_row": 17
+ },
+ {
+  "id": 357,
+  "name_zh": "绘制地图",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0357.png",
+  "atlas_col": 16,
+  "atlas_row": 17
+ },
+ {
+  "id": 358,
+  "name_zh": "设立路标",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0358.png",
+  "atlas_col": 17,
+  "atlas_row": 17
+ },
+ {
+  "id": 359,
+  "name_zh": "发现隐藏门",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0359.png",
+  "atlas_col": 18,
+  "atlas_row": 17
+ },
+ {
+  "id": 360,
+  "name_zh": "追踪足迹",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0360.png",
+  "atlas_col": 19,
+  "atlas_row": 17
+ },
+ {
+  "id": 361,
+  "name_zh": "辨认方位",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0361.png",
+  "atlas_col": 0,
+  "atlas_row": 18
+ },
+ {
+  "id": 362,
+  "name_zh": "丈量距离",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0362.png",
+  "atlas_col": 1,
+  "atlas_row": 18
+ },
+ {
+  "id": 363,
+  "name_zh": "测深",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0363.png",
+  "atlas_col": 2,
+  "atlas_row": 18
+ },
+ {
+  "id": 364,
+  "name_zh": "探矿",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0364.png",
+  "atlas_col": 3,
+  "atlas_row": 18
+ },
+ {
+  "id": 365,
+  "name_zh": "勘察地形",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0365.png",
+  "atlas_col": 4,
+  "atlas_row": 18
+ },
+ {
+  "id": 366,
+  "name_zh": "识别天气",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0366.png",
+  "atlas_col": 5,
+  "atlas_row": 18
+ },
+ {
+  "id": 367,
+  "name_zh": "解读星图",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0367.png",
+  "atlas_col": 6,
+  "atlas_row": 18
+ },
+ {
+  "id": 368,
+  "name_zh": "夜间扎营",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0368.png",
+  "atlas_col": 7,
+  "atlas_row": 18
+ },
+ {
+  "id": 369,
+  "name_zh": "探路标绳",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0369.png",
+  "atlas_col": 8,
+  "atlas_row": 18
+ },
+ {
+  "id": 370,
+  "name_zh": "找寻水源",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0370.png",
+  "atlas_col": 9,
+  "atlas_row": 18
+ },
+ {
+  "id": 371,
+  "name_zh": "辨识植物",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0371.png",
+  "atlas_col": 10,
+  "atlas_row": 18
+ },
+ {
+  "id": 372,
+  "name_zh": "发现密文",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0372.png",
+  "atlas_col": 11,
+  "atlas_row": 18
+ },
+ {
+  "id": 373,
+  "name_zh": "搜寻遗物",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0373.png",
+  "atlas_col": 12,
+  "atlas_row": 18
+ },
+ {
+  "id": 374,
+  "name_zh": "标注危险区",
+  "category_en": "Exploration",
+  "category_zh": "探索与地图",
+  "file": "PNG/0374.png",
+  "atlas_col": 13,
+  "atlas_row": 18
+ },
+ {
+  "id": 375,
+  "name_zh": "伐木",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0375.png",
+  "atlas_col": 14,
+  "atlas_row": 18
+ },
+ {
+  "id": 376,
+  "name_zh": "剥取树皮",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0376.png",
+  "atlas_col": 15,
+  "atlas_row": 18
+ },
+ {
+  "id": 377,
+  "name_zh": "采矿",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0377.png",
+  "atlas_col": 16,
+  "atlas_row": 18
+ },
+ {
+  "id": 378,
+  "name_zh": "淘金",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0378.png",
+  "atlas_col": 17,
+  "atlas_row": 18
+ },
+ {
+  "id": 379,
+  "name_zh": "割草",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0379.png",
+  "atlas_col": 18,
+  "atlas_row": 18
+ },
+ {
+  "id": 380,
+  "name_zh": "采露",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0380.png",
+  "atlas_col": 19,
+  "atlas_row": 18
+ },
+ {
+  "id": 381,
+  "name_zh": "割胶",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0381.png",
+  "atlas_col": 0,
+  "atlas_row": 19
+ },
+ {
+  "id": 382,
+  "name_zh": "采蜜",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0382.png",
+  "atlas_col": 1,
+  "atlas_row": 19
+ },
+ {
+  "id": 383,
+  "name_zh": "采菌",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0383.png",
+  "atlas_col": 2,
+  "atlas_row": 19
+ },
+ {
+  "id": 384,
+  "name_zh": "取种",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0384.png",
+  "atlas_col": 3,
+  "atlas_row": 19
+ },
+ {
+  "id": 385,
+  "name_zh": "采珠",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0385.png",
+  "atlas_col": 4,
+  "atlas_row": 19
+ },
+ {
+  "id": 386,
+  "name_zh": "抛网",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0386.png",
+  "atlas_col": 5,
+  "atlas_row": 19
+ },
+ {
+  "id": 387,
+  "name_zh": "垂钓",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0387.png",
+  "atlas_col": 6,
+  "atlas_row": 19
+ },
+ {
+  "id": 388,
+  "name_zh": "收蟹笼",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0388.png",
+  "atlas_col": 7,
+  "atlas_row": 19
+ },
+ {
+  "id": 389,
+  "name_zh": "辨足迹",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0389.png",
+  "atlas_col": 8,
+  "atlas_row": 19
+ },
+ {
+  "id": 390,
+  "name_zh": "收集羽毛",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0390.png",
+  "atlas_col": 9,
+  "atlas_row": 19
+ },
+ {
+  "id": 391,
+  "name_zh": "剥离晶簇",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0391.png",
+  "atlas_col": 10,
+  "atlas_row": 19
+ },
+ {
+  "id": 392,
+  "name_zh": "拣选矿石",
+  "category_en": "Gathering",
+  "category_zh": "采集与野外",
+  "file": "PNG/0392.png",
+  "atlas_col": 11,
+  "atlas_row": 19
+ },
+ {
+  "id": 393,
+  "name_zh": "锻打",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0393.png",
+  "atlas_col": 12,
+  "atlas_row": 19
+ },
+ {
+  "id": 394,
+  "name_zh": "淬火",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0394.png",
+  "atlas_col": 13,
+  "atlas_row": 19
+ },
+ {
+  "id": 395,
+  "name_zh": "铆接",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0395.png",
+  "atlas_col": 14,
+  "atlas_row": 19
+ },
+ {
+  "id": 396,
+  "name_zh": "焊接",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0396.png",
+  "atlas_col": 15,
+  "atlas_row": 19
+ },
+ {
+  "id": 397,
+  "name_zh": "磨刃",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0397.png",
+  "atlas_col": 16,
+  "atlas_row": 19
+ },
+ {
+  "id": 398,
+  "name_zh": "校直",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0398.png",
+  "atlas_col": 17,
+  "atlas_row": 19
+ },
+ {
+  "id": 399,
+  "name_zh": "缝补",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0399.png",
+  "atlas_col": 18,
+  "atlas_row": 19
+ },
+ {
+  "id": 400,
+  "name_zh": "拆线",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0400.png",
+  "atlas_col": 19,
+  "atlas_row": 19
+ },
+ {
+  "id": 401,
+  "name_zh": "织布",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0401.png",
+  "atlas_col": 0,
+  "atlas_row": 20
+ },
+ {
+  "id": 402,
+  "name_zh": "纺纱",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0402.png",
+  "atlas_col": 1,
+  "atlas_row": 20
+ },
+ {
+  "id": 403,
+  "name_zh": "鞣制",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0403.png",
+  "atlas_col": 2,
+  "atlas_row": 20
+ },
+ {
+  "id": 404,
+  "name_zh": "染布",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0404.png",
+  "atlas_col": 3,
+  "atlas_row": 20
+ },
+ {
+  "id": 405,
+  "name_zh": "刻纹",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0405.png",
+  "atlas_col": 4,
+  "atlas_row": 20
+ },
+ {
+  "id": 406,
+  "name_zh": "吹玻璃",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0406.png",
+  "atlas_col": 5,
+  "atlas_row": 20
+ },
+ {
+  "id": 407,
+  "name_zh": "陶轮成型",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0407.png",
+  "atlas_col": 6,
+  "atlas_row": 20
+ },
+ {
+  "id": 408,
+  "name_zh": "烧窑",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0408.png",
+  "atlas_col": 7,
+  "atlas_row": 20
+ },
+ {
+  "id": 409,
+  "name_zh": "组装",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0409.png",
+  "atlas_col": 8,
+  "atlas_row": 20
+ },
+ {
+  "id": 410,
+  "name_zh": "拆解",
+  "category_en": "Craft and repair",
+  "category_zh": "制造与维修",
+  "file": "PNG/0410.png",
+  "atlas_col": 9,
+  "atlas_row": 20
+ },
+ {
+  "id": 411,
+  "name_zh": "翻耕",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0411.png",
+  "atlas_col": 10,
+  "atlas_row": 20
+ },
+ {
+  "id": 412,
+  "name_zh": "开沟",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0412.png",
+  "atlas_col": 11,
+  "atlas_row": 20
+ },
+ {
+  "id": 413,
+  "name_zh": "浇灌",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0413.png",
+  "atlas_col": 12,
+  "atlas_row": 20
+ },
+ {
+  "id": 414,
+  "name_zh": "除草",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0414.png",
+  "atlas_col": 13,
+  "atlas_row": 20
+ },
+ {
+  "id": 415,
+  "name_zh": "授粉",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0415.png",
+  "atlas_col": 14,
+  "atlas_row": 20
+ },
+ {
+  "id": 416,
+  "name_zh": "修枝",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0416.png",
+  "atlas_col": 15,
+  "atlas_row": 20
+ },
+ {
+  "id": 417,
+  "name_zh": "扦插",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0417.png",
+  "atlas_col": 16,
+  "atlas_row": 20
+ },
+ {
+  "id": 418,
+  "name_zh": "堆肥",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0418.png",
+  "atlas_col": 17,
+  "atlas_row": 20
+ },
+ {
+  "id": 419,
+  "name_zh": "收割",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0419.png",
+  "atlas_col": 18,
+  "atlas_row": 20
+ },
+ {
+  "id": 420,
+  "name_zh": "脱粒",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0420.png",
+  "atlas_col": 19,
+  "atlas_row": 20
+ },
+ {
+  "id": 421,
+  "name_zh": "磨粉",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0421.png",
+  "atlas_col": 0,
+  "atlas_row": 21
+ },
+ {
+  "id": 422,
+  "name_zh": "揉面",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0422.png",
+  "atlas_col": 1,
+  "atlas_row": 21
+ },
+ {
+  "id": 423,
+  "name_zh": "发酵",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0423.png",
+  "atlas_col": 2,
+  "atlas_row": 21
+ },
+ {
+  "id": 424,
+  "name_zh": "慢炖",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0424.png",
+  "atlas_col": 3,
+  "atlas_row": 21
+ },
+ {
+  "id": 425,
+  "name_zh": "烘焙",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0425.png",
+  "atlas_col": 4,
+  "atlas_row": 21
+ },
+ {
+  "id": 426,
+  "name_zh": "腌渍",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0426.png",
+  "atlas_col": 5,
+  "atlas_row": 21
+ },
+ {
+  "id": 427,
+  "name_zh": "熏制",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0427.png",
+  "atlas_col": 6,
+  "atlas_row": 21
+ },
+ {
+  "id": 428,
+  "name_zh": "分餐",
+  "category_en": "Farming and cooking",
+  "category_zh": "农事与烹饪",
+  "file": "PNG/0428.png",
+  "atlas_col": 7,
+  "atlas_row": 21
+ },
+ {
+  "id": 429,
+  "name_zh": "讨价还价",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0429.png",
+  "atlas_col": 8,
+  "atlas_row": 21
+ },
+ {
+  "id": 430,
+  "name_zh": "以物易物",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0430.png",
+  "atlas_col": 9,
+  "atlas_row": 21
+ },
+ {
+  "id": 431,
+  "name_zh": "辨识赝品",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0431.png",
+  "atlas_col": 10,
+  "atlas_row": 21
+ },
+ {
+  "id": 432,
+  "name_zh": "估价",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0432.png",
+  "atlas_col": 11,
+  "atlas_row": 21
+ },
+ {
+  "id": 433,
+  "name_zh": "典当",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0433.png",
+  "atlas_col": 12,
+  "atlas_row": 21
+ },
+ {
+  "id": 434,
+  "name_zh": "结盟",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0434.png",
+  "atlas_col": 13,
+  "atlas_row": 21
+ },
+ {
+  "id": 435,
+  "name_zh": "毁约",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0435.png",
+  "atlas_col": 14,
+  "atlas_row": 21
+ },
+ {
+  "id": 436,
+  "name_zh": "调解",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0436.png",
+  "atlas_col": 15,
+  "atlas_row": 21
+ },
+ {
+  "id": 437,
+  "name_zh": "道歉",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0437.png",
+  "atlas_col": 16,
+  "atlas_row": 21
+ },
+ {
+  "id": 438,
+  "name_zh": "说服",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0438.png",
+  "atlas_col": 17,
+  "atlas_row": 21
+ },
+ {
+  "id": 439,
+  "name_zh": "盘问",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0439.png",
+  "atlas_col": 18,
+  "atlas_row": 21
+ },
+ {
+  "id": 440,
+  "name_zh": "伪装身份",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0440.png",
+  "atlas_col": 19,
+  "atlas_row": 21
+ },
+ {
+  "id": 441,
+  "name_zh": "招募",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0441.png",
+  "atlas_col": 0,
+  "atlas_row": 22
+ },
+ {
+  "id": 442,
+  "name_zh": "派遣",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0442.png",
+  "atlas_col": 1,
+  "atlas_row": 22
+ },
+ {
+  "id": 443,
+  "name_zh": "委托完成",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0443.png",
+  "atlas_col": 2,
+  "atlas_row": 22
+ },
+ {
+  "id": 444,
+  "name_zh": "声望提升",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0444.png",
+  "atlas_col": 3,
+  "atlas_row": 22
+ },
+ {
+  "id": 445,
+  "name_zh": "通行许可",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0445.png",
+  "atlas_col": 4,
+  "atlas_row": 22
+ },
+ {
+  "id": 446,
+  "name_zh": "口碑传播",
+  "category_en": "Trade and negotiation",
+  "category_zh": "交易与交涉",
+  "file": "PNG/0446.png",
+  "atlas_col": 5,
+  "atlas_row": 22
+ },
+ {
+  "id": 447,
+  "name_zh": "开锁",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0447.png",
+  "atlas_col": 6,
+  "atlas_row": 22
+ },
+ {
+  "id": 448,
+  "name_zh": "上锁",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0448.png",
+  "atlas_col": 7,
+  "atlas_row": 22
+ },
+ {
+  "id": 449,
+  "name_zh": "解除机关",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0449.png",
+  "atlas_col": 8,
+  "atlas_row": 22
+ },
+ {
+  "id": 450,
+  "name_zh": "布设警铃",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0450.png",
+  "atlas_col": 9,
+  "atlas_row": 22
+ },
+ {
+  "id": 451,
+  "name_zh": "拉杆启门",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0451.png",
+  "atlas_col": 10,
+  "atlas_row": 22
+ },
+ {
+  "id": 452,
+  "name_zh": "压板触发",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0452.png",
+  "atlas_col": 11,
+  "atlas_row": 22
+ },
+ {
+  "id": 453,
+  "name_zh": "齿轮同步",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0453.png",
+  "atlas_col": 12,
+  "atlas_row": 22
+ },
+ {
+  "id": 454,
+  "name_zh": "管道导流",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0454.png",
+  "atlas_col": 13,
+  "atlas_row": 22
+ },
+ {
+  "id": 455,
+  "name_zh": "电路接通",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0455.png",
+  "atlas_col": 14,
+  "atlas_row": 22
+ },
+ {
+  "id": 456,
+  "name_zh": "断开供能",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0456.png",
+  "atlas_col": 15,
+  "atlas_row": 22
+ },
+ {
+  "id": 457,
+  "name_zh": "调相",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0457.png",
+  "atlas_col": 16,
+  "atlas_row": 22
+ },
+ {
+  "id": 458,
+  "name_zh": "镜面导光",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0458.png",
+  "atlas_col": 17,
+  "atlas_row": 22
+ },
+ {
+  "id": 459,
+  "name_zh": "钥印匹配",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0459.png",
+  "atlas_col": 18,
+  "atlas_row": 22
+ },
+ {
+  "id": 460,
+  "name_zh": "水位调节",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0460.png",
+  "atlas_col": 19,
+  "atlas_row": 22
+ },
+ {
+  "id": 461,
+  "name_zh": "砝码平衡",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0461.png",
+  "atlas_col": 0,
+  "atlas_row": 23
+ },
+ {
+  "id": 462,
+  "name_zh": "暗格开启",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0462.png",
+  "atlas_col": 1,
+  "atlas_row": 23
+ },
+ {
+  "id": 463,
+  "name_zh": "机关重置",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0463.png",
+  "atlas_col": 2,
+  "atlas_row": 23
+ },
+ {
+  "id": 464,
+  "name_zh": "远程启动",
+  "category_en": "Mechanisms",
+  "category_zh": "机关与机关术",
+  "file": "PNG/0464.png",
+  "atlas_col": 3,
+  "atlas_row": 23
+ },
+ {
+  "id": 465,
+  "name_zh": "经验加成",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0465.png",
+  "atlas_col": 4,
+  "atlas_row": 23
+ },
+ {
+  "id": 466,
+  "name_zh": "升级",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0466.png",
+  "atlas_col": 5,
+  "atlas_row": 23
+ },
+ {
+  "id": 467,
+  "name_zh": "技能解锁",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0467.png",
+  "atlas_col": 6,
+  "atlas_row": 23
+ },
+ {
+  "id": 468,
+  "name_zh": "技能封存",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0468.png",
+  "atlas_col": 7,
+  "atlas_row": 23
+ },
+ {
+  "id": 469,
+  "name_zh": "专精",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0469.png",
+  "atlas_col": 8,
+  "atlas_row": 23
+ },
+ {
+  "id": 470,
+  "name_zh": "天赋重置",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0470.png",
+  "atlas_col": 9,
+  "atlas_row": 23
+ },
+ {
+  "id": 471,
+  "name_zh": "复制招式",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0471.png",
+  "atlas_col": 10,
+  "atlas_row": 23
+ },
+ {
+  "id": 472,
+  "name_zh": "学习配方",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0472.png",
+  "atlas_col": 11,
+  "atlas_row": 23
+ },
+ {
+  "id": 473,
+  "name_zh": "熟练度提升",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0473.png",
+  "atlas_col": 12,
+  "atlas_row": 23
+ },
+ {
+  "id": 474,
+  "name_zh": "训练完成",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0474.png",
+  "atlas_col": 13,
+  "atlas_row": 23
+ },
+ {
+  "id": 475,
+  "name_zh": "记忆遗忘",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0475.png",
+  "atlas_col": 14,
+  "atlas_row": 23
+ },
+ {
+  "id": 476,
+  "name_zh": "阅历转化",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0476.png",
+  "atlas_col": 15,
+  "atlas_row": 23
+ },
+ {
+  "id": 477,
+  "name_zh": "长休恢复",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0477.png",
+  "atlas_col": 16,
+  "atlas_row": 23
+ },
+ {
+  "id": 478,
+  "name_zh": "短休整备",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0478.png",
+  "atlas_col": 17,
+  "atlas_row": 23
+ },
+ {
+  "id": 479,
+  "name_zh": "检查点激活",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0479.png",
+  "atlas_col": 18,
+  "atlas_row": 23
+ },
+ {
+  "id": 480,
+  "name_zh": "难度提升",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0480.png",
+  "atlas_col": 19,
+  "atlas_row": 23
+ },
+ {
+  "id": 481,
+  "name_zh": "奖励翻倍",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0481.png",
+  "atlas_col": 0,
+  "atlas_row": 24
+ },
+ {
+  "id": 482,
+  "name_zh": "免除惩罚",
+  "category_en": "Progression",
+  "category_zh": "成长与法则",
+  "file": "PNG/0482.png",
+  "atlas_col": 1,
+  "atlas_row": 24
+ },
+ {
+  "id": 483,
+  "name_zh": "占领据点",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0483.png",
+  "atlas_col": 2,
+  "atlas_row": 24
+ },
+ {
+  "id": 484,
+  "name_zh": "护送到达",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0484.png",
+  "atlas_col": 3,
+  "atlas_row": 24
+ },
+ {
+  "id": 485,
+  "name_zh": "收集达标",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0485.png",
+  "atlas_col": 4,
+  "atlas_row": 24
+ },
+ {
+  "id": 486,
+  "name_zh": "防守成功",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0486.png",
+  "atlas_col": 5,
+  "atlas_row": 24
+ },
+ {
+  "id": 487,
+  "name_zh": "倒计时",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0487.png",
+  "atlas_col": 6,
+  "atlas_row": 24
+ },
+ {
+  "id": 488,
+  "name_zh": "限时延长",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0488.png",
+  "atlas_col": 7,
+  "atlas_row": 24
+ },
+ {
+  "id": 489,
+  "name_zh": "目标刷新",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0489.png",
+  "atlas_col": 8,
+  "atlas_row": 24
+ },
+ {
+  "id": 490,
+  "name_zh": "波次来临",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0490.png",
+  "atlas_col": 9,
+  "atlas_row": 24
+ },
+ {
+  "id": 491,
+  "name_zh": "资源枯竭",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0491.png",
+  "atlas_col": 10,
+  "atlas_row": 24
+ },
+ {
+  "id": 492,
+  "name_zh": "据点失守",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0492.png",
+  "atlas_col": 11,
+  "atlas_row": 24
+ },
+ {
+  "id": 493,
+  "name_zh": "开启捷径",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0493.png",
+  "atlas_col": 12,
+  "atlas_row": 24
+ },
+ {
+  "id": 494,
+  "name_zh": "解锁区域",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0494.png",
+  "atlas_col": 13,
+  "atlas_row": 24
+ },
+ {
+  "id": 495,
+  "name_zh": "终点冲线",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0495.png",
+  "atlas_col": 14,
+  "atlas_row": 24
+ },
+ {
+  "id": 496,
+  "name_zh": "无伤通关",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0496.png",
+  "atlas_col": 15,
+  "atlas_row": 24
+ },
+ {
+  "id": 497,
+  "name_zh": "连胜",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0497.png",
+  "atlas_col": 16,
+  "atlas_row": 24
+ },
+ {
+  "id": 498,
+  "name_zh": "隐秘达成",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0498.png",
+  "atlas_col": 17,
+  "atlas_row": 24
+ },
+ {
+  "id": 499,
+  "name_zh": "队伍撤离",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0499.png",
+  "atlas_col": 18,
+  "atlas_row": 24
+ },
+ {
+  "id": 500,
+  "name_zh": "和平结局",
+  "category_en": "Objectives",
+  "category_zh": "场景与胜利条件",
+  "file": "PNG/0500.png",
+  "atlas_col": 19,
+  "atlas_row": 24
+ }
+]

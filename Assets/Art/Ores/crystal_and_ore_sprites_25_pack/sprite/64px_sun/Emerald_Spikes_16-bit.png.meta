@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 8dfdf3f1570b78d45a8762854f6235f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3041229997632448022
+    second: Emerald_Spikes_16-bit_0
+  - first:
+      213: -3956032058386453723
+    second: Emerald_Spikes_16-bit_1
+  - first:
+      213: -2080627081098993282
+    second: Emerald_Spikes_16-bit_2
+  - first:
+      213: 8740243988764805580
+    second: Emerald_Spikes_16-bit_3
+  - first:
+      213: 2810269051758168903
+    second: Emerald_Spikes_16-bit_4
+  - first:
+      213: -7639617304403213748
+    second: Emerald_Spikes_16-bit_5
+  - first:
+      213: -5982098896963588654
+    second: Emerald_Spikes_16-bit_6
+  - first:
+      213: 7601212535450384230
+    second: Emerald_Spikes_16-bit_7
+  - first:
+      213: 7298408092422494335
+    second: Emerald_Spikes_16-bit_8
+  - first:
+      213: 226903699030626954
+    second: Emerald_Spikes_16-bit_9
+  - first:
+      213: -2197833324466208168
+    second: Emerald_Spikes_16-bit_10
+  - first:
+      213: -2535279534145235797
+    second: Emerald_Spikes_16-bit_11
+  - first:
+      213: 2110774822785242726
+    second: Emerald_Spikes_16-bit_12
+  - first:
+      213: 1971002596157511026
+    second: Emerald_Spikes_16-bit_13
+  - first:
+      213: 4108597420790530978
+    second: Emerald_Spikes_16-bit_14
+  - first:
+      213: -1673681856222606446
+    second: Emerald_Spikes_16-bit_15
+  - first:
+      213: 5165341273871765988
+    second: Emerald_Spikes_16-bit_16
+  - first:
+      213: 7262613595335052976
+    second: Emerald_Spikes_16-bit_17
+  - first:
+      213: 7410442555099500359
+    second: Emerald_Spikes_16-bit_18
+  - first:
+      213: 1699677746145592520
+    second: Emerald_Spikes_16-bit_19
+  - first:
+      213: 7499478107650910032
+    second: Emerald_Spikes_16-bit_20
+  - first:
+      213: -3872832510652702841
+    second: Emerald_Spikes_16-bit_21
+  - first:
+      213: 6611132809959695916
+    second: Emerald_Spikes_16-bit_22
+  - first:
+      213: 6643710294347784714
+    second: Emerald_Spikes_16-bit_23
+  - first:
+      213: -5870355605004580340
+    second: Emerald_Spikes_16-bit_24
+  - first:
+      213: -336023501051502623
+    second: Emerald_Spikes_16-bit_25
+  - first:
+      213: 2167819223594522535
+    second: Emerald_Spikes_16-bit_26
+  - first:
+      213: 2381756217758713219
+    second: Emerald_Spikes_16-bit_27
+  - first:
+      213: -642702250567475636
+    second: Emerald_Spikes_16-bit_28
+  - first:
+      213: 5877665794298164872
+    second: Emerald_Spikes_16-bit_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 194
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616e429d19e943a20800000000000000
+      internalID: 3041229997632448022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 194
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b61d78dc95919c0800000000000000
+      internalID: -3956032058386453723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_2
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 194
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71690181b02023e0800000000000000
+      internalID: -2080627081098993282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_3
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 194
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9c19899959b4970800000000000000
+      internalID: 8740243988764805580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_4
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 194
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bc15920d4100720800000000000000
+      internalID: 2810269051758168903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_5
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 194
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c428e1fb980aaf590800000000000000
+      internalID: -7639617304403213748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_6
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 194
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddaa3b6fb05bfca0800000000000000
+      internalID: -5982098896963588654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_7
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 195
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66734cd278eec7960800000000000000
+      internalID: 7601212535450384230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_8
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 130
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78ddaecd77294560800000000000000
+      internalID: 7298408092422494335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_9
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 130
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8251fa46bf162300800000000000000
+      internalID: 226903699030626954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_10
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 130
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8520dab6c3abf71e0800000000000000
+      internalID: -2197833324466208168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_11
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 130
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba494f832b0e0dcd0800000000000000
+      internalID: -2535279534145235797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_12
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 131
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666d3f8948afa4d10800000000000000
+      internalID: 2110774822785242726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_13
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 131
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275575b1b686a5b10800000000000000
+      internalID: 1971002596157511026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_14
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 131
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a34e4ff59ba40930800000000000000
+      internalID: 4108597420790530978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_15
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 131
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29bc5d42833e5c8e0800000000000000
+      internalID: -1673681856222606446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_16
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e15acc758afea740800000000000000
+      internalID: 5165341273871765988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_17
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 66
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be4ed2069cf9c460800000000000000
+      internalID: 7262613595335052976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_18
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fc42ddd3e27d660800000000000000
+      internalID: 7410442555099500359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_19
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c405a3a7e7769710800000000000000
+      internalID: 1699677746145592520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_20
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057e95fda9f731860800000000000000
+      internalID: 7499478107650910032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_21
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 66
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f16f7c95fe04ac0800000000000000
+      internalID: -3872832510652702841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_22
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26e39c63467fbb50800000000000000
+      internalID: 6611132809959695916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_23
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02a4351053333c50800000000000000
+      internalID: 6643710294347784714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_24
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a8a720eae488ea0800000000000000
+      internalID: -5870355605004580340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_25
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 2
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef54a7f764365bf0800000000000000
+      internalID: -336023501051502623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_26
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 2
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a75d972914a51e10800000000000000
+      internalID: 2167819223594522535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_27
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 2
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385061539a2bd0120800000000000000
+      internalID: 2381756217758713219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_28
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 2
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ed49255b9a417f0800000000000000
+      internalID: -642702250567475636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_16-bit_29
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 2
+        width: 35
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8863b9116e9a19150800000000000000
+      internalID: 5877665794298164872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Emerald_Spikes_16-bit_0: 3041229997632448022
+      Emerald_Spikes_16-bit_1: -3956032058386453723
+      Emerald_Spikes_16-bit_10: -2197833324466208168
+      Emerald_Spikes_16-bit_11: -2535279534145235797
+      Emerald_Spikes_16-bit_12: 2110774822785242726
+      Emerald_Spikes_16-bit_13: 1971002596157511026
+      Emerald_Spikes_16-bit_14: 4108597420790530978
+      Emerald_Spikes_16-bit_15: -1673681856222606446
+      Emerald_Spikes_16-bit_16: 5165341273871765988
+      Emerald_Spikes_16-bit_17: 7262613595335052976
+      Emerald_Spikes_16-bit_18: 7410442555099500359
+      Emerald_Spikes_16-bit_19: 1699677746145592520
+      Emerald_Spikes_16-bit_2: -2080627081098993282
+      Emerald_Spikes_16-bit_20: 7499478107650910032
+      Emerald_Spikes_16-bit_21: -3872832510652702841
+      Emerald_Spikes_16-bit_22: 6611132809959695916
+      Emerald_Spikes_16-bit_23: 6643710294347784714
+      Emerald_Spikes_16-bit_24: -5870355605004580340
+      Emerald_Spikes_16-bit_25: -336023501051502623
+      Emerald_Spikes_16-bit_26: 2167819223594522535
+      Emerald_Spikes_16-bit_27: 2381756217758713219
+      Emerald_Spikes_16-bit_28: -642702250567475636
+      Emerald_Spikes_16-bit_29: 5877665794298164872
+      Emerald_Spikes_16-bit_3: 8740243988764805580
+      Emerald_Spikes_16-bit_4: 2810269051758168903
+      Emerald_Spikes_16-bit_5: -7639617304403213748
+      Emerald_Spikes_16-bit_6: -5982098896963588654
+      Emerald_Spikes_16-bit_7: 7601212535450384230
+      Emerald_Spikes_16-bit_8: 7298408092422494335
+      Emerald_Spikes_16-bit_9: 226903699030626954
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

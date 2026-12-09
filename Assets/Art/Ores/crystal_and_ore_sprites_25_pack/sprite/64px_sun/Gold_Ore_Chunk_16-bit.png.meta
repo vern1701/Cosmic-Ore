@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: e4efa234feabd5948a35ef3fa818e60b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7023457318190840804
+    second: Gold_Ore_Chunk_16-bit_0
+  - first:
+      213: 2195842012530569917
+    second: Gold_Ore_Chunk_16-bit_1
+  - first:
+      213: -6170138847944841455
+    second: Gold_Ore_Chunk_16-bit_2
+  - first:
+      213: 6238141362923103671
+    second: Gold_Ore_Chunk_16-bit_3
+  - first:
+      213: -1076881078919661345
+    second: Gold_Ore_Chunk_16-bit_4
+  - first:
+      213: 4438169799651162017
+    second: Gold_Ore_Chunk_16-bit_5
+  - first:
+      213: 722492082301875597
+    second: Gold_Ore_Chunk_16-bit_6
+  - first:
+      213: -7661323884710606781
+    second: Gold_Ore_Chunk_16-bit_7
+  - first:
+      213: -6369362985825368875
+    second: Gold_Ore_Chunk_16-bit_8
+  - first:
+      213: -6637460951322209406
+    second: Gold_Ore_Chunk_16-bit_9
+  - first:
+      213: 5938058087728927463
+    second: Gold_Ore_Chunk_16-bit_10
+  - first:
+      213: 4204825059620152785
+    second: Gold_Ore_Chunk_16-bit_11
+  - first:
+      213: -2354848906775535323
+    second: Gold_Ore_Chunk_16-bit_12
+  - first:
+      213: 8892773558141082376
+    second: Gold_Ore_Chunk_16-bit_13
+  - first:
+      213: -1541466048220513151
+    second: Gold_Ore_Chunk_16-bit_14
+  - first:
+      213: -1445057299177962852
+    second: Gold_Ore_Chunk_16-bit_15
+  - first:
+      213: -5989335025712613492
+    second: Gold_Ore_Chunk_16-bit_16
+  - first:
+      213: -3566294313424867492
+    second: Gold_Ore_Chunk_16-bit_17
+  - first:
+      213: 6194376267759216156
+    second: Gold_Ore_Chunk_16-bit_18
+  - first:
+      213: -5365791350080478623
+    second: Gold_Ore_Chunk_16-bit_19
+  - first:
+      213: -5956760850633273848
+    second: Gold_Ore_Chunk_16-bit_20
+  - first:
+      213: 5078212753663822000
+    second: Gold_Ore_Chunk_16-bit_21
+  - first:
+      213: -7987345792213889939
+    second: Gold_Ore_Chunk_16-bit_22
+  - first:
+      213: 5327782395722588646
+    second: Gold_Ore_Chunk_16-bit_23
+  - first:
+      213: 3333882200343205846
+    second: Gold_Ore_Chunk_16-bit_24
+  - first:
+      213: -4600797136697752244
+    second: Gold_Ore_Chunk_16-bit_25
+  - first:
+      213: -1887247019882465392
+    second: Gold_Ore_Chunk_16-bit_26
+  - first:
+      213: -4920833748794428317
+    second: Gold_Ore_Chunk_16-bit_27
+  - first:
+      213: 2768078163691417170
+    second: Gold_Ore_Chunk_16-bit_28
+  - first:
+      213: 6386478938229977260
+    second: Gold_Ore_Chunk_16-bit_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 195
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c140e1ee7caa78e90800000000000000
+      internalID: -7023457318190840804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_1
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 194
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db273c32da2397e10800000000000000
+      internalID: 2195842012530569917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 194
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117e86998634f5aa0800000000000000
+      internalID: -6170138847944841455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_3
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 194
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5e3bbb484529650800000000000000
+      internalID: 6238141362923103671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_4
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 194
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd877a14d562e01f0800000000000000
+      internalID: -1076881078919661345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_5
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 194
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7f2191beb879d30800000000000000
+      internalID: 4438169799651162017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_6
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 195
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85b2ae88bec60a00800000000000000
+      internalID: 722492082301875597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_7
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 195
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348cb9ea4828da590800000000000000
+      internalID: -7661323884710606781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_8
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 131
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d48b585c1a7b97a0800000000000000
+      internalID: -6369362985825368875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_9
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 131
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283d9e97e6003e3a0800000000000000
+      internalID: -6637460951322209406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_10
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 131
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2d7be9e58386250800000000000000
+      internalID: 5938058087728927463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_11
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 130
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5e1551d1a8a5a30800000000000000
+      internalID: 4204825059620152785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_12
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 130
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5216de35565e15fd0800000000000000
+      internalID: -2354848906775535323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_13
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 130
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b5cf86f6a796b70800000000000000
+      internalID: 8892773558141082376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_14
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 130
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18cbd72dbcc9b9ae0800000000000000
+      internalID: -1541466048220513151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_15
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 131
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c92896aea0022fbe0800000000000000
+      internalID: -1445057299177962852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_16
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 67
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c873897e68b91eca0800000000000000
+      internalID: -5989335025712613492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_17
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 67
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5fa0db873af18ec0800000000000000
+      internalID: -3566294313424867492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_18
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 66
+        width: 47
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16e5e47568d6f550800000000000000
+      internalID: 6194376267759216156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_19
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 66
+        width: 47
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162e69f3231e885b0800000000000000
+      internalID: -5365791350080478623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_20
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 66
+        width: 47
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ecc0e0195555da0800000000000000
+      internalID: -5956760850633273848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_21
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 67
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b88dfb089f697640800000000000000
+      internalID: 5078212753663822000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_22
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 67
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c41ec125f372190800000000000000
+      internalID: -7987345792213889939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_23
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 67
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1ef917cd510f940800000000000000
+      internalID: 5327782395722588646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_24
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 3
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d754729234544e20800000000000000
+      internalID: 3333882200343205846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_25
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 2
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c450f77516fa620c0800000000000000
+      internalID: -4600797136697752244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_26
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 2
+        width: 49
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097bd70a5d62fc5e0800000000000000
+      internalID: -1887247019882465392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_27
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 2
+        width: 49
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364ba54f6cfa5bbb0800000000000000
+      internalID: -4920833748794428317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_28
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 2
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ea7598c603a6620800000000000000
+      internalID: 2768078163691417170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ore_Chunk_16-bit_29
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 2
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca036bed1c451a850800000000000000
+      internalID: 6386478938229977260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gold_Ore_Chunk_16-bit_0: -7023457318190840804
+      Gold_Ore_Chunk_16-bit_1: 2195842012530569917
+      Gold_Ore_Chunk_16-bit_10: 5938058087728927463
+      Gold_Ore_Chunk_16-bit_11: 4204825059620152785
+      Gold_Ore_Chunk_16-bit_12: -2354848906775535323
+      Gold_Ore_Chunk_16-bit_13: 8892773558141082376
+      Gold_Ore_Chunk_16-bit_14: -1541466048220513151
+      Gold_Ore_Chunk_16-bit_15: -1445057299177962852
+      Gold_Ore_Chunk_16-bit_16: -5989335025712613492
+      Gold_Ore_Chunk_16-bit_17: -3566294313424867492
+      Gold_Ore_Chunk_16-bit_18: 6194376267759216156
+      Gold_Ore_Chunk_16-bit_19: -5365791350080478623
+      Gold_Ore_Chunk_16-bit_2: -6170138847944841455
+      Gold_Ore_Chunk_16-bit_20: -5956760850633273848
+      Gold_Ore_Chunk_16-bit_21: 5078212753663822000
+      Gold_Ore_Chunk_16-bit_22: -7987345792213889939
+      Gold_Ore_Chunk_16-bit_23: 5327782395722588646
+      Gold_Ore_Chunk_16-bit_24: 3333882200343205846
+      Gold_Ore_Chunk_16-bit_25: -4600797136697752244
+      Gold_Ore_Chunk_16-bit_26: -1887247019882465392
+      Gold_Ore_Chunk_16-bit_27: -4920833748794428317
+      Gold_Ore_Chunk_16-bit_28: 2768078163691417170
+      Gold_Ore_Chunk_16-bit_29: 6386478938229977260
+      Gold_Ore_Chunk_16-bit_3: 6238141362923103671
+      Gold_Ore_Chunk_16-bit_4: -1076881078919661345
+      Gold_Ore_Chunk_16-bit_5: 4438169799651162017
+      Gold_Ore_Chunk_16-bit_6: 722492082301875597
+      Gold_Ore_Chunk_16-bit_7: -7661323884710606781
+      Gold_Ore_Chunk_16-bit_8: -6369362985825368875
+      Gold_Ore_Chunk_16-bit_9: -6637460951322209406
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

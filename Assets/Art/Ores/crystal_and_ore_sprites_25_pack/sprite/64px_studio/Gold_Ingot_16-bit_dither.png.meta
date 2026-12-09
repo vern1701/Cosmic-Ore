@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 6f4119dba79bdee43a6a505e2d6414fa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1162239250442993085
+    second: Gold_Ingot_16-bit_dither_0
+  - first:
+      213: -3507270048049757589
+    second: Gold_Ingot_16-bit_dither_1
+  - first:
+      213: -3158834323783458402
+    second: Gold_Ingot_16-bit_dither_2
+  - first:
+      213: 7035725510470937712
+    second: Gold_Ingot_16-bit_dither_3
+  - first:
+      213: -5223250253090172846
+    second: Gold_Ingot_16-bit_dither_4
+  - first:
+      213: 623865227425986906
+    second: Gold_Ingot_16-bit_dither_5
+  - first:
+      213: -6636978793305991752
+    second: Gold_Ingot_16-bit_dither_6
+  - first:
+      213: 6838077121701564682
+    second: Gold_Ingot_16-bit_dither_7
+  - first:
+      213: 7188383423036313986
+    second: Gold_Ingot_16-bit_dither_8
+  - first:
+      213: 5688011924496413503
+    second: Gold_Ingot_16-bit_dither_9
+  - first:
+      213: 2669055544006667773
+    second: Gold_Ingot_16-bit_dither_10
+  - first:
+      213: -6433883878908592356
+    second: Gold_Ingot_16-bit_dither_11
+  - first:
+      213: -8764535523066664731
+    second: Gold_Ingot_16-bit_dither_12
+  - first:
+      213: 6639162188818191977
+    second: Gold_Ingot_16-bit_dither_13
+  - first:
+      213: -224121876353630429
+    second: Gold_Ingot_16-bit_dither_14
+  - first:
+      213: -6464239219972993195
+    second: Gold_Ingot_16-bit_dither_15
+  - first:
+      213: 2172942530599792938
+    second: Gold_Ingot_16-bit_dither_16
+  - first:
+      213: -4327105787863446748
+    second: Gold_Ingot_16-bit_dither_17
+  - first:
+      213: 1719261112218110092
+    second: Gold_Ingot_16-bit_dither_18
+  - first:
+      213: 3222539332035200521
+    second: Gold_Ingot_16-bit_dither_19
+  - first:
+      213: -6693958331016491923
+    second: Gold_Ingot_16-bit_dither_20
+  - first:
+      213: -5370741758262698042
+    second: Gold_Ingot_16-bit_dither_21
+  - first:
+      213: -3319419550907843076
+    second: Gold_Ingot_16-bit_dither_22
+  - first:
+      213: 2044875243994691928
+    second: Gold_Ingot_16-bit_dither_23
+  - first:
+      213: -8942517978597189745
+    second: Gold_Ingot_16-bit_dither_24
+  - first:
+      213: 2942176647467350763
+    second: Gold_Ingot_16-bit_dither_25
+  - first:
+      213: -5431068118108876972
+    second: Gold_Ingot_16-bit_dither_26
+  - first:
+      213: 6483068211900198996
+    second: Gold_Ingot_16-bit_dither_27
+  - first:
+      213: 4317590251314024384
+    second: Gold_Ingot_16-bit_dither_28
+  - first:
+      213: -846751717237232170
+    second: Gold_Ingot_16-bit_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 202
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342445d3f85eedfe0800000000000000
+      internalID: -1162239250442993085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 202
+        width: 46
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6280ae397ca35fc0800000000000000
+      internalID: -3507270048049757589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_2
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 201
+        width: 49
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9163923be09924d0800000000000000
+      internalID: -3158834323783458402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_3
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 201
+        width: 53
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c26cc231be3a160800000000000000
+      internalID: 7035725510470937712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_4
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 201
+        width: 55
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250579b91994387b0800000000000000
+      internalID: -5223250253090172846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_5
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 202
+        width: 55
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59b1747e1a68a800800000000000000
+      internalID: 623865227425986906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_6
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 202
+        width: 53
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b51233a3f6b4e3a0800000000000000
+      internalID: -6636978793305991752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_7
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 203
+        width: 51
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a015fb999eab5ee50800000000000000
+      internalID: 6838077121701564682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_8
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 139
+        width: 52
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281d26733a442c360800000000000000
+      internalID: 7188383423036313986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_9
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 138
+        width: 53
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f337bcd75b0efee40800000000000000
+      internalID: 5688011924496413503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_10
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 138
+        width: 54
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfded4240e36a0520800000000000000
+      internalID: 2669055544006667773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_11
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 137
+        width: 54
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f7a8743b046b6a0800000000000000
+      internalID: -6433883878908592356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_12
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 137
+        width: 52
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8a156d06d1e5680800000000000000
+      internalID: -8764535523066664731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_13
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 137
+        width: 50
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96696beb5da032c50800000000000000
+      internalID: 6639162188818191977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 138
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f3c854752c3ecf0800000000000000
+      internalID: -224121876353630429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_15
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 138
+        width: 44
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f8c5eada86a46a0800000000000000
+      internalID: -6464239219972993195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 74
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a213db508b7d72e10800000000000000
+      internalID: 2172942530599792938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_17
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 73
+        width: 49
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42bccd0463803f3c0800000000000000
+      internalID: -4327105787863446748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_18
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 73
+        width: 53
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8847ed5fda0cd710800000000000000
+      internalID: 1719261112218110092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 73
+        width: 55
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906cea0e272c8bc20800000000000000
+      internalID: 3222539332035200521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_20
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 74
+        width: 55
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cce723d584a13a0800000000000000
+      internalID: -6693958331016491923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_21
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 74
+        width: 53
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf156683da4775b0800000000000000
+      internalID: -5370741758262698042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_22
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 75
+        width: 51
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdb6a7618d0fe1d0800000000000000
+      internalID: -3319419550907843076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_23
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 75
+        width: 52
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8593b40433bd06c10800000000000000
+      internalID: 2044875243994691928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 11
+        width: 53
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f879b28274bc5e380800000000000000
+      internalID: -8942517978597189745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_25
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 10
+        width: 54
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beabdb29216b4d820800000000000000
+      internalID: 2942176647467350763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_26
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 9
+        width: 54
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fcb255258f0a4b0800000000000000
+      internalID: -5431068118108876972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_27
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 9
+        width: 52
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45030f0a03c78f950800000000000000
+      internalID: 6483068211900198996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_28
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 9
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf034f35792beb30800000000000000
+      internalID: 4317590251314024384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_16-bit_dither_29
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 10
+        width: 48
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd6f19accbbf34f0800000000000000
+      internalID: -846751717237232170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gold_Ingot_16-bit_dither_0: -1162239250442993085
+      Gold_Ingot_16-bit_dither_1: -3507270048049757589
+      Gold_Ingot_16-bit_dither_10: 2669055544006667773
+      Gold_Ingot_16-bit_dither_11: -6433883878908592356
+      Gold_Ingot_16-bit_dither_12: -8764535523066664731
+      Gold_Ingot_16-bit_dither_13: 6639162188818191977
+      Gold_Ingot_16-bit_dither_14: -224121876353630429
+      Gold_Ingot_16-bit_dither_15: -6464239219972993195
+      Gold_Ingot_16-bit_dither_16: 2172942530599792938
+      Gold_Ingot_16-bit_dither_17: -4327105787863446748
+      Gold_Ingot_16-bit_dither_18: 1719261112218110092
+      Gold_Ingot_16-bit_dither_19: 3222539332035200521
+      Gold_Ingot_16-bit_dither_2: -3158834323783458402
+      Gold_Ingot_16-bit_dither_20: -6693958331016491923
+      Gold_Ingot_16-bit_dither_21: -5370741758262698042
+      Gold_Ingot_16-bit_dither_22: -3319419550907843076
+      Gold_Ingot_16-bit_dither_23: 2044875243994691928
+      Gold_Ingot_16-bit_dither_24: -8942517978597189745
+      Gold_Ingot_16-bit_dither_25: 2942176647467350763
+      Gold_Ingot_16-bit_dither_26: -5431068118108876972
+      Gold_Ingot_16-bit_dither_27: 6483068211900198996
+      Gold_Ingot_16-bit_dither_28: 4317590251314024384
+      Gold_Ingot_16-bit_dither_29: -846751717237232170
+      Gold_Ingot_16-bit_dither_3: 7035725510470937712
+      Gold_Ingot_16-bit_dither_4: -5223250253090172846
+      Gold_Ingot_16-bit_dither_5: 623865227425986906
+      Gold_Ingot_16-bit_dither_6: -6636978793305991752
+      Gold_Ingot_16-bit_dither_7: 6838077121701564682
+      Gold_Ingot_16-bit_dither_8: 7188383423036313986
+      Gold_Ingot_16-bit_dither_9: 5688011924496413503
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

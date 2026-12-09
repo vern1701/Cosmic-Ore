@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 199d4bd574b2076428b1c1f844b9ee6a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5278570645013654076
+    second: Sapphire_Twins_0
+  - first:
+      213: 501629242770503558
+    second: Sapphire_Twins_1
+  - first:
+      213: -7844682626545455916
+    second: Sapphire_Twins_2
+  - first:
+      213: 7375086291765279773
+    second: Sapphire_Twins_3
+  - first:
+      213: 2602064834222646766
+    second: Sapphire_Twins_4
+  - first:
+      213: -670853229477383225
+    second: Sapphire_Twins_5
+  - first:
+      213: -7530156956609978750
+    second: Sapphire_Twins_6
+  - first:
+      213: -1661357778020691431
+    second: Sapphire_Twins_7
+  - first:
+      213: 6687204234580198936
+    second: Sapphire_Twins_8
+  - first:
+      213: 6741120787779861601
+    second: Sapphire_Twins_9
+  - first:
+      213: 6814701752538783447
+    second: Sapphire_Twins_10
+  - first:
+      213: -7419454430012190477
+    second: Sapphire_Twins_11
+  - first:
+      213: -715069761190146662
+    second: Sapphire_Twins_12
+  - first:
+      213: -6655570505712398592
+    second: Sapphire_Twins_13
+  - first:
+      213: -2569759564422260336
+    second: Sapphire_Twins_14
+  - first:
+      213: -7588639793852451277
+    second: Sapphire_Twins_15
+  - first:
+      213: -1886204953999390247
+    second: Sapphire_Twins_16
+  - first:
+      213: -4154469302110527736
+    second: Sapphire_Twins_17
+  - first:
+      213: -41301095452528782
+    second: Sapphire_Twins_18
+  - first:
+      213: -6618548440786164702
+    second: Sapphire_Twins_19
+  - first:
+      213: 6740930454648273144
+    second: Sapphire_Twins_20
+  - first:
+      213: -6367580065037246588
+    second: Sapphire_Twins_21
+  - first:
+      213: 7867337864591269406
+    second: Sapphire_Twins_22
+  - first:
+      213: 632819365718819968
+    second: Sapphire_Twins_23
+  - first:
+      213: -1582135935442607828
+    second: Sapphire_Twins_24
+  - first:
+      213: 3977471312623296499
+    second: Sapphire_Twins_25
+  - first:
+      213: 2876570074731476287
+    second: Sapphire_Twins_26
+  - first:
+      213: 4975089770332216799
+    second: Sapphire_Twins_27
+  - first:
+      213: 3987747665830038948
+    second: Sapphire_Twins_28
+  - first:
+      213: 1673769293835725413
+    second: Sapphire_Twins_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sapphire_Twins_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 292
+        width: 54
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5182627ffbeb6b0800000000000000
+      internalID: -5278570645013654076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_1
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 292
+        width: 56
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687b848732526f600800000000000000
+      internalID: 501629242770503558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_2
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 293
+        width: 56
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc641dc6b6122390800000000000000
+      internalID: -7844682626545455916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_3
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 293
+        width: 55
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1cb58058e1995660800000000000000
+      internalID: 7375086291765279773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_4
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 293
+        width: 53
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5606e2e246c1420800000000000000
+      internalID: 2602064834222646766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_5
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 292
+        width: 52
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3b398ca86a0b6f0800000000000000
+      internalID: -670853229477383225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_6
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 292
+        width: 52
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e535af4228f7790800000000000000
+      internalID: -7530156956609978750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_7
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 292
+        width: 53
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9129e3437eba1f8e0800000000000000
+      internalID: -1661357778020691431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_8
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 196
+        width: 52
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81604ae22d8bdcc50800000000000000
+      internalID: 6687204234580198936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_9
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 196
+        width: 51
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16cbe97f3a54d8d50800000000000000
+      internalID: 6741120787779861601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_10
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 196
+        width: 49
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de5e4a532fa29e50800000000000000
+      internalID: 6814701752538783447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_11
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 197
+        width: 49
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0dcef718dc80990800000000000000
+      internalID: -7419454430012190477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_12
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 197
+        width: 52
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d43ae37df8316f0800000000000000
+      internalID: -715069761190146662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_13
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 197
+        width: 54
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f027543e9a2a3a0800000000000000
+      internalID: -6655570505712398592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_14
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 196
+        width: 55
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099d2749a41665cd0800000000000000
+      internalID: -2569759564422260336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_15
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 196
+        width: 54
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336f707505cbfa690800000000000000
+      internalID: -7588639793852451277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 100
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9c84f769ad2d5e0800000000000000
+      internalID: -1886204953999390247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_17
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 101
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fdf695e2c5856c0800000000000000
+      internalID: -4154469302110527736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_18
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 101
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27fa7bc5fd44d6ff0800000000000000
+      internalID: -41301095452528782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_19
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 101
+        width: 54
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224a93a72413624a0800000000000000
+      internalID: -6618548440786164702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_20
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 101
+        width: 52
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f83ce498889c8d50800000000000000
+      internalID: 6740930454648273144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_21
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 101
+        width: 52
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f9890faafc1a7a0800000000000000
+      internalID: -6367580065037246588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_22
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 100
+        width: 53
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e51fada166e2d60800000000000000
+      internalID: 7867337864591269406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_23
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 100
+        width: 52
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08488ac3cd938c800800000000000000
+      internalID: 632819365718819968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_24
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 4
+        width: 51
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21209dcfbf1b0ae0800000000000000
+      internalID: -1582135935442607828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_25
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 4
+        width: 49
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffd735d511d23730800000000000000
+      internalID: 3977471312623296499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_26
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 3
+        width: 49
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3573e30e31abe720800000000000000
+      internalID: 2876570074731476287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_27
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 3
+        width: 52
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddd45679c11b0540800000000000000
+      internalID: 4975089770332216799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_28
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 4
+        width: 54
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad41b3cf53575730800000000000000
+      internalID: 3987747665830038948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_29
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 4
+        width: 55
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ae8030e4c6a3710800000000000000
+      internalID: 1673769293835725413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sapphire_Twins_0: -5278570645013654076
+      Sapphire_Twins_1: 501629242770503558
+      Sapphire_Twins_10: 6814701752538783447
+      Sapphire_Twins_11: -7419454430012190477
+      Sapphire_Twins_12: -715069761190146662
+      Sapphire_Twins_13: -6655570505712398592
+      Sapphire_Twins_14: -2569759564422260336
+      Sapphire_Twins_15: -7588639793852451277
+      Sapphire_Twins_16: -1886204953999390247
+      Sapphire_Twins_17: -4154469302110527736
+      Sapphire_Twins_18: -41301095452528782
+      Sapphire_Twins_19: -6618548440786164702
+      Sapphire_Twins_2: -7844682626545455916
+      Sapphire_Twins_20: 6740930454648273144
+      Sapphire_Twins_21: -6367580065037246588
+      Sapphire_Twins_22: 7867337864591269406
+      Sapphire_Twins_23: 632819365718819968
+      Sapphire_Twins_24: -1582135935442607828
+      Sapphire_Twins_25: 3977471312623296499
+      Sapphire_Twins_26: 2876570074731476287
+      Sapphire_Twins_27: 4975089770332216799
+      Sapphire_Twins_28: 3987747665830038948
+      Sapphire_Twins_29: 1673769293835725413
+      Sapphire_Twins_3: 7375086291765279773
+      Sapphire_Twins_4: 2602064834222646766
+      Sapphire_Twins_5: -670853229477383225
+      Sapphire_Twins_6: -7530156956609978750
+      Sapphire_Twins_7: -1661357778020691431
+      Sapphire_Twins_8: 6687204234580198936
+      Sapphire_Twins_9: 6741120787779861601
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

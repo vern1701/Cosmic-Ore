@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 108248bd32f4d77479f1fdab35b3750e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3999273255603409873
+    second: Rainbow_Crystal_Cluster_16-bit_0
+  - first:
+      213: 8303805092234913252
+    second: Rainbow_Crystal_Cluster_16-bit_1
+  - first:
+      213: 1657700719842819326
+    second: Rainbow_Crystal_Cluster_16-bit_2
+  - first:
+      213: -5393183136629683941
+    second: Rainbow_Crystal_Cluster_16-bit_3
+  - first:
+      213: -4018442412874797607
+    second: Rainbow_Crystal_Cluster_16-bit_4
+  - first:
+      213: 78570059344737435
+    second: Rainbow_Crystal_Cluster_16-bit_5
+  - first:
+      213: 6966868485675377944
+    second: Rainbow_Crystal_Cluster_16-bit_6
+  - first:
+      213: 8168521226882570515
+    second: Rainbow_Crystal_Cluster_16-bit_7
+  - first:
+      213: -7496438739642242588
+    second: Rainbow_Crystal_Cluster_16-bit_8
+  - first:
+      213: -5684375216451227548
+    second: Rainbow_Crystal_Cluster_16-bit_9
+  - first:
+      213: 4157017139844573315
+    second: Rainbow_Crystal_Cluster_16-bit_10
+  - first:
+      213: 1674374478073460663
+    second: Rainbow_Crystal_Cluster_16-bit_11
+  - first:
+      213: -970728497868999231
+    second: Rainbow_Crystal_Cluster_16-bit_12
+  - first:
+      213: 7127545122689579399
+    second: Rainbow_Crystal_Cluster_16-bit_13
+  - first:
+      213: 5943310046273365926
+    second: Rainbow_Crystal_Cluster_16-bit_14
+  - first:
+      213: -8522585578630223064
+    second: Rainbow_Crystal_Cluster_16-bit_15
+  - first:
+      213: -3912240631635689042
+    second: Rainbow_Crystal_Cluster_16-bit_16
+  - first:
+      213: 5321626510625271188
+    second: Rainbow_Crystal_Cluster_16-bit_17
+  - first:
+      213: -3215535749273423644
+    second: Rainbow_Crystal_Cluster_16-bit_18
+  - first:
+      213: -1462746344895655153
+    second: Rainbow_Crystal_Cluster_16-bit_19
+  - first:
+      213: 2484073891449993719
+    second: Rainbow_Crystal_Cluster_16-bit_20
+  - first:
+      213: 5705289291104098982
+    second: Rainbow_Crystal_Cluster_16-bit_21
+  - first:
+      213: 9110688874549784108
+    second: Rainbow_Crystal_Cluster_16-bit_22
+  - first:
+      213: -277184777239067418
+    second: Rainbow_Crystal_Cluster_16-bit_23
+  - first:
+      213: 9167784740218457971
+    second: Rainbow_Crystal_Cluster_16-bit_24
+  - first:
+      213: -5001046389874019220
+    second: Rainbow_Crystal_Cluster_16-bit_25
+  - first:
+      213: 2866330829344147798
+    second: Rainbow_Crystal_Cluster_16-bit_26
+  - first:
+      213: 5001099229082796020
+    second: Rainbow_Crystal_Cluster_16-bit_27
+  - first:
+      213: -645162635802219718
+    second: Rainbow_Crystal_Cluster_16-bit_28
+  - first:
+      213: -4687297070845103484
+    second: Rainbow_Crystal_Cluster_16-bit_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 196
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d316ff36d5408730800000000000000
+      internalID: 3999273255603409873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 195
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5edb66cba0d3370800000000000000
+      internalID: 8303805092234913252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 195
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efcf3269506510710800000000000000
+      internalID: 1657700719842819326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_3
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 194
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b198f84f2809725b0800000000000000
+      internalID: -5393183136629683941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_4
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 194
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddeb368aef9b38c0800000000000000
+      internalID: -4018442412874797607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_5
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 195
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94793d7d03271100800000000000000
+      internalID: 78570059344737435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_6
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 195
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8156b85c9f94fa060800000000000000
+      internalID: 6966868485675377944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_7
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 195
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319d294f6ca6c5170800000000000000
+      internalID: 8168521226882570515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 131
+        width: 39
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9a5232fac47f790800000000000000
+      internalID: -7496438739642242588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_9
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 131
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460f3659bda0d11b0800000000000000
+      internalID: -5684375216451227548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_10
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 132
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38865a95011b0b930800000000000000
+      internalID: 4157017139844573315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_11
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 132
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b77c8277b29c3710800000000000000
+      internalID: 1674374478073460663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_12
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 132
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c57b2703974782f0800000000000000
+      internalID: -970728497868999231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_13
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 132
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789fa7696802ae260800000000000000
+      internalID: 7127545122689579399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_14
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 132
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a762228ff0ea7250800000000000000
+      internalID: 5943310046273365926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_15
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 132
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82be0e12291b9b980800000000000000
+      internalID: -8522585578630223064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_16
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 68
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1418b9fdde4b9c0800000000000000
+      internalID: -3912240631635689042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_17
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 68
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49dee11cd173ad940800000000000000
+      internalID: 5321626510625271188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_18
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 67
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0fcfdc54f1063d0800000000000000
+      internalID: -3215535749273423644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_19
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 67
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f035ef303f743bbe0800000000000000
+      internalID: -1462746344895655153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_20
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 67
+        width: 43
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9f2b70b04397220800000000000000
+      internalID: 2484073891449993719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_21
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 67
+        width: 41
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa9911e1624d2f40800000000000000
+      internalID: 5705289291104098982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_22
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 68
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ea4aac24baf6e70800000000000000
+      internalID: 9110688874549784108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_23
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 68
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e40587e9ed372cf0800000000000000
+      internalID: -277184777239067418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_24
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 3
+        width: 43
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37fc7f1f5a38a3f70800000000000000
+      internalID: 9167784740218457971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_25
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 3
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c643f4a1ec6b89ab0800000000000000
+      internalID: -5001046389874019220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_26
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 3
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6590fcbe3b047c720800000000000000
+      internalID: 2866330829344147798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_27
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 3
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ffb5fb7049776540800000000000000
+      internalID: 5001099229082796020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_28
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 3
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b67ae300ceb07f0800000000000000
+      internalID: -645162635802219718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_16-bit_29
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 3
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4827c8ff52063feb0800000000000000
+      internalID: -4687297070845103484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Rainbow_Crystal_Cluster_16-bit_0: 3999273255603409873
+      Rainbow_Crystal_Cluster_16-bit_1: 8303805092234913252
+      Rainbow_Crystal_Cluster_16-bit_10: 4157017139844573315
+      Rainbow_Crystal_Cluster_16-bit_11: 1674374478073460663
+      Rainbow_Crystal_Cluster_16-bit_12: -970728497868999231
+      Rainbow_Crystal_Cluster_16-bit_13: 7127545122689579399
+      Rainbow_Crystal_Cluster_16-bit_14: 5943310046273365926
+      Rainbow_Crystal_Cluster_16-bit_15: -8522585578630223064
+      Rainbow_Crystal_Cluster_16-bit_16: -3912240631635689042
+      Rainbow_Crystal_Cluster_16-bit_17: 5321626510625271188
+      Rainbow_Crystal_Cluster_16-bit_18: -3215535749273423644
+      Rainbow_Crystal_Cluster_16-bit_19: -1462746344895655153
+      Rainbow_Crystal_Cluster_16-bit_2: 1657700719842819326
+      Rainbow_Crystal_Cluster_16-bit_20: 2484073891449993719
+      Rainbow_Crystal_Cluster_16-bit_21: 5705289291104098982
+      Rainbow_Crystal_Cluster_16-bit_22: 9110688874549784108
+      Rainbow_Crystal_Cluster_16-bit_23: -277184777239067418
+      Rainbow_Crystal_Cluster_16-bit_24: 9167784740218457971
+      Rainbow_Crystal_Cluster_16-bit_25: -5001046389874019220
+      Rainbow_Crystal_Cluster_16-bit_26: 2866330829344147798
+      Rainbow_Crystal_Cluster_16-bit_27: 5001099229082796020
+      Rainbow_Crystal_Cluster_16-bit_28: -645162635802219718
+      Rainbow_Crystal_Cluster_16-bit_29: -4687297070845103484
+      Rainbow_Crystal_Cluster_16-bit_3: -5393183136629683941
+      Rainbow_Crystal_Cluster_16-bit_4: -4018442412874797607
+      Rainbow_Crystal_Cluster_16-bit_5: 78570059344737435
+      Rainbow_Crystal_Cluster_16-bit_6: 6966868485675377944
+      Rainbow_Crystal_Cluster_16-bit_7: 8168521226882570515
+      Rainbow_Crystal_Cluster_16-bit_8: -7496438739642242588
+      Rainbow_Crystal_Cluster_16-bit_9: -5684375216451227548
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

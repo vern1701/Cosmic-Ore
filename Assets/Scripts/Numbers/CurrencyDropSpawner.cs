@@ -19,7 +19,8 @@ namespace CosmicOre.Numbers
         [SerializeField] private Sprite goldSprite;
         [SerializeField] private Sprite shardSprite;
         [SerializeField] private TMP_FontAsset optionalFont;
-
+        [SerializeField] private CosmicOreIconLibrary iconLibrary;
+        public void SetIconLibrary(CosmicOreIconLibrary library) => iconLibrary = library;
         private readonly List<CurrencyDropItem> _active = new List<CurrencyDropItem>();
         private readonly Stack<CurrencyDropItem> _inactive = new Stack<CurrencyDropItem>();
         private MiningLoopController _subscribedController;
@@ -109,6 +110,10 @@ namespace CosmicOre.Numbers
             }
 
             Sprite sprite = isShard ? shardSprite : goldSprite;
+            if (sprite == null && iconLibrary != null)
+            {
+                sprite = iconLibrary.GetCurrencyIcon(isShard ? CurrencyType.CosmicShards : CurrencyType.Gold);
+            }
             if (sprite == null) sprite = GetDefaultSprite(isShard);
             string label = "+$" + amount.ToDisplayString();
             for (int i = 0; i < count; i++)

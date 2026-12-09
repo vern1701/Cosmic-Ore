@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 1b53d34dbf4b95f489362b55fabb79be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1170376204165699865
+    second: Ruby_Spire_voyager_dither_0
+  - first:
+      213: 1938402293469951695
+    second: Ruby_Spire_voyager_dither_1
+  - first:
+      213: 1898343573390946321
+    second: Ruby_Spire_voyager_dither_2
+  - first:
+      213: 5820133849480460432
+    second: Ruby_Spire_voyager_dither_3
+  - first:
+      213: 5150475432289472944
+    second: Ruby_Spire_voyager_dither_4
+  - first:
+      213: 6719563704130552351
+    second: Ruby_Spire_voyager_dither_5
+  - first:
+      213: -7984148121793292017
+    second: Ruby_Spire_voyager_dither_6
+  - first:
+      213: 8654551127206150714
+    second: Ruby_Spire_voyager_dither_7
+  - first:
+      213: 5866581878473201661
+    second: Ruby_Spire_voyager_dither_8
+  - first:
+      213: 8497133339464283773
+    second: Ruby_Spire_voyager_dither_9
+  - first:
+      213: 3652993323031328362
+    second: Ruby_Spire_voyager_dither_10
+  - first:
+      213: 8138336409836255143
+    second: Ruby_Spire_voyager_dither_11
+  - first:
+      213: 1842916535182546672
+    second: Ruby_Spire_voyager_dither_12
+  - first:
+      213: -6973686846916412809
+    second: Ruby_Spire_voyager_dither_13
+  - first:
+      213: 6424328641400592835
+    second: Ruby_Spire_voyager_dither_14
+  - first:
+      213: 100971252630466468
+    second: Ruby_Spire_voyager_dither_15
+  - first:
+      213: -2311901516547386256
+    second: Ruby_Spire_voyager_dither_16
+  - first:
+      213: -2235813509751425062
+    second: Ruby_Spire_voyager_dither_17
+  - first:
+      213: 5103160417060871631
+    second: Ruby_Spire_voyager_dither_18
+  - first:
+      213: 2564635830553010446
+    second: Ruby_Spire_voyager_dither_19
+  - first:
+      213: -5054609083462588710
+    second: Ruby_Spire_voyager_dither_20
+  - first:
+      213: -3318672823566337999
+    second: Ruby_Spire_voyager_dither_21
+  - first:
+      213: -3533675817714041410
+    second: Ruby_Spire_voyager_dither_22
+  - first:
+      213: -2597432599036886040
+    second: Ruby_Spire_voyager_dither_23
+  - first:
+      213: 6348520469097175354
+    second: Ruby_Spire_voyager_dither_24
+  - first:
+      213: 222094429935680859
+    second: Ruby_Spire_voyager_dither_25
+  - first:
+      213: 990890685381626792
+    second: Ruby_Spire_voyager_dither_26
+  - first:
+      213: -2357601136843090187
+    second: Ruby_Spire_voyager_dither_27
+  - first:
+      213: 7371921994457228731
+    second: Ruby_Spire_voyager_dither_28
+  - first:
+      213: -1937684200397484248
+    second: Ruby_Spire_voyager_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 146
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e622211b0df1cfe0800000000000000
+      internalID: -1170376204165699865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_1
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 146
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc63416ad9696ea10800000000000000
+      internalID: 1938402293469951695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_2
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 146
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110fc911c65485a10800000000000000
+      internalID: 1898343573390946321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_3
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 146
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098728356e445c050800000000000000
+      internalID: 5820133849480460432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_4
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 145
+        width: 23
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b19df50e1a2a7740800000000000000
+      internalID: 5150475432289472944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_5
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 145
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f124f4e469fa04d50800000000000000
+      internalID: 6719563704130552351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_6
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 145
+        width: 21
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f099866c59b923190800000000000000
+      internalID: -7984148121793292017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_7
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 145
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32449b75642b1870800000000000000
+      internalID: 8654551127206150714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_8
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 98
+        width: 22
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df79320d2294a6150800000000000000
+      internalID: 5866581878473201661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_9
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 97
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76b5e3a0c1ebe570800000000000000
+      internalID: 8497133339464283773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_10
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 97
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66f72aa21a02b230800000000000000
+      internalID: 3652993323031328362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_11
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 98
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7fae298dd21f070800000000000000
+      internalID: 8138336409836255143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_12
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 98
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6df3613da539910800000000000000
+      internalID: 1842916535182546672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_13
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 98
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77abbbac2cc783f90800000000000000
+      internalID: -6973686846916412809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_14
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 98
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9dc0f9cdcc72950800000000000000
+      internalID: 6424328641400592835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_15
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 98
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4afa09db1d8b66100800000000000000
+      internalID: 100971252630466468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 50
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0749186d1d97aefd0800000000000000
+      internalID: -2311901516547386256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_17
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 50
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad73f3f657bc8f0e0800000000000000
+      internalID: -2235813509751425062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_18
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 49
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd5fb29c5112d640800000000000000
+      internalID: 5103160417060871631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_19
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 50
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01e95a23ba679320800000000000000
+      internalID: 2564635830553010446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_20
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 50
+        width: 22
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6efbda1db6ad9b0800000000000000
+      internalID: -5054609083462588710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_21
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 49
+        width: 21
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138f59966a4b1f1d0800000000000000
+      internalID: -3318672823566337999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_22
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 49
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd34c5e09cd5fec0800000000000000
+      internalID: -3533675817714041410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_23
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 49
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3036e10d014fbd0800000000000000
+      internalID: -2597432599036886040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_24
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3955d11bb97a1850800000000000000
+      internalID: 6348520469097175354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_25
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5db8e215b9051300800000000000000
+      internalID: 222094429935680859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_26
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab4a6114d950cd00800000000000000
+      internalID: 990890685381626792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_27
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f61964d14e184fd0800000000000000
+      internalID: -2357601136843090187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_28
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 2
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5238feef35e4660800000000000000
+      internalID: 7371921994457228731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ruby_Spire_voyager_dither_29
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 2
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fcb6c6c76fb15e0800000000000000
+      internalID: -1937684200397484248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ruby_Spire_voyager_dither_0: -1170376204165699865
+      Ruby_Spire_voyager_dither_1: 1938402293469951695
+      Ruby_Spire_voyager_dither_10: 3652993323031328362
+      Ruby_Spire_voyager_dither_11: 8138336409836255143
+      Ruby_Spire_voyager_dither_12: 1842916535182546672
+      Ruby_Spire_voyager_dither_13: -6973686846916412809
+      Ruby_Spire_voyager_dither_14: 6424328641400592835
+      Ruby_Spire_voyager_dither_15: 100971252630466468
+      Ruby_Spire_voyager_dither_16: -2311901516547386256
+      Ruby_Spire_voyager_dither_17: -2235813509751425062
+      Ruby_Spire_voyager_dither_18: 5103160417060871631
+      Ruby_Spire_voyager_dither_19: 2564635830553010446
+      Ruby_Spire_voyager_dither_2: 1898343573390946321
+      Ruby_Spire_voyager_dither_20: -5054609083462588710
+      Ruby_Spire_voyager_dither_21: -3318672823566337999
+      Ruby_Spire_voyager_dither_22: -3533675817714041410
+      Ruby_Spire_voyager_dither_23: -2597432599036886040
+      Ruby_Spire_voyager_dither_24: 6348520469097175354
+      Ruby_Spire_voyager_dither_25: 222094429935680859
+      Ruby_Spire_voyager_dither_26: 990890685381626792
+      Ruby_Spire_voyager_dither_27: -2357601136843090187
+      Ruby_Spire_voyager_dither_28: 7371921994457228731
+      Ruby_Spire_voyager_dither_29: -1937684200397484248
+      Ruby_Spire_voyager_dither_3: 5820133849480460432
+      Ruby_Spire_voyager_dither_4: 5150475432289472944
+      Ruby_Spire_voyager_dither_5: 6719563704130552351
+      Ruby_Spire_voyager_dither_6: -7984148121793292017
+      Ruby_Spire_voyager_dither_7: 8654551127206150714
+      Ruby_Spire_voyager_dither_8: 5866581878473201661
+      Ruby_Spire_voyager_dither_9: 8497133339464283773
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

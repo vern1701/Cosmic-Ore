@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: cdd9d75564aeab646b7b3340234e4a35
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2801628758632235444
+    second: Mithril_Ingot_voyager_0
+  - first:
+      213: 8461105848335208417
+    second: Mithril_Ingot_voyager_1
+  - first:
+      213: 443177676942024312
+    second: Mithril_Ingot_voyager_2
+  - first:
+      213: -1567519918902742670
+    second: Mithril_Ingot_voyager_3
+  - first:
+      213: 5129923434677078254
+    second: Mithril_Ingot_voyager_4
+  - first:
+      213: -6176467890436201086
+    second: Mithril_Ingot_voyager_5
+  - first:
+      213: 929987539001422049
+    second: Mithril_Ingot_voyager_6
+  - first:
+      213: -948151458826466252
+    second: Mithril_Ingot_voyager_7
+  - first:
+      213: 1854555696242815999
+    second: Mithril_Ingot_voyager_8
+  - first:
+      213: 2876801425149228230
+    second: Mithril_Ingot_voyager_9
+  - first:
+      213: -6080102967729378467
+    second: Mithril_Ingot_voyager_10
+  - first:
+      213: 2870527380332922707
+    second: Mithril_Ingot_voyager_11
+  - first:
+      213: -171306045369337950
+    second: Mithril_Ingot_voyager_12
+  - first:
+      213: -4482706276574527518
+    second: Mithril_Ingot_voyager_13
+  - first:
+      213: -6205608662943818954
+    second: Mithril_Ingot_voyager_14
+  - first:
+      213: -2352617853868374729
+    second: Mithril_Ingot_voyager_15
+  - first:
+      213: 562220335729218367
+    second: Mithril_Ingot_voyager_16
+  - first:
+      213: -8130744198436647656
+    second: Mithril_Ingot_voyager_17
+  - first:
+      213: 253287117584716306
+    second: Mithril_Ingot_voyager_18
+  - first:
+      213: -9218934733750609
+    second: Mithril_Ingot_voyager_19
+  - first:
+      213: -5521010389299244380
+    second: Mithril_Ingot_voyager_20
+  - first:
+      213: 2708406960083954928
+    second: Mithril_Ingot_voyager_21
+  - first:
+      213: 2995699675393349156
+    second: Mithril_Ingot_voyager_22
+  - first:
+      213: 657585907380155885
+    second: Mithril_Ingot_voyager_23
+  - first:
+      213: 903905671508317250
+    second: Mithril_Ingot_voyager_24
+  - first:
+      213: 6900066515744682932
+    second: Mithril_Ingot_voyager_25
+  - first:
+      213: -4520290009798182047
+    second: Mithril_Ingot_voyager_26
+  - first:
+      213: -2257304883259524300
+    second: Mithril_Ingot_voyager_27
+  - first:
+      213: 899042787726383892
+    second: Mithril_Ingot_voyager_28
+  - first:
+      213: 1702504045082804430
+    second: Mithril_Ingot_voyager_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 303
+        width: 56
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ef439dc7d9e19d0800000000000000
+      internalID: -2801628758632235444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 303
+        width: 63
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef0001b0f2eb6570800000000000000
+      internalID: 8461105848335208417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_2
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 303
+        width: 72
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e1386cfbb762600800000000000000
+      internalID: 443177676942024312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_3
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 303
+        width: 79
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271f37750fc0f3ae0800000000000000
+      internalID: -1567519918902742670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_4
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 303
+        width: 83
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee801e03f26213740800000000000000
+      internalID: 5129923434677078254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_5
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 305
+        width: 85
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285a1ff8d27c84aa0800000000000000
+      internalID: -6176467890436201086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_6
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 306
+        width: 82
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e038bb4dbaf7ec00800000000000000
+      internalID: 929987539001422049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_7
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 308
+        width: 82
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c416f854d77d2f0800000000000000
+      internalID: -948151458826466252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_8
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 213
+        width: 83
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3fab27494bcb910800000000000000
+      internalID: 1854555696242815999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_9
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 210
+        width: 84
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c47b5b77a37ce720800000000000000
+      internalID: 2876801425149228230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_10
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 209
+        width: 85
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b21ba80922f9ba0800000000000000
+      internalID: -6080102967729378467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_11
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 208
+        width: 84
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357c6c6917926d720800000000000000
+      internalID: 2870527380332922707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_12
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 207
+        width: 80
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a732e13f066f9df0800000000000000
+      internalID: -171306045369337950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_13
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 207
+        width: 72
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef7c50546a3ac1c0800000000000000
+      internalID: -4482706276574527518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_14
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 207
+        width: 64
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b952ebccf31e9a0800000000000000
+      internalID: -6205608662943818954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_15
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 207
+        width: 56
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7350fefc682d95fd0800000000000000
+      internalID: -2352617853868374729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_16
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 111
+        width: 63
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3314a4aa686dc700800000000000000
+      internalID: 562220335729218367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_17
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 111
+        width: 72
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d8d94ea3bc92f80800000000000000
+      internalID: -8130744198436647656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_18
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 111
+        width: 79
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212d1dd9a4bd38300800000000000000
+      internalID: 253287117584716306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_19
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 111
+        width: 83
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faebcfd7d6f3fdff0800000000000000
+      internalID: -9218934733750609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_20
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 112
+        width: 85
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2d3907d4e6163b0800000000000000
+      internalID: -5521010389299244380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_21
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 114
+        width: 82
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fceffac7c1369520800000000000000
+      internalID: 2708406960083954928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_22
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 116
+        width: 82
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426d29d9bfcd29920800000000000000
+      internalID: 2995699675393349156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_23
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 116
+        width: 83
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de572b216e6302900800000000000000
+      internalID: 657585907380155885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 18
+        width: 84
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244d6bc4b615b8c00800000000000000
+      internalID: 903905671508317250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_25
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 16
+        width: 85
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3778d10f5f1cf50800000000000000
+      internalID: 6900066515744682932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_26
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 15
+        width: 84
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b7b348f24b441c0800000000000000
+      internalID: -4520290009798182047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_27
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 15
+        width: 80
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43bbf8b1b217ca0e0800000000000000
+      internalID: -2257304883259524300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_28
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 15
+        width: 72
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41bde40f6aa0a7c00800000000000000
+      internalID: 899042787726383892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_voyager_29
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 15
+        width: 64
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec083d3a86280a710800000000000000
+      internalID: 1702504045082804430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mithril_Ingot_voyager_0: -2801628758632235444
+      Mithril_Ingot_voyager_1: 8461105848335208417
+      Mithril_Ingot_voyager_10: -6080102967729378467
+      Mithril_Ingot_voyager_11: 2870527380332922707
+      Mithril_Ingot_voyager_12: -171306045369337950
+      Mithril_Ingot_voyager_13: -4482706276574527518
+      Mithril_Ingot_voyager_14: -6205608662943818954
+      Mithril_Ingot_voyager_15: -2352617853868374729
+      Mithril_Ingot_voyager_16: 562220335729218367
+      Mithril_Ingot_voyager_17: -8130744198436647656
+      Mithril_Ingot_voyager_18: 253287117584716306
+      Mithril_Ingot_voyager_19: -9218934733750609
+      Mithril_Ingot_voyager_2: 443177676942024312
+      Mithril_Ingot_voyager_20: -5521010389299244380
+      Mithril_Ingot_voyager_21: 2708406960083954928
+      Mithril_Ingot_voyager_22: 2995699675393349156
+      Mithril_Ingot_voyager_23: 657585907380155885
+      Mithril_Ingot_voyager_24: 903905671508317250
+      Mithril_Ingot_voyager_25: 6900066515744682932
+      Mithril_Ingot_voyager_26: -4520290009798182047
+      Mithril_Ingot_voyager_27: -2257304883259524300
+      Mithril_Ingot_voyager_28: 899042787726383892
+      Mithril_Ingot_voyager_29: 1702504045082804430
+      Mithril_Ingot_voyager_3: -1567519918902742670
+      Mithril_Ingot_voyager_4: 5129923434677078254
+      Mithril_Ingot_voyager_5: -6176467890436201086
+      Mithril_Ingot_voyager_6: 929987539001422049
+      Mithril_Ingot_voyager_7: -948151458826466252
+      Mithril_Ingot_voyager_8: 1854555696242815999
+      Mithril_Ingot_voyager_9: 2876801425149228230
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: c62046101e581f24d893daf076d6eecf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8119816797011634807
+    second: Fire_Opal_Cluster_16-bit_0
+  - first:
+      213: -1713696616098976314
+    second: Fire_Opal_Cluster_16-bit_1
+  - first:
+      213: -2849040001405584902
+    second: Fire_Opal_Cluster_16-bit_2
+  - first:
+      213: 5674833894027838321
+    second: Fire_Opal_Cluster_16-bit_3
+  - first:
+      213: -7985863618532212343
+    second: Fire_Opal_Cluster_16-bit_4
+  - first:
+      213: 3105304167574082434
+    second: Fire_Opal_Cluster_16-bit_5
+  - first:
+      213: 9192646716517192117
+    second: Fire_Opal_Cluster_16-bit_6
+  - first:
+      213: -1568203666888200424
+    second: Fire_Opal_Cluster_16-bit_7
+  - first:
+      213: -608556638576471498
+    second: Fire_Opal_Cluster_16-bit_8
+  - first:
+      213: 9220396345110865132
+    second: Fire_Opal_Cluster_16-bit_9
+  - first:
+      213: -5184393417189818729
+    second: Fire_Opal_Cluster_16-bit_10
+  - first:
+      213: -8369236661317248699
+    second: Fire_Opal_Cluster_16-bit_11
+  - first:
+      213: -5333598915974852037
+    second: Fire_Opal_Cluster_16-bit_12
+  - first:
+      213: -6359974072830048861
+    second: Fire_Opal_Cluster_16-bit_13
+  - first:
+      213: -7960496829208657640
+    second: Fire_Opal_Cluster_16-bit_14
+  - first:
+      213: -1752236740755372816
+    second: Fire_Opal_Cluster_16-bit_15
+  - first:
+      213: -6597140432296268139
+    second: Fire_Opal_Cluster_16-bit_16
+  - first:
+      213: -3793604495711164813
+    second: Fire_Opal_Cluster_16-bit_17
+  - first:
+      213: -3928472777212322856
+    second: Fire_Opal_Cluster_16-bit_18
+  - first:
+      213: -2154813565106382669
+    second: Fire_Opal_Cluster_16-bit_19
+  - first:
+      213: -2407772600450022565
+    second: Fire_Opal_Cluster_16-bit_20
+  - first:
+      213: -3463570875354853803
+    second: Fire_Opal_Cluster_16-bit_21
+  - first:
+      213: 3269151350857366730
+    second: Fire_Opal_Cluster_16-bit_22
+  - first:
+      213: -4713917294338163278
+    second: Fire_Opal_Cluster_16-bit_23
+  - first:
+      213: -8790908395738744905
+    second: Fire_Opal_Cluster_16-bit_24
+  - first:
+      213: -2562776797414314012
+    second: Fire_Opal_Cluster_16-bit_25
+  - first:
+      213: 6673786946073984195
+    second: Fire_Opal_Cluster_16-bit_26
+  - first:
+      213: 4806891954653733256
+    second: Fire_Opal_Cluster_16-bit_27
+  - first:
+      213: 8591988471199614876
+    second: Fire_Opal_Cluster_16-bit_28
+  - first:
+      213: 8376945234786474254
+    second: Fire_Opal_Cluster_16-bit_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 195
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9851fdcc4ad905f80800000000000000
+      internalID: -8119816797011634807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 195
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cda1a8d10ab738e0800000000000000
+      internalID: -1713696616098976314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_2
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 195
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9775da63d2678d0800000000000000
+      internalID: -2849040001405584902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_3
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 194
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17340ec2c5f01ce40800000000000000
+      internalID: 5674833894027838321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_4
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 195
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9810ca099538c2190800000000000000
+      internalID: -7985863618532212343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_5
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 194
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2831bc310b1481b20800000000000000
+      internalID: 3105304167574082434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_6
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 194
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b11ba3eb77d29f70800000000000000
+      internalID: 9192646716517192117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_7
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 195
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81fe9abd21f9c3ae0800000000000000
+      internalID: -1568203666888200424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 131
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63291f326f8fd87f0800000000000000
+      internalID: -608556638576471498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_9
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 131
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4a4a6cf9d65ff70800000000000000
+      internalID: 9220396345110865132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_10
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 131
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ef688b7a55d08b0800000000000000
+      internalID: -5184393417189818729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_11
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 131
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5495201499f7adb80800000000000000
+      internalID: -8369236661317248699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_12
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 131
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3219e66b004bf5b0800000000000000
+      internalID: -5333598915974852037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_13
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 131
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a545400745dcb7a0800000000000000
+      internalID: -6359974072830048861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_14
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 131
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81105637f42a68190800000000000000
+      internalID: -7960496829208657640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_15
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 131
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f443e0d7fdcea7e0800000000000000
+      internalID: -1752236740755372816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_16
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 67
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e2d9fdabf3274a0800000000000000
+      internalID: -6597140432296268139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_17
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 67
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376afce7fc86a5bc0800000000000000
+      internalID: -3793604495711164813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_18
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 67
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db9774b2d24b79c0800000000000000
+      internalID: -3928472777212322856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_19
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 67
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b814aeaa709812e0800000000000000
+      internalID: -2154813565106382669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_20
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 67
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53024aa39fd59ed0800000000000000
+      internalID: -2407772600450022565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_21
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 67
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ec510c3aceeefc0800000000000000
+      internalID: -3463570875354853803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_22
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 67
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc77d835db5e5d20800000000000000
+      internalID: 3269151350857366730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_23
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 67
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd376a323dc49eb0800000000000000
+      internalID: -4713917294338163278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_24
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 3
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b73efae36b600680800000000000000
+      internalID: -8790908395738744905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_25
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 3
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4efa187b4103f6cd0800000000000000
+      internalID: -2562776797414314012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_26
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 2
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ccf0634edd0e9c50800000000000000
+      internalID: 6673786946073984195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_27
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 2
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881a1d6c3c285b240800000000000000
+      internalID: 4806891954653733256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_28
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 3
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97ca140effdc3770800000000000000
+      internalID: 8591988471199614876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_16-bit_29
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 3
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09595ede43e04470800000000000000
+      internalID: 8376945234786474254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fire_Opal_Cluster_16-bit_0: -8119816797011634807
+      Fire_Opal_Cluster_16-bit_1: -1713696616098976314
+      Fire_Opal_Cluster_16-bit_10: -5184393417189818729
+      Fire_Opal_Cluster_16-bit_11: -8369236661317248699
+      Fire_Opal_Cluster_16-bit_12: -5333598915974852037
+      Fire_Opal_Cluster_16-bit_13: -6359974072830048861
+      Fire_Opal_Cluster_16-bit_14: -7960496829208657640
+      Fire_Opal_Cluster_16-bit_15: -1752236740755372816
+      Fire_Opal_Cluster_16-bit_16: -6597140432296268139
+      Fire_Opal_Cluster_16-bit_17: -3793604495711164813
+      Fire_Opal_Cluster_16-bit_18: -3928472777212322856
+      Fire_Opal_Cluster_16-bit_19: -2154813565106382669
+      Fire_Opal_Cluster_16-bit_2: -2849040001405584902
+      Fire_Opal_Cluster_16-bit_20: -2407772600450022565
+      Fire_Opal_Cluster_16-bit_21: -3463570875354853803
+      Fire_Opal_Cluster_16-bit_22: 3269151350857366730
+      Fire_Opal_Cluster_16-bit_23: -4713917294338163278
+      Fire_Opal_Cluster_16-bit_24: -8790908395738744905
+      Fire_Opal_Cluster_16-bit_25: -2562776797414314012
+      Fire_Opal_Cluster_16-bit_26: 6673786946073984195
+      Fire_Opal_Cluster_16-bit_27: 4806891954653733256
+      Fire_Opal_Cluster_16-bit_28: 8591988471199614876
+      Fire_Opal_Cluster_16-bit_29: 8376945234786474254
+      Fire_Opal_Cluster_16-bit_3: 5674833894027838321
+      Fire_Opal_Cluster_16-bit_4: -7985863618532212343
+      Fire_Opal_Cluster_16-bit_5: 3105304167574082434
+      Fire_Opal_Cluster_16-bit_6: 9192646716517192117
+      Fire_Opal_Cluster_16-bit_7: -1568203666888200424
+      Fire_Opal_Cluster_16-bit_8: -608556638576471498
+      Fire_Opal_Cluster_16-bit_9: 9220396345110865132
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

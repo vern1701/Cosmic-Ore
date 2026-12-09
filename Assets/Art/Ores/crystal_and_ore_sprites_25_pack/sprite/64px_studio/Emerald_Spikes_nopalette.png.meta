@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: d4c4a76431a24ce438928ae370e713ed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2382800863117214042
+    second: Emerald_Spikes_nopalette_0
+  - first:
+      213: -8565627839928570555
+    second: Emerald_Spikes_nopalette_1
+  - first:
+      213: 6375195075697388824
+    second: Emerald_Spikes_nopalette_2
+  - first:
+      213: -6868911647993486798
+    second: Emerald_Spikes_nopalette_3
+  - first:
+      213: 8773745268226488639
+    second: Emerald_Spikes_nopalette_4
+  - first:
+      213: -3613921375940928926
+    second: Emerald_Spikes_nopalette_5
+  - first:
+      213: 7270428779995688305
+    second: Emerald_Spikes_nopalette_6
+  - first:
+      213: 2315915350717314016
+    second: Emerald_Spikes_nopalette_7
+  - first:
+      213: -3955606420684077597
+    second: Emerald_Spikes_nopalette_8
+  - first:
+      213: -1305430044688895413
+    second: Emerald_Spikes_nopalette_9
+  - first:
+      213: 5443096374972215920
+    second: Emerald_Spikes_nopalette_10
+  - first:
+      213: 3021013982603103551
+    second: Emerald_Spikes_nopalette_11
+  - first:
+      213: -7539861641713576254
+    second: Emerald_Spikes_nopalette_12
+  - first:
+      213: -488714340854699061
+    second: Emerald_Spikes_nopalette_13
+  - first:
+      213: -7065660324251453028
+    second: Emerald_Spikes_nopalette_14
+  - first:
+      213: 1485107558685916691
+    second: Emerald_Spikes_nopalette_15
+  - first:
+      213: -7848356621552302861
+    second: Emerald_Spikes_nopalette_16
+  - first:
+      213: -3445981230325592603
+    second: Emerald_Spikes_nopalette_17
+  - first:
+      213: -6160159631001572403
+    second: Emerald_Spikes_nopalette_18
+  - first:
+      213: -749540449480683237
+    second: Emerald_Spikes_nopalette_19
+  - first:
+      213: -407503607771294208
+    second: Emerald_Spikes_nopalette_20
+  - first:
+      213: -4711630527631927514
+    second: Emerald_Spikes_nopalette_21
+  - first:
+      213: -6205066031570984077
+    second: Emerald_Spikes_nopalette_22
+  - first:
+      213: -8100127424906867695
+    second: Emerald_Spikes_nopalette_23
+  - first:
+      213: -2598222486759789834
+    second: Emerald_Spikes_nopalette_24
+  - first:
+      213: -4806156993037825270
+    second: Emerald_Spikes_nopalette_25
+  - first:
+      213: -123104171926691622
+    second: Emerald_Spikes_nopalette_26
+  - first:
+      213: 8343223303210011374
+    second: Emerald_Spikes_nopalette_27
+  - first:
+      213: 1544642492748667447
+    second: Emerald_Spikes_nopalette_28
+  - first:
+      213: 5851331458975023586
+    second: Emerald_Spikes_nopalette_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 194
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a518898a2c8611120800000000000000
+      internalID: 2382800863117214042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 194
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d6cdabcd6c02980800000000000000
+      internalID: -8565627839928570555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_2
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 194
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d23c4e42e397850800000000000000
+      internalID: 6375195075697388824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_3
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 194
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2322ecbcf39bca0a0800000000000000
+      internalID: -6868911647993486798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_4
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 194
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39776e06da92c970800000000000000
+      internalID: 8773745268226488639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_5
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 194
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a99dce7a5c8ddc0800000000000000
+      internalID: -3613921375940928926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_6
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 194
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d6b6c7470c5e460800000000000000
+      internalID: 7270428779995688305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_7
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 195
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e33161cdb8c32020800000000000000
+      internalID: 2315915350717314016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_8
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 130
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e50fd70becda19c0800000000000000
+      internalID: -3955606420684077597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_9
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 130
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4232337a4e22ede0800000000000000
+      internalID: -1305430044688895413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_10
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 130
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0727f647053c98b40800000000000000
+      internalID: 5443096374972215920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_11
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 130
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3dcb8e063ccce920800000000000000
+      internalID: 3021013982603103551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_12
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 131
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c69116e8c70d5790800000000000000
+      internalID: -7539861641713576254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_13
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 131
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb67b475ecb739f0800000000000000
+      internalID: -488714340854699061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_14
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 131
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99bb6dde5bb1fd90800000000000000
+      internalID: -7065660324251453028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_15
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 131
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31eb8b8c4792c9410800000000000000
+      internalID: 1485107558685916691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_16
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f44acd2c39051390800000000000000
+      internalID: -7848356621552302861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_17
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 66
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed87cf145a6d20d0800000000000000
+      internalID: -3445981230325592603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_18
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 66
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb237a1477b28aa0800000000000000
+      internalID: -6160159631001572403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_19
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b11dae3bee81995f0800000000000000
+      internalID: -749540449480683237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_20
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0061a16b0a1485af0800000000000000
+      internalID: -407503607771294208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_21
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 66
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627dc979ffcec9eb0800000000000000
+      internalID: -4711630527631927514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_22
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3736e54f15d23e9a0800000000000000
+      internalID: -6205066031570984077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_23
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 66
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cc60bf501969f80800000000000000
+      internalID: -8100127424906867695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_24
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa204d0a6241fbd0800000000000000
+      internalID: -2598222486759789834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_25
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 2
+        width: 35
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b883fcda91d4db0800000000000000
+      internalID: -4806156993037825270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_26
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 2
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0e0f96865aa4ef0800000000000000
+      internalID: -123104171926691622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_27
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 2
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea0895d36519c370800000000000000
+      internalID: 8343223303210011374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_28
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 2
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a124dc92caf6510800000000000000
+      internalID: 1544642492748667447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_nopalette_29
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 2
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e14643d5fa143150800000000000000
+      internalID: 5851331458975023586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Emerald_Spikes_nopalette_0: 2382800863117214042
+      Emerald_Spikes_nopalette_1: -8565627839928570555
+      Emerald_Spikes_nopalette_10: 5443096374972215920
+      Emerald_Spikes_nopalette_11: 3021013982603103551
+      Emerald_Spikes_nopalette_12: -7539861641713576254
+      Emerald_Spikes_nopalette_13: -488714340854699061
+      Emerald_Spikes_nopalette_14: -7065660324251453028
+      Emerald_Spikes_nopalette_15: 1485107558685916691
+      Emerald_Spikes_nopalette_16: -7848356621552302861
+      Emerald_Spikes_nopalette_17: -3445981230325592603
+      Emerald_Spikes_nopalette_18: -6160159631001572403
+      Emerald_Spikes_nopalette_19: -749540449480683237
+      Emerald_Spikes_nopalette_2: 6375195075697388824
+      Emerald_Spikes_nopalette_20: -407503607771294208
+      Emerald_Spikes_nopalette_21: -4711630527631927514
+      Emerald_Spikes_nopalette_22: -6205066031570984077
+      Emerald_Spikes_nopalette_23: -8100127424906867695
+      Emerald_Spikes_nopalette_24: -2598222486759789834
+      Emerald_Spikes_nopalette_25: -4806156993037825270
+      Emerald_Spikes_nopalette_26: -123104171926691622
+      Emerald_Spikes_nopalette_27: 8343223303210011374
+      Emerald_Spikes_nopalette_28: 1544642492748667447
+      Emerald_Spikes_nopalette_29: 5851331458975023586
+      Emerald_Spikes_nopalette_3: -6868911647993486798
+      Emerald_Spikes_nopalette_4: 8773745268226488639
+      Emerald_Spikes_nopalette_5: -3613921375940928926
+      Emerald_Spikes_nopalette_6: 7270428779995688305
+      Emerald_Spikes_nopalette_7: 2315915350717314016
+      Emerald_Spikes_nopalette_8: -3955606420684077597
+      Emerald_Spikes_nopalette_9: -1305430044688895413
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 31261dd6c0268f64699f9db351f052e9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6186655308979258205
+    second: Mithril_Ingot_nopalette_0
+  - first:
+      213: -3840364167665521527
+    second: Mithril_Ingot_nopalette_1
+  - first:
+      213: 5144856531163910728
+    second: Mithril_Ingot_nopalette_2
+  - first:
+      213: 7586787245128863912
+    second: Mithril_Ingot_nopalette_3
+  - first:
+      213: 288741300983247437
+    second: Mithril_Ingot_nopalette_4
+  - first:
+      213: 8287638736958513216
+    second: Mithril_Ingot_nopalette_5
+  - first:
+      213: -3227127241504421572
+    second: Mithril_Ingot_nopalette_6
+  - first:
+      213: 6699434725146198954
+    second: Mithril_Ingot_nopalette_7
+  - first:
+      213: 7251384885543820049
+    second: Mithril_Ingot_nopalette_8
+  - first:
+      213: -5846070204106207832
+    second: Mithril_Ingot_nopalette_9
+  - first:
+      213: -4943607029384042993
+    second: Mithril_Ingot_nopalette_10
+  - first:
+      213: 6410563454900699498
+    second: Mithril_Ingot_nopalette_11
+  - first:
+      213: 4975926150309607815
+    second: Mithril_Ingot_nopalette_12
+  - first:
+      213: -4667034457475268310
+    second: Mithril_Ingot_nopalette_13
+  - first:
+      213: 2476258372858730045
+    second: Mithril_Ingot_nopalette_14
+  - first:
+      213: -4846536182102843355
+    second: Mithril_Ingot_nopalette_15
+  - first:
+      213: 4505080443749250970
+    second: Mithril_Ingot_nopalette_16
+  - first:
+      213: -7318923047752365066
+    second: Mithril_Ingot_nopalette_17
+  - first:
+      213: 1789157257430979717
+    second: Mithril_Ingot_nopalette_18
+  - first:
+      213: -2887010954436972647
+    second: Mithril_Ingot_nopalette_19
+  - first:
+      213: 4523548517746799131
+    second: Mithril_Ingot_nopalette_20
+  - first:
+      213: -870774135001485499
+    second: Mithril_Ingot_nopalette_21
+  - first:
+      213: 1538243440932551468
+    second: Mithril_Ingot_nopalette_22
+  - first:
+      213: 7719453813537117290
+    second: Mithril_Ingot_nopalette_23
+  - first:
+      213: -6690229595742492943
+    second: Mithril_Ingot_nopalette_24
+  - first:
+      213: -353977532942777143
+    second: Mithril_Ingot_nopalette_25
+  - first:
+      213: 7433993053966418793
+    second: Mithril_Ingot_nopalette_26
+  - first:
+      213: -3834039559719591069
+    second: Mithril_Ingot_nopalette_27
+  - first:
+      213: -8516451853359657991
+    second: Mithril_Ingot_nopalette_28
+  - first:
+      213: -3673302043209990884
+    second: Mithril_Ingot_nopalette_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 303
+        width: 56
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d534e77a93a6bd550800000000000000
+      internalID: 6186655308979258205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 303
+        width: 63
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c682af22944bac0800000000000000
+      internalID: -3840364167665521527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_2
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 303
+        width: 72
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8429f58a1c3366740800000000000000
+      internalID: 5144856531163910728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_3
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 303
+        width: 79
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0de5c8dcea94960800000000000000
+      internalID: 7586787245128863912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_4
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 303
+        width: 83
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d423715fea0d10400800000000000000
+      internalID: 288741300983247437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_5
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 305
+        width: 85
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040ed2f758b930370800000000000000
+      internalID: 8287638736958513216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_6
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 306
+        width: 82
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3984253fd0f633d0800000000000000
+      internalID: -3227127241504421572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_7
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 308
+        width: 82
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3814c236c29fc50800000000000000
+      internalID: 6699434725146198954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_8
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 213
+        width: 83
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bd978422812a460800000000000000
+      internalID: 7251384885543820049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_9
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 210
+        width: 84
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad01488f169edea0800000000000000
+      internalID: -5846070204106207832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_10
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 209
+        width: 86
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06a0706997c46bb0800000000000000
+      internalID: -4943607029384042993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_11
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 208
+        width: 84
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6105736f75e6f850800000000000000
+      internalID: 6410563454900699498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_12
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 207
+        width: 80
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789f7c9587a0e0540800000000000000
+      internalID: 4975926150309607815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_13
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 207
+        width: 72
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21cdaf43ec5b3fb0800000000000000
+      internalID: -4667034457475268310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_14
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 207
+        width: 64
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36d45ecedf6d5220800000000000000
+      internalID: 2476258372858730045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_15
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 207
+        width: 56
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520aeaa3505adbcb0800000000000000
+      internalID: -4846536182102843355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_16
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 111
+        width: 63
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97bb3e6bc2458e30800000000000000
+      internalID: 4505080443749250970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_17
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 111
+        width: 72
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb0d40f346fd6a90800000000000000
+      internalID: -7318923047752365066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_18
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 111
+        width: 79
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5845c78db0d54d810800000000000000
+      internalID: 1789157257430979717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_19
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 111
+        width: 83
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f6f1e35d64fe7d0800000000000000
+      internalID: -2887010954436972647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_20
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 112
+        width: 85
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12fa8cf86fd6ce30800000000000000
+      internalID: 4523548517746799131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_21
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 114
+        width: 82
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f63aba9836ae3f0800000000000000
+      internalID: -870774135001485499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_22
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 116
+        width: 82
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2bfbd27240f85510800000000000000
+      internalID: 1538243440932551468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_23
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 116
+        width: 83
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a641aef0852012b60800000000000000
+      internalID: 7719453813537117290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 18
+        width: 84
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6a6f701a78723a0800000000000000
+      internalID: -6690229595742492943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_25
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 16
+        width: 85
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c40a7a2f4b661bf0800000000000000
+      internalID: -353977532942777143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_26
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 15
+        width: 84
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963c36cab49da2760800000000000000
+      internalID: 7433993053966418793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_27
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 15
+        width: 80
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3636e148551cacac0800000000000000
+      internalID: -3834039559719591069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_28
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 15
+        width: 72
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fbc7c5592c7fc980800000000000000
+      internalID: -8516451853359657991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_nopalette_29
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 15
+        width: 64
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d70c1f04fc50dc0800000000000000
+      internalID: -3673302043209990884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mithril_Ingot_nopalette_0: 6186655308979258205
+      Mithril_Ingot_nopalette_1: -3840364167665521527
+      Mithril_Ingot_nopalette_10: -4943607029384042993
+      Mithril_Ingot_nopalette_11: 6410563454900699498
+      Mithril_Ingot_nopalette_12: 4975926150309607815
+      Mithril_Ingot_nopalette_13: -4667034457475268310
+      Mithril_Ingot_nopalette_14: 2476258372858730045
+      Mithril_Ingot_nopalette_15: -4846536182102843355
+      Mithril_Ingot_nopalette_16: 4505080443749250970
+      Mithril_Ingot_nopalette_17: -7318923047752365066
+      Mithril_Ingot_nopalette_18: 1789157257430979717
+      Mithril_Ingot_nopalette_19: -2887010954436972647
+      Mithril_Ingot_nopalette_2: 5144856531163910728
+      Mithril_Ingot_nopalette_20: 4523548517746799131
+      Mithril_Ingot_nopalette_21: -870774135001485499
+      Mithril_Ingot_nopalette_22: 1538243440932551468
+      Mithril_Ingot_nopalette_23: 7719453813537117290
+      Mithril_Ingot_nopalette_24: -6690229595742492943
+      Mithril_Ingot_nopalette_25: -353977532942777143
+      Mithril_Ingot_nopalette_26: 7433993053966418793
+      Mithril_Ingot_nopalette_27: -3834039559719591069
+      Mithril_Ingot_nopalette_28: -8516451853359657991
+      Mithril_Ingot_nopalette_29: -3673302043209990884
+      Mithril_Ingot_nopalette_3: 7586787245128863912
+      Mithril_Ingot_nopalette_4: 288741300983247437
+      Mithril_Ingot_nopalette_5: 8287638736958513216
+      Mithril_Ingot_nopalette_6: -3227127241504421572
+      Mithril_Ingot_nopalette_7: 6699434725146198954
+      Mithril_Ingot_nopalette_8: 7251384885543820049
+      Mithril_Ingot_nopalette_9: -5846070204106207832
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

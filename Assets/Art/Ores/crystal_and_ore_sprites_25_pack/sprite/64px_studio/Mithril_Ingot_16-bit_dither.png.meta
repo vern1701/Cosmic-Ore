@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 0541c78fd6fce0d4dbed7c9406de1084
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1471179985324276187
+    second: Mithril_Ingot_16-bit_dither_0
+  - first:
+      213: 8512670984199468448
+    second: Mithril_Ingot_16-bit_dither_1
+  - first:
+      213: 7299478374359478359
+    second: Mithril_Ingot_16-bit_dither_2
+  - first:
+      213: -552342227682575495
+    second: Mithril_Ingot_16-bit_dither_3
+  - first:
+      213: -5939270965586273944
+    second: Mithril_Ingot_16-bit_dither_4
+  - first:
+      213: 2723153301060429041
+    second: Mithril_Ingot_16-bit_dither_5
+  - first:
+      213: 1689145013992245046
+    second: Mithril_Ingot_16-bit_dither_6
+  - first:
+      213: -2450680709619596103
+    second: Mithril_Ingot_16-bit_dither_7
+  - first:
+      213: 8423693609525392964
+    second: Mithril_Ingot_16-bit_dither_8
+  - first:
+      213: 2383596494682594370
+    second: Mithril_Ingot_16-bit_dither_9
+  - first:
+      213: -3516016641946190615
+    second: Mithril_Ingot_16-bit_dither_10
+  - first:
+      213: 1190391974926403794
+    second: Mithril_Ingot_16-bit_dither_11
+  - first:
+      213: -8196925116789655653
+    second: Mithril_Ingot_16-bit_dither_12
+  - first:
+      213: -1940040781251183680
+    second: Mithril_Ingot_16-bit_dither_13
+  - first:
+      213: -6751361435791449728
+    second: Mithril_Ingot_16-bit_dither_14
+  - first:
+      213: -2278960253743249315
+    second: Mithril_Ingot_16-bit_dither_15
+  - first:
+      213: 8698523967661667914
+    second: Mithril_Ingot_16-bit_dither_16
+  - first:
+      213: -4039075499372901205
+    second: Mithril_Ingot_16-bit_dither_17
+  - first:
+      213: -1181821769378878100
+    second: Mithril_Ingot_16-bit_dither_18
+  - first:
+      213: 2705476919571674176
+    second: Mithril_Ingot_16-bit_dither_19
+  - first:
+      213: -909578876743159396
+    second: Mithril_Ingot_16-bit_dither_20
+  - first:
+      213: 2207909109974260756
+    second: Mithril_Ingot_16-bit_dither_21
+  - first:
+      213: 5587050616645189272
+    second: Mithril_Ingot_16-bit_dither_22
+  - first:
+      213: 7219523851794187838
+    second: Mithril_Ingot_16-bit_dither_23
+  - first:
+      213: -6483376708983276191
+    second: Mithril_Ingot_16-bit_dither_24
+  - first:
+      213: 417362717768318557
+    second: Mithril_Ingot_16-bit_dither_25
+  - first:
+      213: 6941442663230549459
+    second: Mithril_Ingot_16-bit_dither_26
+  - first:
+      213: 7522607904132226820
+    second: Mithril_Ingot_16-bit_dither_27
+  - first:
+      213: 7945568786431924332
+    second: Mithril_Ingot_16-bit_dither_28
+  - first:
+      213: -283326662145942020
+    second: Mithril_Ingot_16-bit_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 202
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52605161991559be0800000000000000
+      internalID: -1471179985324276187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 202
+        width: 43
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5fbf67825132670800000000000000
+      internalID: 8512670984199468448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_2
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 202
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750b75d38e4fc4560800000000000000
+      internalID: 7299478374359478359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_3
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 201
+        width: 53
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b388c9bafa558f0800000000000000
+      internalID: -552342227682575495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_4
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 202
+        width: 56
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869507f3688739da0800000000000000
+      internalID: -5939270965586273944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_5
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 203
+        width: 57
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4a3aadf759ac520800000000000000
+      internalID: 2723153301060429041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_6
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 204
+        width: 56
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6374125d07c017710800000000000000
+      internalID: 1689145013992245046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_7
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 205
+        width: 56
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4c83df0ee6dfdd0800000000000000
+      internalID: -2450680709619596103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_8
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 141
+        width: 56
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4463d7c05b8f6e470800000000000000
+      internalID: 8423693609525392964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_9
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 140
+        width: 56
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c1c61126c341120800000000000000
+      internalID: 2383596494682594370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_10
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 139
+        width: 58
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec7f682e79943fc0800000000000000
+      internalID: -3516016641946190615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_11
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 138
+        width: 56
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8c6f8b13f158010800000000000000
+      internalID: 1190391974926403794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_12
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 138
+        width: 54
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b977643190cae3e80800000000000000
+      internalID: -8196925116789655653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_13
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 138
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb70cf20379315e0800000000000000
+      internalID: -1940040781251183680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_14
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 138
+        width: 44
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081216d5b885e42a0800000000000000
+      internalID: -6751361435791449728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_15
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 138
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58466249b18f50e0800000000000000
+      internalID: -2278960253743249315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_16
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 74
+        width: 43
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46f1ba367d57b870800000000000000
+      internalID: 8698523967661667914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_17
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 74
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac05e6bb3252f7c0800000000000000
+      internalID: -4039075499372901205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_18
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 74
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d2950cc53599fe0800000000000000
+      internalID: -1181821769378878100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 74
+        width: 56
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04476139ce8cb8520800000000000000
+      internalID: 2705476919571674176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_20
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 75
+        width: 57
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91768ca4d68063f0800000000000000
+      internalID: -909578876743159396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_21
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 76
+        width: 56
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c5d5433a114ae10800000000000000
+      internalID: 2207909109974260756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_22
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 77
+        width: 56
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e73433fe0398d40800000000000000
+      internalID: 5587050616645189272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_23
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 77
+        width: 56
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3607a941b6e03460800000000000000
+      internalID: 7219523851794187838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_24
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 12
+        width: 56
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16db20ccb3b6606a0800000000000000
+      internalID: -6483376708983276191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_25
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 11
+        width: 58
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e72173e25cac500800000000000000
+      internalID: 417362717768318557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_26
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 10
+        width: 56
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd299a2355f45060800000000000000
+      internalID: 6941442663230549459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_27
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 9
+        width: 54
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40fd856480ca56860800000000000000
+      internalID: 7522607904132226820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_28
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 10
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68d4bdb6b4544e60800000000000000
+      internalID: 7945568786431924332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mithril_Ingot_16-bit_dither_29
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 10
+        width: 44
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdd463e6eb611cf0800000000000000
+      internalID: -283326662145942020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mithril_Ingot_16-bit_dither_0: -1471179985324276187
+      Mithril_Ingot_16-bit_dither_1: 8512670984199468448
+      Mithril_Ingot_16-bit_dither_10: -3516016641946190615
+      Mithril_Ingot_16-bit_dither_11: 1190391974926403794
+      Mithril_Ingot_16-bit_dither_12: -8196925116789655653
+      Mithril_Ingot_16-bit_dither_13: -1940040781251183680
+      Mithril_Ingot_16-bit_dither_14: -6751361435791449728
+      Mithril_Ingot_16-bit_dither_15: -2278960253743249315
+      Mithril_Ingot_16-bit_dither_16: 8698523967661667914
+      Mithril_Ingot_16-bit_dither_17: -4039075499372901205
+      Mithril_Ingot_16-bit_dither_18: -1181821769378878100
+      Mithril_Ingot_16-bit_dither_19: 2705476919571674176
+      Mithril_Ingot_16-bit_dither_2: 7299478374359478359
+      Mithril_Ingot_16-bit_dither_20: -909578876743159396
+      Mithril_Ingot_16-bit_dither_21: 2207909109974260756
+      Mithril_Ingot_16-bit_dither_22: 5587050616645189272
+      Mithril_Ingot_16-bit_dither_23: 7219523851794187838
+      Mithril_Ingot_16-bit_dither_24: -6483376708983276191
+      Mithril_Ingot_16-bit_dither_25: 417362717768318557
+      Mithril_Ingot_16-bit_dither_26: 6941442663230549459
+      Mithril_Ingot_16-bit_dither_27: 7522607904132226820
+      Mithril_Ingot_16-bit_dither_28: 7945568786431924332
+      Mithril_Ingot_16-bit_dither_29: -283326662145942020
+      Mithril_Ingot_16-bit_dither_3: -552342227682575495
+      Mithril_Ingot_16-bit_dither_4: -5939270965586273944
+      Mithril_Ingot_16-bit_dither_5: 2723153301060429041
+      Mithril_Ingot_16-bit_dither_6: 1689145013992245046
+      Mithril_Ingot_16-bit_dither_7: -2450680709619596103
+      Mithril_Ingot_16-bit_dither_8: 8423693609525392964
+      Mithril_Ingot_16-bit_dither_9: 2383596494682594370
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

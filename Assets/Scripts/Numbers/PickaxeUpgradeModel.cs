@@ -505,6 +505,37 @@ namespace CosmicOre.Numbers
 
             OnRosterDamageChanged?.Invoke();
         }
+        public void RestoreState(
+            int highestPassedFloor,
+            IReadOnlyList<(int index, long level, HyperDouble masteryXp, long masteryLevel, HyperDouble nextMasteryXpRequired)> savedEntries)
+        {
+            _highestPassedFloor = Math.Max(0, highestPassedFloor);
+
+            for (int i = 0; i < _pickaxes.Count; i++)
+            {
+                _pickaxes[i].Level = 0;
+                _pickaxes[i].MasteryXp = HyperDouble.Zero;
+                _pickaxes[i].MasteryLevel = 0;
+                _pickaxes[i].NextMasteryXpRequired = (HyperDouble)100.0;
+            }
+
+            if (savedEntries != null)
+            {
+                for (int i = 0; i < savedEntries.Count; i++)
+                {
+                    var item = savedEntries[i];
+                    if (item.index < 0 || item.index >= _pickaxes.Count) continue;
+
+                    PickaxeEntry entry = _pickaxes[item.index];
+                    entry.Level = Math.Max(0L, item.level);
+                    entry.MasteryXp = item.masteryXp < HyperDouble.Zero ? HyperDouble.Zero : item.masteryXp;
+                    entry.MasteryLevel = Math.Max(0L, item.masteryLevel);
+                    entry.NextMasteryXpRequired = item.nextMasteryXpRequired > HyperDouble.Zero ? item.nextMasteryXpRequired : (HyperDouble)100.0;
+                }
+            }
+
+            OnRosterDamageChanged?.Invoke();
+        }
 
         private static HyperDouble PowBase(double baseValue, long exponent)
         {

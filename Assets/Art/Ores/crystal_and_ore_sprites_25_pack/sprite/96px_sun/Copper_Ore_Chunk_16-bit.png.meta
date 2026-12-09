@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 4ef99551cebfb1941bcb56f32e5e1600
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4202261607339381022
+    second: Copper_Ore_Chunk_16-bit_0
+  - first:
+      213: 2135618740539951567
+    second: Copper_Ore_Chunk_16-bit_1
+  - first:
+      213: 3262417153900547703
+    second: Copper_Ore_Chunk_16-bit_2
+  - first:
+      213: 6518774867307978542
+    second: Copper_Ore_Chunk_16-bit_3
+  - first:
+      213: 4372674564576062092
+    second: Copper_Ore_Chunk_16-bit_4
+  - first:
+      213: 6367704552355068539
+    second: Copper_Ore_Chunk_16-bit_5
+  - first:
+      213: 6942009727325941427
+    second: Copper_Ore_Chunk_16-bit_6
+  - first:
+      213: 777283887863081727
+    second: Copper_Ore_Chunk_16-bit_7
+  - first:
+      213: -1204712010778400679
+    second: Copper_Ore_Chunk_16-bit_8
+  - first:
+      213: -7431804106785422702
+    second: Copper_Ore_Chunk_16-bit_9
+  - first:
+      213: -5818772832930558024
+    second: Copper_Ore_Chunk_16-bit_10
+  - first:
+      213: -8211496296818893670
+    second: Copper_Ore_Chunk_16-bit_11
+  - first:
+      213: -5301090347654652224
+    second: Copper_Ore_Chunk_16-bit_12
+  - first:
+      213: 3488597919056758555
+    second: Copper_Ore_Chunk_16-bit_13
+  - first:
+      213: -559152791912789780
+    second: Copper_Ore_Chunk_16-bit_14
+  - first:
+      213: 2859134185604202395
+    second: Copper_Ore_Chunk_16-bit_15
+  - first:
+      213: 6040887967330792563
+    second: Copper_Ore_Chunk_16-bit_16
+  - first:
+      213: -6813791090565722644
+    second: Copper_Ore_Chunk_16-bit_17
+  - first:
+      213: 1517111128514087868
+    second: Copper_Ore_Chunk_16-bit_18
+  - first:
+      213: 3570139015343913622
+    second: Copper_Ore_Chunk_16-bit_19
+  - first:
+      213: 1380488152703441345
+    second: Copper_Ore_Chunk_16-bit_20
+  - first:
+      213: -739982434087184077
+    second: Copper_Ore_Chunk_16-bit_21
+  - first:
+      213: 3827093746826721282
+    second: Copper_Ore_Chunk_16-bit_22
+  - first:
+      213: 8957881331747792281
+    second: Copper_Ore_Chunk_16-bit_23
+  - first:
+      213: -1763076057008311190
+    second: Copper_Ore_Chunk_16-bit_24
+  - first:
+      213: -4590901137444773212
+    second: Copper_Ore_Chunk_16-bit_25
+  - first:
+      213: 3007706777988771752
+    second: Copper_Ore_Chunk_16-bit_26
+  - first:
+      213: 6782851195434184587
+    second: Copper_Ore_Chunk_16-bit_27
+  - first:
+      213: 3658369829257273536
+    second: Copper_Ore_Chunk_16-bit_28
+  - first:
+      213: 6431469978221967603
+    second: Copper_Ore_Chunk_16-bit_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 297
+        width: 66
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11d9b6daae615a30800000000000000
+      internalID: 4202261607339381022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_1
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 297
+        width: 70
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc90d85fded33ad10800000000000000
+      internalID: 2135618740539951567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_2
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 296
+        width: 73
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e026fcd1f664d20800000000000000
+      internalID: 3262417153900547703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_3
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 296
+        width: 74
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2fd2a03437577a50800000000000000
+      internalID: 6518774867307978542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_4
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 296
+        width: 73
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a21fb595cdeac30800000000000000
+      internalID: 4372674564576062092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_5
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 297
+        width: 70
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7af2c58d81ae5850800000000000000
+      internalID: 6367704552355068539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_6
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 297
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bea1901119f65060800000000000000
+      internalID: 6942009727325941427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_7
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 298
+        width: 74
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffaa6b9e39779ca00800000000000000
+      internalID: 777283887863081727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 202
+        width: 72
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95828ec1fc0084fe0800000000000000
+      internalID: -1204712010778400679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_9
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 201
+        width: 73
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29204ce4a8decd890800000000000000
+      internalID: -7431804106785422702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_10
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 200
+        width: 74
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf0b7800f09f3fa0800000000000000
+      internalID: -5818772832930558024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_11
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 201
+        width: 72
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c9ca9df97ea0e80800000000000000
+      internalID: -8211496296818893670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_12
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 201
+        width: 71
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cedac94a6ebe66b0800000000000000
+      internalID: -5301090347654652224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_13
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 202
+        width: 71
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b178b81f25df96030800000000000000
+      internalID: 3488597919056758555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_14
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 202
+        width: 68
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8cede8f7d7d38f0800000000000000
+      internalID: -559152791912789780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_15
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 202
+        width: 66
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f3d1ab46fada720800000000000000
+      internalID: 2859134185604202395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 107
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374feaca99b85d350800000000000000
+      internalID: 6040887967330792563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_17
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 108
+        width: 73
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedcb19aa1d8071a0800000000000000
+      internalID: -6813791090565722644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_18
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 107
+        width: 74
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbcfdb888cdd0510800000000000000
+      internalID: 1517111128514087868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_19
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 106
+        width: 73
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a3650e48eab8130800000000000000
+      internalID: 3570139015343913622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_20
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 105
+        width: 70
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9168629aa782310800000000000000
+      internalID: 1380488152703441345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_21
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 106
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339543495ed0bb5f0800000000000000
+      internalID: -739982434087184077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_22
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 106
+        width: 74
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208b9b56c719c1530800000000000000
+      internalID: 3827093746826721282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_23
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 106
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9952eee3c99c05c70800000000000000
+      internalID: 8957881331747792281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_24
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 10
+        width: 73
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64f506daab4887e0800000000000000
+      internalID: -1763076057008311190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_25
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 9
+        width: 74
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2eaa73db7d940c0800000000000000
+      internalID: -4590901137444773212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_26
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 9
+        width: 72
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af2e8a01658db920800000000000000
+      internalID: 3007706777988771752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_27
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 9
+        width: 71
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f2034a937812e50800000000000000
+      internalID: 6782851195434184587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_28
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 9
+        width: 71
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0e2e11af325c230800000000000000
+      internalID: 3658369829257273536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Copper_Ore_Chunk_16-bit_29
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 9
+        width: 68
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8728baedb214950800000000000000
+      internalID: 6431469978221967603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Copper_Ore_Chunk_16-bit_0: 4202261607339381022
+      Copper_Ore_Chunk_16-bit_1: 2135618740539951567
+      Copper_Ore_Chunk_16-bit_10: -5818772832930558024
+      Copper_Ore_Chunk_16-bit_11: -8211496296818893670
+      Copper_Ore_Chunk_16-bit_12: -5301090347654652224
+      Copper_Ore_Chunk_16-bit_13: 3488597919056758555
+      Copper_Ore_Chunk_16-bit_14: -559152791912789780
+      Copper_Ore_Chunk_16-bit_15: 2859134185604202395
+      Copper_Ore_Chunk_16-bit_16: 6040887967330792563
+      Copper_Ore_Chunk_16-bit_17: -6813791090565722644
+      Copper_Ore_Chunk_16-bit_18: 1517111128514087868
+      Copper_Ore_Chunk_16-bit_19: 3570139015343913622
+      Copper_Ore_Chunk_16-bit_2: 3262417153900547703
+      Copper_Ore_Chunk_16-bit_20: 1380488152703441345
+      Copper_Ore_Chunk_16-bit_21: -739982434087184077
+      Copper_Ore_Chunk_16-bit_22: 3827093746826721282
+      Copper_Ore_Chunk_16-bit_23: 8957881331747792281
+      Copper_Ore_Chunk_16-bit_24: -1763076057008311190
+      Copper_Ore_Chunk_16-bit_25: -4590901137444773212
+      Copper_Ore_Chunk_16-bit_26: 3007706777988771752
+      Copper_Ore_Chunk_16-bit_27: 6782851195434184587
+      Copper_Ore_Chunk_16-bit_28: 3658369829257273536
+      Copper_Ore_Chunk_16-bit_29: 6431469978221967603
+      Copper_Ore_Chunk_16-bit_3: 6518774867307978542
+      Copper_Ore_Chunk_16-bit_4: 4372674564576062092
+      Copper_Ore_Chunk_16-bit_5: 6367704552355068539
+      Copper_Ore_Chunk_16-bit_6: 6942009727325941427
+      Copper_Ore_Chunk_16-bit_7: 777283887863081727
+      Copper_Ore_Chunk_16-bit_8: -1204712010778400679
+      Copper_Ore_Chunk_16-bit_9: -7431804106785422702
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

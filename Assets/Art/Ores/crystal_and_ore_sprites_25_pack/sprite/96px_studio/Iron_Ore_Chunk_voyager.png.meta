@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 72cf4c7630157614d97b885d079cfae6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6677638252579447786
+    second: Iron_Ore_Chunk_voyager_0
+  - first:
+      213: 7875666242327760888
+    second: Iron_Ore_Chunk_voyager_1
+  - first:
+      213: -8983337099896945929
+    second: Iron_Ore_Chunk_voyager_2
+  - first:
+      213: 8809639597675566826
+    second: Iron_Ore_Chunk_voyager_3
+  - first:
+      213: 7239169968788441185
+    second: Iron_Ore_Chunk_voyager_4
+  - first:
+      213: 5525582559252507821
+    second: Iron_Ore_Chunk_voyager_5
+  - first:
+      213: -5173938394083650096
+    second: Iron_Ore_Chunk_voyager_6
+  - first:
+      213: -7581610080136000865
+    second: Iron_Ore_Chunk_voyager_7
+  - first:
+      213: -1700075308578178065
+    second: Iron_Ore_Chunk_voyager_8
+  - first:
+      213: -2237135292593896807
+    second: Iron_Ore_Chunk_voyager_9
+  - first:
+      213: 5767529846864281594
+    second: Iron_Ore_Chunk_voyager_10
+  - first:
+      213: 6385913338894318489
+    second: Iron_Ore_Chunk_voyager_11
+  - first:
+      213: -7583884010706645412
+    second: Iron_Ore_Chunk_voyager_12
+  - first:
+      213: 6820616732570346307
+    second: Iron_Ore_Chunk_voyager_13
+  - first:
+      213: -2076127128952454073
+    second: Iron_Ore_Chunk_voyager_14
+  - first:
+      213: 4366650514928824625
+    second: Iron_Ore_Chunk_voyager_15
+  - first:
+      213: -467728128114816552
+    second: Iron_Ore_Chunk_voyager_16
+  - first:
+      213: 4839971779507645258
+    second: Iron_Ore_Chunk_voyager_17
+  - first:
+      213: 840666174357221567
+    second: Iron_Ore_Chunk_voyager_18
+  - first:
+      213: 8230779629983756935
+    second: Iron_Ore_Chunk_voyager_19
+  - first:
+      213: -1254350155526310245
+    second: Iron_Ore_Chunk_voyager_20
+  - first:
+      213: 1067933179708787613
+    second: Iron_Ore_Chunk_voyager_21
+  - first:
+      213: -629188103391593751
+    second: Iron_Ore_Chunk_voyager_22
+  - first:
+      213: 3108019704945306337
+    second: Iron_Ore_Chunk_voyager_23
+  - first:
+      213: -159665621133162114
+    second: Iron_Ore_Chunk_voyager_24
+  - first:
+      213: -1691247180319240653
+    second: Iron_Ore_Chunk_voyager_25
+  - first:
+      213: -7501072574301952127
+    second: Iron_Ore_Chunk_voyager_26
+  - first:
+      213: -3015491215775761618
+    second: Iron_Ore_Chunk_voyager_27
+  - first:
+      213: -4786720200630557105
+    second: Iron_Ore_Chunk_voyager_28
+  - first:
+      213: 4508190373087800301
+    second: Iron_Ore_Chunk_voyager_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 293
+        width: 68
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3ee8f6c9cbbac50800000000000000
+      internalID: 6677638252579447786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 293
+        width: 67
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff4b7768bcfb4d60800000000000000
+      internalID: 7875666242327760888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_2
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 294
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f20e0fd086c45380800000000000000
+      internalID: -8983337099896945929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_3
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 294
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6daa2e980224a70800000000000000
+      internalID: 8809639597675566826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_4
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 294
+        width: 71
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1688f4a5bb2b67460800000000000000
+      internalID: 7239169968788441185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_5
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 294
+        width: 71
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dace655df00deac40800000000000000
+      internalID: 5525582559252507821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_6
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 293
+        width: 70
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d593ea717a7238b0800000000000000
+      internalID: -5173938394083650096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_7
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 294
+        width: 71
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a09fb1dc5b8c690800000000000000
+      internalID: -7581610080136000865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_8
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 198
+        width: 71
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febf8c4a38e1868e0800000000000000
+      internalID: -1700075308578178065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_9
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 198
+        width: 70
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9928372ed4914f0e0800000000000000
+      internalID: -2237135292593896807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_10
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 198
+        width: 71
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afffec986d16a0050800000000000000
+      internalID: 5767529846864281594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_11
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 198
+        width: 70
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b793309525f9850800000000000000
+      internalID: 6385913338894318489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_12
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 198
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ec0146ca1a0c690800000000000000
+      internalID: -7583884010706645412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_13
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 198
+        width: 69
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343e0f5f7c2b7ae50800000000000000
+      internalID: 6820616732570346307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_14
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 198
+        width: 70
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744cc32406d1033e0800000000000000
+      internalID: -2076127128952454073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_15
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 197
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131fb900285799c30800000000000000
+      internalID: 4366650514928824625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_16
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 101
+        width: 67
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d90240eebb4289f0800000000000000
+      internalID: -467728128114816552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_17
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 101
+        width: 68
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4be770b0b80b2340800000000000000
+      internalID: 4839971779507645258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_18
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 101
+        width: 69
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0bf397e65aaab00800000000000000
+      internalID: 840666174357221567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_19
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 101
+        width: 71
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782f3b5077a993270800000000000000
+      internalID: 8230779629983756935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_20
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 102
+        width: 71
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96f5ebed27a79ee0800000000000000
+      internalID: -1254350155526310245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_21
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 102
+        width: 70
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b456c919f02de00800000000000000
+      internalID: 1067933179708787613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_22
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 102
+        width: 71
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea3178e0cca447f0800000000000000
+      internalID: -629188103391593751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_23
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 102
+        width: 71
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eaed246477e12b20800000000000000
+      internalID: 3108019704945306337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_24
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 6
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e790489a6f0c8cdf0800000000000000
+      internalID: -159665621133162114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_25
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 6
+        width: 71
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ec0bd66ab7788e0800000000000000
+      internalID: -1691247180319240653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_26
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 5
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187ae4e6c36d6e790800000000000000
+      internalID: -7501072574301952127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_27
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 5
+        width: 69
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2bff5c47b2d626d0800000000000000
+      internalID: -3015491215775761618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_28
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 5
+        width: 69
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46aa32b657229db0800000000000000
+      internalID: -4786720200630557105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ore_Chunk_voyager_29
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 5
+        width: 70
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: debebb7424f409e30800000000000000
+      internalID: 4508190373087800301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Iron_Ore_Chunk_voyager_0: 6677638252579447786
+      Iron_Ore_Chunk_voyager_1: 7875666242327760888
+      Iron_Ore_Chunk_voyager_10: 5767529846864281594
+      Iron_Ore_Chunk_voyager_11: 6385913338894318489
+      Iron_Ore_Chunk_voyager_12: -7583884010706645412
+      Iron_Ore_Chunk_voyager_13: 6820616732570346307
+      Iron_Ore_Chunk_voyager_14: -2076127128952454073
+      Iron_Ore_Chunk_voyager_15: 4366650514928824625
+      Iron_Ore_Chunk_voyager_16: -467728128114816552
+      Iron_Ore_Chunk_voyager_17: 4839971779507645258
+      Iron_Ore_Chunk_voyager_18: 840666174357221567
+      Iron_Ore_Chunk_voyager_19: 8230779629983756935
+      Iron_Ore_Chunk_voyager_2: -8983337099896945929
+      Iron_Ore_Chunk_voyager_20: -1254350155526310245
+      Iron_Ore_Chunk_voyager_21: 1067933179708787613
+      Iron_Ore_Chunk_voyager_22: -629188103391593751
+      Iron_Ore_Chunk_voyager_23: 3108019704945306337
+      Iron_Ore_Chunk_voyager_24: -159665621133162114
+      Iron_Ore_Chunk_voyager_25: -1691247180319240653
+      Iron_Ore_Chunk_voyager_26: -7501072574301952127
+      Iron_Ore_Chunk_voyager_27: -3015491215775761618
+      Iron_Ore_Chunk_voyager_28: -4786720200630557105
+      Iron_Ore_Chunk_voyager_29: 4508190373087800301
+      Iron_Ore_Chunk_voyager_3: 8809639597675566826
+      Iron_Ore_Chunk_voyager_4: 7239169968788441185
+      Iron_Ore_Chunk_voyager_5: 5525582559252507821
+      Iron_Ore_Chunk_voyager_6: -5173938394083650096
+      Iron_Ore_Chunk_voyager_7: -7581610080136000865
+      Iron_Ore_Chunk_voyager_8: -1700075308578178065
+      Iron_Ore_Chunk_voyager_9: -2237135292593896807
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

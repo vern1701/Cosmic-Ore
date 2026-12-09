@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: ad6816eeb015bc244a832912ee146603
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6885436956974588091
+    second: Sapphire_Twins_16-bit_dither_0
+  - first:
+      213: -807304370649067281
+    second: Sapphire_Twins_16-bit_dither_1
+  - first:
+      213: -473860104310458867
+    second: Sapphire_Twins_16-bit_dither_2
+  - first:
+      213: 8335647956339806972
+    second: Sapphire_Twins_16-bit_dither_3
+  - first:
+      213: 3439601902548568024
+    second: Sapphire_Twins_16-bit_dither_4
+  - first:
+      213: 6396359464109062847
+    second: Sapphire_Twins_16-bit_dither_5
+  - first:
+      213: 2485622957480603192
+    second: Sapphire_Twins_16-bit_dither_6
+  - first:
+      213: -8015579107827358709
+    second: Sapphire_Twins_16-bit_dither_7
+  - first:
+      213: 8228763406798288121
+    second: Sapphire_Twins_16-bit_dither_8
+  - first:
+      213: 4650448693179239494
+    second: Sapphire_Twins_16-bit_dither_9
+  - first:
+      213: 68358414123454399
+    second: Sapphire_Twins_16-bit_dither_10
+  - first:
+      213: -1005420069243564949
+    second: Sapphire_Twins_16-bit_dither_11
+  - first:
+      213: -1312166152791367896
+    second: Sapphire_Twins_16-bit_dither_12
+  - first:
+      213: -539485673388234481
+    second: Sapphire_Twins_16-bit_dither_13
+  - first:
+      213: 5542964643419436824
+    second: Sapphire_Twins_16-bit_dither_14
+  - first:
+      213: 8616027451440670047
+    second: Sapphire_Twins_16-bit_dither_15
+  - first:
+      213: -3153297001971535727
+    second: Sapphire_Twins_16-bit_dither_16
+  - first:
+      213: 6672264852547264436
+    second: Sapphire_Twins_16-bit_dither_17
+  - first:
+      213: -5070540704398286332
+    second: Sapphire_Twins_16-bit_dither_18
+  - first:
+      213: -4934895257474582876
+    second: Sapphire_Twins_16-bit_dither_19
+  - first:
+      213: -194448342962927790
+    second: Sapphire_Twins_16-bit_dither_20
+  - first:
+      213: 5784778840502167191
+    second: Sapphire_Twins_16-bit_dither_21
+  - first:
+      213: 7796810025812177217
+    second: Sapphire_Twins_16-bit_dither_22
+  - first:
+      213: -7299143456829821817
+    second: Sapphire_Twins_16-bit_dither_23
+  - first:
+      213: 1755588421911256297
+    second: Sapphire_Twins_16-bit_dither_24
+  - first:
+      213: -1215597985829872552
+    second: Sapphire_Twins_16-bit_dither_25
+  - first:
+      213: 4583464452405221753
+    second: Sapphire_Twins_16-bit_dither_26
+  - first:
+      213: 1992985800183552876
+    second: Sapphire_Twins_16-bit_dither_27
+  - first:
+      213: 59729338515582593
+    second: Sapphire_Twins_16-bit_dither_28
+  - first:
+      213: 6422500291179568222
+    second: Sapphire_Twins_16-bit_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 292
+        width: 54
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb021d78e6cfd8f50800000000000000
+      internalID: 6885436956974588091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_1
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 292
+        width: 56
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe097d1c3f0ebc4f0800000000000000
+      internalID: -807304370649067281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_2
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 293
+        width: 56
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d067859eeb28c69f0800000000000000
+      internalID: -473860104310458867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_3
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 293
+        width: 55
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf25852f6ab2ea370800000000000000
+      internalID: 8335647956339806972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_4
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 293
+        width: 53
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d74a22e4bbebbf20800000000000000
+      internalID: 3439601902548568024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_5
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 292
+        width: 52
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbabde11b0f64c850800000000000000
+      internalID: 6396359464109062847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_6
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 292
+        width: 52
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83eef2219e4be7220800000000000000
+      internalID: 2485622957480603192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_7
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 292
+        width: 53
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0468e01541f2c090800000000000000
+      internalID: -8015579107827358709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_8
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 196
+        width: 52
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4f1fa78b0723270800000000000000
+      internalID: 8228763406798288121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_9
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 196
+        width: 51
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cc0238276b98040800000000000000
+      internalID: 4650448693179239494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_10
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 196
+        width: 49
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfcc3f8d9bd2f000800000000000000
+      internalID: 68358414123454399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_11
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 197
+        width: 49
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c40b226c70c02f0800000000000000
+      internalID: -1005420069243564949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_12
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 197
+        width: 52
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f549016df3acde0800000000000000
+      internalID: -1312166152791367896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_13
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 197
+        width: 54
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09284c63ac5388f0800000000000000
+      internalID: -539485673388234481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_14
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 196
+        width: 55
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817b09da9f09cec40800000000000000
+      internalID: 5542964643419436824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_15
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 196
+        width: 54
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55a2224157429770800000000000000
+      internalID: 8616027451440670047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_16
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 100
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190be26651d3d34d0800000000000000
+      internalID: -3153297001971535727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_17
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 101
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf576f3885a89c50800000000000000
+      internalID: 6672264852547264436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_18
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 101
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4026e2f1812d1a9b0800000000000000
+      internalID: -5070540704398286332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_19
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 101
+        width: 54
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6b776d8eab38bb0800000000000000
+      internalID: -4934895257474582876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_20
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 101
+        width: 52
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2570886234e2d4df0800000000000000
+      internalID: -194448342962927790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_21
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 101
+        width: 52
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 796e354d4b9a74050800000000000000
+      internalID: 5784778840502167191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_22
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 100
+        width: 53
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1413db1c865d33c60800000000000000
+      internalID: 7796810025812177217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_23
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 100
+        width: 52
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78caa03d2bb34ba90800000000000000
+      internalID: -7299143456829821817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_24
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 4
+        width: 51
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec1fc34e5a1d5810800000000000000
+      internalID: 1755588421911256297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_25
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 4
+        width: 49
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c1ee88214512fe0800000000000000
+      internalID: -1215597985829872552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_26
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 3
+        width: 49
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9795e3e92acbb9f30800000000000000
+      internalID: 4583464452405221753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_27
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 3
+        width: 52
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b9656a60288ab10800000000000000
+      internalID: 1992985800183552876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_28
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 4
+        width: 54
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ee3e4548334d000800000000000000
+      internalID: 59729338515582593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sapphire_Twins_16-bit_dither_29
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 4
+        width: 55
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5cd999acfd412950800000000000000
+      internalID: 6422500291179568222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sapphire_Twins_16-bit_dither_0: 6885436956974588091
+      Sapphire_Twins_16-bit_dither_1: -807304370649067281
+      Sapphire_Twins_16-bit_dither_10: 68358414123454399
+      Sapphire_Twins_16-bit_dither_11: -1005420069243564949
+      Sapphire_Twins_16-bit_dither_12: -1312166152791367896
+      Sapphire_Twins_16-bit_dither_13: -539485673388234481
+      Sapphire_Twins_16-bit_dither_14: 5542964643419436824
+      Sapphire_Twins_16-bit_dither_15: 8616027451440670047
+      Sapphire_Twins_16-bit_dither_16: -3153297001971535727
+      Sapphire_Twins_16-bit_dither_17: 6672264852547264436
+      Sapphire_Twins_16-bit_dither_18: -5070540704398286332
+      Sapphire_Twins_16-bit_dither_19: -4934895257474582876
+      Sapphire_Twins_16-bit_dither_2: -473860104310458867
+      Sapphire_Twins_16-bit_dither_20: -194448342962927790
+      Sapphire_Twins_16-bit_dither_21: 5784778840502167191
+      Sapphire_Twins_16-bit_dither_22: 7796810025812177217
+      Sapphire_Twins_16-bit_dither_23: -7299143456829821817
+      Sapphire_Twins_16-bit_dither_24: 1755588421911256297
+      Sapphire_Twins_16-bit_dither_25: -1215597985829872552
+      Sapphire_Twins_16-bit_dither_26: 4583464452405221753
+      Sapphire_Twins_16-bit_dither_27: 1992985800183552876
+      Sapphire_Twins_16-bit_dither_28: 59729338515582593
+      Sapphire_Twins_16-bit_dither_29: 6422500291179568222
+      Sapphire_Twins_16-bit_dither_3: 8335647956339806972
+      Sapphire_Twins_16-bit_dither_4: 3439601902548568024
+      Sapphire_Twins_16-bit_dither_5: 6396359464109062847
+      Sapphire_Twins_16-bit_dither_6: 2485622957480603192
+      Sapphire_Twins_16-bit_dither_7: -8015579107827358709
+      Sapphire_Twins_16-bit_dither_8: 8228763406798288121
+      Sapphire_Twins_16-bit_dither_9: 4650448693179239494
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 88c3e297cdab8d24aa828d9c81f9a568
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3177207403256024982
+    second: Corrupted_Crystal_nopalette_0
+  - first:
+      213: -4975391408189358984
+    second: Corrupted_Crystal_nopalette_1
+  - first:
+      213: -5070157560170188686
+    second: Corrupted_Crystal_nopalette_2
+  - first:
+      213: -2010432045195653343
+    second: Corrupted_Crystal_nopalette_3
+  - first:
+      213: -2827421130579983102
+    second: Corrupted_Crystal_nopalette_4
+  - first:
+      213: -4755394501770465062
+    second: Corrupted_Crystal_nopalette_5
+  - first:
+      213: -1237519960994015308
+    second: Corrupted_Crystal_nopalette_6
+  - first:
+      213: 8533023595348760340
+    second: Corrupted_Crystal_nopalette_7
+  - first:
+      213: -1097636179010010968
+    second: Corrupted_Crystal_nopalette_8
+  - first:
+      213: -8612797333445499553
+    second: Corrupted_Crystal_nopalette_9
+  - first:
+      213: -7296175773652990935
+    second: Corrupted_Crystal_nopalette_10
+  - first:
+      213: 4862546417348204613
+    second: Corrupted_Crystal_nopalette_11
+  - first:
+      213: -8724505190100490450
+    second: Corrupted_Crystal_nopalette_12
+  - first:
+      213: -8488926995032207788
+    second: Corrupted_Crystal_nopalette_13
+  - first:
+      213: 8186646290805775338
+    second: Corrupted_Crystal_nopalette_14
+  - first:
+      213: -1832336905314606789
+    second: Corrupted_Crystal_nopalette_15
+  - first:
+      213: -4577626157626912968
+    second: Corrupted_Crystal_nopalette_16
+  - first:
+      213: 5013400991341509165
+    second: Corrupted_Crystal_nopalette_17
+  - first:
+      213: -7914116745366898701
+    second: Corrupted_Crystal_nopalette_18
+  - first:
+      213: 3603812147496015442
+    second: Corrupted_Crystal_nopalette_19
+  - first:
+      213: -7480638600573979368
+    second: Corrupted_Crystal_nopalette_20
+  - first:
+      213: 6559543334569683770
+    second: Corrupted_Crystal_nopalette_21
+  - first:
+      213: 277124995856128491
+    second: Corrupted_Crystal_nopalette_22
+  - first:
+      213: 8013614333026053002
+    second: Corrupted_Crystal_nopalette_23
+  - first:
+      213: -6873755847579328317
+    second: Corrupted_Crystal_nopalette_24
+  - first:
+      213: 1250998658246459025
+    second: Corrupted_Crystal_nopalette_25
+  - first:
+      213: 8939757034207051580
+    second: Corrupted_Crystal_nopalette_26
+  - first:
+      213: -3918523923466210030
+    second: Corrupted_Crystal_nopalette_27
+  - first:
+      213: 1345343461560807148
+    second: Corrupted_Crystal_nopalette_28
+  - first:
+      213: -3071300473840280781
+    second: Corrupted_Crystal_nopalette_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 293
+        width: 64
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f01d8bc45b71c20800000000000000
+      internalID: 3177207403256024982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 293
+        width: 62
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87cb75000ebd3fab0800000000000000
+      internalID: -4975391408189358984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_2
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 293
+        width: 61
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2707bc6df8e23a9b0800000000000000
+      internalID: -5070157560170188686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_3
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 293
+        width: 62
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f0d05e4b28914e0800000000000000
+      internalID: -2010432045195653343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_4
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 294
+        width: 61
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205c859467bf2c8d0800000000000000
+      internalID: -2827421130579983102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_5
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 293
+        width: 62
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0302355e1710eb0800000000000000
+      internalID: -4755394501770465062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_6
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 293
+        width: 65
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b71f72f62273dee0800000000000000
+      internalID: -1237519960994015308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_7
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 293
+        width: 65
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4171ac400c36b6670800000000000000
+      internalID: 8533023595348760340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_8
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 197
+        width: 65
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0cd71f5b964c0f0800000000000000
+      internalID: -1097636179010010968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_9
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 198
+        width: 64
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55ac813572397880800000000000000
+      internalID: -8612797333445499553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_10
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 198
+        width: 61
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9244a986ac6ceba90800000000000000
+      internalID: -7296175773652990935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_11
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 198
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54853e5243c3b7340800000000000000
+      internalID: 4862546417348204613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_12
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 198
+        width: 64
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27220701c45ce680800000000000000
+      internalID: -8724505190100490450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_13
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 197
+        width: 64
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e81e0dfd5413a80800000000000000
+      internalID: -8488926995032207788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_14
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 197
+        width: 65
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb5f314d6fcc9170800000000000000
+      internalID: 8186646290805775338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_15
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 197
+        width: 64
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3162e1fa4b3296e0800000000000000
+      internalID: -1832336905314606789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_16
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 101
+        width: 62
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f8c1053410970c0800000000000000
+      internalID: -4577626157626912968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_17
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 102
+        width: 61
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a7085b3ad239540800000000000000
+      internalID: 5013400991341509165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_18
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 102
+        width: 62
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f77f6930c86b2290800000000000000
+      internalID: -7914116745366898701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_19
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 101
+        width: 61
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256dcb8ed00530230800000000000000
+      internalID: 3603812147496015442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_20
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 101
+        width: 62
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81576bfa3de6f2890800000000000000
+      internalID: -7480638600573979368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_21
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 101
+        width: 65
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3baec9a8ed280b50800000000000000
+      internalID: 6559543334569683770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_22
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 101
+        width: 65
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9d26827bb88d300800000000000000
+      internalID: 277124995856128491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_23
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 101
+        width: 65
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b2ff627c3163f60800000000000000
+      internalID: 8013614333026053002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_24
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 6
+        width: 64
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c02540b9738b90a0800000000000000
+      internalID: -6873755847579328317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_25
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 6
+        width: 61
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e354fc6a07c5110800000000000000
+      internalID: 1250998658246459025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_26
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 5
+        width: 62
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ff53268a5601c70800000000000000
+      internalID: 8939757034207051580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_27
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 5
+        width: 64
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2153de9b04b9e99c0800000000000000
+      internalID: -3918523923466210030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_28
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 6
+        width: 64
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceee93710ce9ba210800000000000000
+      internalID: 1345343461560807148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_nopalette_29
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 5
+        width: 65
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bd242dd7c8065d0800000000000000
+      internalID: -3071300473840280781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Corrupted_Crystal_nopalette_0: 3177207403256024982
+      Corrupted_Crystal_nopalette_1: -4975391408189358984
+      Corrupted_Crystal_nopalette_10: -7296175773652990935
+      Corrupted_Crystal_nopalette_11: 4862546417348204613
+      Corrupted_Crystal_nopalette_12: -8724505190100490450
+      Corrupted_Crystal_nopalette_13: -8488926995032207788
+      Corrupted_Crystal_nopalette_14: 8186646290805775338
+      Corrupted_Crystal_nopalette_15: -1832336905314606789
+      Corrupted_Crystal_nopalette_16: -4577626157626912968
+      Corrupted_Crystal_nopalette_17: 5013400991341509165
+      Corrupted_Crystal_nopalette_18: -7914116745366898701
+      Corrupted_Crystal_nopalette_19: 3603812147496015442
+      Corrupted_Crystal_nopalette_2: -5070157560170188686
+      Corrupted_Crystal_nopalette_20: -7480638600573979368
+      Corrupted_Crystal_nopalette_21: 6559543334569683770
+      Corrupted_Crystal_nopalette_22: 277124995856128491
+      Corrupted_Crystal_nopalette_23: 8013614333026053002
+      Corrupted_Crystal_nopalette_24: -6873755847579328317
+      Corrupted_Crystal_nopalette_25: 1250998658246459025
+      Corrupted_Crystal_nopalette_26: 8939757034207051580
+      Corrupted_Crystal_nopalette_27: -3918523923466210030
+      Corrupted_Crystal_nopalette_28: 1345343461560807148
+      Corrupted_Crystal_nopalette_29: -3071300473840280781
+      Corrupted_Crystal_nopalette_3: -2010432045195653343
+      Corrupted_Crystal_nopalette_4: -2827421130579983102
+      Corrupted_Crystal_nopalette_5: -4755394501770465062
+      Corrupted_Crystal_nopalette_6: -1237519960994015308
+      Corrupted_Crystal_nopalette_7: 8533023595348760340
+      Corrupted_Crystal_nopalette_8: -1097636179010010968
+      Corrupted_Crystal_nopalette_9: -8612797333445499553
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

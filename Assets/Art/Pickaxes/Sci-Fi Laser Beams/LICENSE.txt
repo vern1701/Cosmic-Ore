@@ -1,0 +1,42 @@
+SCI-FI LASER BEAMS - ASSET LICENSE
+Version 1.0 | Dolkyns
+
+This license applies to all Sci-Fi Laser Beams files legally obtained
+from Dolkyns or an authorized distributor. It covers rendered PNG
+frames, GIF previews, Blender source files and presentation graphics
+when supplied, and modified or exported versions of those assets.
+
+YOU MAY
+
+- Use and modify the assets in unlimited personal and commercial games,
+  applications, animations, videos and other audiovisual projects,
+  without additional royalties.
+- Modify the Blender scenes and create your own renders, animations
+  and exported versions for use in your projects.
+- Distribute the assets as part of completed projects and their
+  promotional materials.
+- Share the assets privately with team members or contractors solely
+  for work on your projects.
+
+YOU MAY NOT
+
+- Resell, give away or redistribute the original or modified assets as
+  standalone files.
+- Redistribute Blender source files, rendered frames, previews,
+  presentation graphics or exported versions as reusable assets.
+- Include the assets or derived versions in asset packs, stock
+  libraries, templates or other collections intended for reuse.
+- Claim the original assets or Blender scenes as your own work.
+
+Team members and contractors need their own license for unrelated
+projects.
+
+Credit is optional. Suggested credit is "Sci-Fi Laser Beams by Dolkyns."
+
+This license is non-exclusive and perpetual, including if the asset is
+removed from sale. It does not transfer ownership of the original
+assets or source files.
+
+The assets are provided "as is," without warranties to the extent
+permitted by law. Mandatory consumer rights and rights granted to
+itch.io under its Terms of Service remain unaffected.

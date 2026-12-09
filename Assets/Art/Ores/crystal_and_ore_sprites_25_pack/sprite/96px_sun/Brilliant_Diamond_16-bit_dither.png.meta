@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 3e4da8b8566085a47a4df1246d58e2b2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5422153286145516674
+    second: Brilliant_Diamond_16-bit_dither_0
+  - first:
+      213: -6709809262132351912
+    second: Brilliant_Diamond_16-bit_dither_1
+  - first:
+      213: -4626710469504494243
+    second: Brilliant_Diamond_16-bit_dither_2
+  - first:
+      213: 7422849566605717623
+    second: Brilliant_Diamond_16-bit_dither_3
+  - first:
+      213: -949928503468606407
+    second: Brilliant_Diamond_16-bit_dither_4
+  - first:
+      213: 6477909380920850838
+    second: Brilliant_Diamond_16-bit_dither_5
+  - first:
+      213: 3270152072218284866
+    second: Brilliant_Diamond_16-bit_dither_6
+  - first:
+      213: 6688213512004423687
+    second: Brilliant_Diamond_16-bit_dither_7
+  - first:
+      213: 5294320213678771276
+    second: Brilliant_Diamond_16-bit_dither_8
+  - first:
+      213: -8957520077953469427
+    second: Brilliant_Diamond_16-bit_dither_9
+  - first:
+      213: 4272595594206633918
+    second: Brilliant_Diamond_16-bit_dither_10
+  - first:
+      213: -1466470640980458466
+    second: Brilliant_Diamond_16-bit_dither_11
+  - first:
+      213: 1760474454373330190
+    second: Brilliant_Diamond_16-bit_dither_12
+  - first:
+      213: 7195407521170593555
+    second: Brilliant_Diamond_16-bit_dither_13
+  - first:
+      213: -7102087045817112825
+    second: Brilliant_Diamond_16-bit_dither_14
+  - first:
+      213: 2344164651927546562
+    second: Brilliant_Diamond_16-bit_dither_15
+  - first:
+      213: 6022995152644381095
+    second: Brilliant_Diamond_16-bit_dither_16
+  - first:
+      213: -6891070776433440735
+    second: Brilliant_Diamond_16-bit_dither_17
+  - first:
+      213: 3087735106265918974
+    second: Brilliant_Diamond_16-bit_dither_18
+  - first:
+      213: -7711931983317916384
+    second: Brilliant_Diamond_16-bit_dither_19
+  - first:
+      213: 8811127344734899838
+    second: Brilliant_Diamond_16-bit_dither_20
+  - first:
+      213: -1238605499958036653
+    second: Brilliant_Diamond_16-bit_dither_21
+  - first:
+      213: 3580660638538679043
+    second: Brilliant_Diamond_16-bit_dither_22
+  - first:
+      213: 4514124806493261718
+    second: Brilliant_Diamond_16-bit_dither_23
+  - first:
+      213: 772073628988815050
+    second: Brilliant_Diamond_16-bit_dither_24
+  - first:
+      213: 738997740624950912
+    second: Brilliant_Diamond_16-bit_dither_25
+  - first:
+      213: 2263434223317467508
+    second: Brilliant_Diamond_16-bit_dither_26
+  - first:
+      213: 2505032963390063882
+    second: Brilliant_Diamond_16-bit_dither_27
+  - first:
+      213: -448822422683365460
+    second: Brilliant_Diamond_16-bit_dither_28
+  - first:
+      213: 4793775397030591974
+    second: Brilliant_Diamond_16-bit_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 298
+        width: 64
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b54956054a0c4b0800000000000000
+      internalID: -5422153286145516674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 296
+        width: 66
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ca9f3b608f1e2a0800000000000000
+      internalID: -6709809262132351912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_2
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 294
+        width: 72
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d559a92675f9acfb0800000000000000
+      internalID: -4626710469504494243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_3
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 293
+        width: 73
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77032b65a52430760800000000000000
+      internalID: 7422849566605717623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_4
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 293
+        width: 73
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c3cbc1f0d21d2f0800000000000000
+      internalID: -949928503468606407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_5
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 293
+        width: 71
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69935f0b24826e950800000000000000
+      internalID: 6477909380920850838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_6
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 294
+        width: 66
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2431412dbf9e16d20800000000000000
+      internalID: 3270152072218284866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_7
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 295
+        width: 64
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700ddf4e0ce41dc50800000000000000
+      internalID: 6688213512004423687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_8
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 200
+        width: 64
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c4e7f0f24397940800000000000000
+      internalID: 5294320213678771276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_9
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 198
+        width: 65
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d047725b2fe70b380800000000000000
+      internalID: -8957520077953469427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_10
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 197
+        width: 69
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebfd5954e0f4b4b30800000000000000
+      internalID: 4272595594206633918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_11
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 197
+        width: 71
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1402d2c8bc06abe0800000000000000
+      internalID: -1466470640980458466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_12
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 197
+        width: 72
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d621950367e6810800000000000000
+      internalID: 1760474454373330190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_13
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 198
+        width: 68
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3171c8184093bd360800000000000000
+      internalID: 7195407521170593555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_14
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 199
+        width: 64
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707ea26d571507d90800000000000000
+      internalID: -7102087045817112825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_15
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 201
+        width: 64
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca2b2db455288020800000000000000
+      internalID: 2344164651927546562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_16
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 103
+        width: 66
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9944d1e2af59350800000000000000
+      internalID: 6022995152644381095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_17
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 102
+        width: 72
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1280c98a3affd50a0800000000000000
+      internalID: -6891070776433440735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_18
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 101
+        width: 73
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efdab7938b6d9da20800000000000000
+      internalID: 3087735106265918974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_19
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 101
+        width: 73
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025ac5288b6b9f490800000000000000
+      internalID: -7711931983317916384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_20
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 101
+        width: 71
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e87adf2a9674a70800000000000000
+      internalID: 8811127344734899838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_21
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 101
+        width: 66
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357f7263cd69fcee0800000000000000
+      internalID: -1238605499958036653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_22
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 102
+        width: 64
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303425d21ef01b130800000000000000
+      internalID: 3580660638538679043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_23
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 102
+        width: 64
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f4fca389465ae30800000000000000
+      internalID: 4514124806493261718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_24
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 5
+        width: 65
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6335cffd4f6ba00800000000000000
+      internalID: 772073628988815050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_25
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 4
+        width: 69
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08634cb9782714a00800000000000000
+      internalID: 738997740624950912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_26
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 4
+        width: 71
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471cc451f65596f10800000000000000
+      internalID: 2263434223317467508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_27
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 5
+        width: 72
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05428d353aa3c220800000000000000
+      internalID: 2505032963390063882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_28
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 6
+        width: 68
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf4ab0726675c9f0800000000000000
+      internalID: -448822422683365460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brilliant_Diamond_16-bit_dither_29
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 8
+        width: 64
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6edf3093359e68240800000000000000
+      internalID: 4793775397030591974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Brilliant_Diamond_16-bit_dither_0: -5422153286145516674
+      Brilliant_Diamond_16-bit_dither_1: -6709809262132351912
+      Brilliant_Diamond_16-bit_dither_10: 4272595594206633918
+      Brilliant_Diamond_16-bit_dither_11: -1466470640980458466
+      Brilliant_Diamond_16-bit_dither_12: 1760474454373330190
+      Brilliant_Diamond_16-bit_dither_13: 7195407521170593555
+      Brilliant_Diamond_16-bit_dither_14: -7102087045817112825
+      Brilliant_Diamond_16-bit_dither_15: 2344164651927546562
+      Brilliant_Diamond_16-bit_dither_16: 6022995152644381095
+      Brilliant_Diamond_16-bit_dither_17: -6891070776433440735
+      Brilliant_Diamond_16-bit_dither_18: 3087735106265918974
+      Brilliant_Diamond_16-bit_dither_19: -7711931983317916384
+      Brilliant_Diamond_16-bit_dither_2: -4626710469504494243
+      Brilliant_Diamond_16-bit_dither_20: 8811127344734899838
+      Brilliant_Diamond_16-bit_dither_21: -1238605499958036653
+      Brilliant_Diamond_16-bit_dither_22: 3580660638538679043
+      Brilliant_Diamond_16-bit_dither_23: 4514124806493261718
+      Brilliant_Diamond_16-bit_dither_24: 772073628988815050
+      Brilliant_Diamond_16-bit_dither_25: 738997740624950912
+      Brilliant_Diamond_16-bit_dither_26: 2263434223317467508
+      Brilliant_Diamond_16-bit_dither_27: 2505032963390063882
+      Brilliant_Diamond_16-bit_dither_28: -448822422683365460
+      Brilliant_Diamond_16-bit_dither_29: 4793775397030591974
+      Brilliant_Diamond_16-bit_dither_3: 7422849566605717623
+      Brilliant_Diamond_16-bit_dither_4: -949928503468606407
+      Brilliant_Diamond_16-bit_dither_5: 6477909380920850838
+      Brilliant_Diamond_16-bit_dither_6: 3270152072218284866
+      Brilliant_Diamond_16-bit_dither_7: 6688213512004423687
+      Brilliant_Diamond_16-bit_dither_8: 5294320213678771276
+      Brilliant_Diamond_16-bit_dither_9: -8957520077953469427
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

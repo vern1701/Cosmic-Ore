@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: a6469b1c47a871a41878115614b7d625
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7584675510283816369
+    second: Corrupted_Crystal_voyager_0
+  - first:
+      213: 1274119643549774889
+    second: Corrupted_Crystal_voyager_1
+  - first:
+      213: -636102716544738286
+    second: Corrupted_Crystal_voyager_2
+  - first:
+      213: 3601674413064319576
+    second: Corrupted_Crystal_voyager_3
+  - first:
+      213: 8033877262579792218
+    second: Corrupted_Crystal_voyager_4
+  - first:
+      213: 382860963580603398
+    second: Corrupted_Crystal_voyager_5
+  - first:
+      213: 7726160875801498737
+    second: Corrupted_Crystal_voyager_6
+  - first:
+      213: -4526363824958134554
+    second: Corrupted_Crystal_voyager_7
+  - first:
+      213: 1493760004956330836
+    second: Corrupted_Crystal_voyager_8
+  - first:
+      213: -130753107584699427
+    second: Corrupted_Crystal_voyager_9
+  - first:
+      213: 6284452448161584180
+    second: Corrupted_Crystal_voyager_10
+  - first:
+      213: -294821125376407405
+    second: Corrupted_Crystal_voyager_11
+  - first:
+      213: -7117152389540310777
+    second: Corrupted_Crystal_voyager_12
+  - first:
+      213: 1211329482036538324
+    second: Corrupted_Crystal_voyager_13
+  - first:
+      213: -8032308788828492469
+    second: Corrupted_Crystal_voyager_14
+  - first:
+      213: 1719838689112332667
+    second: Corrupted_Crystal_voyager_15
+  - first:
+      213: -2652410109128351671
+    second: Corrupted_Crystal_voyager_16
+  - first:
+      213: 504628777983057868
+    second: Corrupted_Crystal_voyager_17
+  - first:
+      213: 8227576226880582656
+    second: Corrupted_Crystal_voyager_18
+  - first:
+      213: -5682196805152274269
+    second: Corrupted_Crystal_voyager_19
+  - first:
+      213: -7975615602502445972
+    second: Corrupted_Crystal_voyager_20
+  - first:
+      213: 7759754963844222354
+    second: Corrupted_Crystal_voyager_21
+  - first:
+      213: 7083409356366316701
+    second: Corrupted_Crystal_voyager_22
+  - first:
+      213: 2493069428297587870
+    second: Corrupted_Crystal_voyager_23
+  - first:
+      213: -2008416967492074903
+    second: Corrupted_Crystal_voyager_24
+  - first:
+      213: -5890536385035114097
+    second: Corrupted_Crystal_voyager_25
+  - first:
+      213: -1815834963039456162
+    second: Corrupted_Crystal_voyager_26
+  - first:
+      213: 8653289383204089956
+    second: Corrupted_Crystal_voyager_27
+  - first:
+      213: 5768642709741507253
+    second: Corrupted_Crystal_voyager_28
+  - first:
+      213: -4555487405380595621
+    second: Corrupted_Crystal_voyager_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 195
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd4217f03e224960800000000000000
+      internalID: 7584675510283816369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_1
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 195
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924b123b0159ea110800000000000000
+      internalID: 1274119643549774889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_2
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 195
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c90b313fb1c27f0800000000000000
+      internalID: -636102716544738286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 195
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852ff43dbc7bbf130800000000000000
+      internalID: 3601674413064319576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_4
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 195
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59f7251ec01e7f60800000000000000
+      internalID: 8033877262579792218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_5
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 195
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ce5949402305500800000000000000
+      internalID: 382860963580603398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_6
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 195
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1745bafa166d83b60800000000000000
+      internalID: 7726160875801498737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_7
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 195
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6213935102f21c0800000000000000
+      internalID: -4526363824958134554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 131
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b9b1b6fc6eab410800000000000000
+      internalID: 1493760004956330836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_9
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 132
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3b22dcdb87f2ef0800000000000000
+      internalID: -130753107584699427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_10
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 132
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4345184843cd63750800000000000000
+      internalID: 6284452448161584180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_11
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 132
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39888ad9fb598ebf0800000000000000
+      internalID: -294821125376407405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_12
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 132
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70190292c9bca3d90800000000000000
+      internalID: -7117152389540310777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_13
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 131
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dbeebafeb18fc010800000000000000
+      internalID: 1211329482036538324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_14
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 131
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d21aba6b1878090800000000000000
+      internalID: -8032308788828492469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_15
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 131
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b799387fc281ed710800000000000000
+      internalID: 1719838689112332667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_16
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 67
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940efbe0f0fb03bd0800000000000000
+      internalID: -2652410109128351671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_17
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 68
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf9e1f233dc00700800000000000000
+      internalID: 504628777983057868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_18
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 68
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0047aad9cf83e2270800000000000000
+      internalID: 8227576226880582656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_19
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 67
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a80a0d7c18c421b0800000000000000
+      internalID: -5682196805152274269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_20
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 67
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6457cbbddbe05190800000000000000
+      internalID: -7975615602502445972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_21
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 67
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d4204d60030bb60800000000000000
+      internalID: 7759754963844222354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_22
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 67
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9484e4b7435d4260800000000000000
+      internalID: 7083409356366316701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_23
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 67
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c501aaf69299220800000000000000
+      internalID: 2493069428297587870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_24
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 4
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96284cbb86ba024e0800000000000000
+      internalID: -2008416967492074903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_25
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 4
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89e7710e5c904ea0800000000000000
+      internalID: -5890536385035114097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_26
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 3
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e547c49c8bbdcc6e0800000000000000
+      internalID: -1815834963039456162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_27
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 3
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460f980d8d8a61870800000000000000
+      internalID: 8653289383204089956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_28
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 3
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b21a4e1bf55e0050800000000000000
+      internalID: 5768642709741507253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_voyager_29
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 3
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50168f3758a7c0c0800000000000000
+      internalID: -4555487405380595621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Corrupted_Crystal_voyager_0: 7584675510283816369
+      Corrupted_Crystal_voyager_1: 1274119643549774889
+      Corrupted_Crystal_voyager_10: 6284452448161584180
+      Corrupted_Crystal_voyager_11: -294821125376407405
+      Corrupted_Crystal_voyager_12: -7117152389540310777
+      Corrupted_Crystal_voyager_13: 1211329482036538324
+      Corrupted_Crystal_voyager_14: -8032308788828492469
+      Corrupted_Crystal_voyager_15: 1719838689112332667
+      Corrupted_Crystal_voyager_16: -2652410109128351671
+      Corrupted_Crystal_voyager_17: 504628777983057868
+      Corrupted_Crystal_voyager_18: 8227576226880582656
+      Corrupted_Crystal_voyager_19: -5682196805152274269
+      Corrupted_Crystal_voyager_2: -636102716544738286
+      Corrupted_Crystal_voyager_20: -7975615602502445972
+      Corrupted_Crystal_voyager_21: 7759754963844222354
+      Corrupted_Crystal_voyager_22: 7083409356366316701
+      Corrupted_Crystal_voyager_23: 2493069428297587870
+      Corrupted_Crystal_voyager_24: -2008416967492074903
+      Corrupted_Crystal_voyager_25: -5890536385035114097
+      Corrupted_Crystal_voyager_26: -1815834963039456162
+      Corrupted_Crystal_voyager_27: 8653289383204089956
+      Corrupted_Crystal_voyager_28: 5768642709741507253
+      Corrupted_Crystal_voyager_29: -4555487405380595621
+      Corrupted_Crystal_voyager_3: 3601674413064319576
+      Corrupted_Crystal_voyager_4: 8033877262579792218
+      Corrupted_Crystal_voyager_5: 382860963580603398
+      Corrupted_Crystal_voyager_6: 7726160875801498737
+      Corrupted_Crystal_voyager_7: -4526363824958134554
+      Corrupted_Crystal_voyager_8: 1493760004956330836
+      Corrupted_Crystal_voyager_9: -130753107584699427
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

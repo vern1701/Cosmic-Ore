@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 49015a161cc6f094ea70f8e043e89463
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4863527243267413489
+    second: Cut_Emerald_voyager_dither_0
+  - first:
+      213: 54744593681252914
+    second: Cut_Emerald_voyager_dither_1
+  - first:
+      213: -6805648390315794253
+    second: Cut_Emerald_voyager_dither_2
+  - first:
+      213: -2649730779998664106
+    second: Cut_Emerald_voyager_dither_3
+  - first:
+      213: 2860517963185559213
+    second: Cut_Emerald_voyager_dither_4
+  - first:
+      213: 5342416957768418289
+    second: Cut_Emerald_voyager_dither_5
+  - first:
+      213: 3799408721217863792
+    second: Cut_Emerald_voyager_dither_6
+  - first:
+      213: -8692432071709660691
+    second: Cut_Emerald_voyager_dither_7
+  - first:
+      213: -8093202466813136274
+    second: Cut_Emerald_voyager_dither_8
+  - first:
+      213: -8468009200597956194
+    second: Cut_Emerald_voyager_dither_9
+  - first:
+      213: 7214628239765716407
+    second: Cut_Emerald_voyager_dither_10
+  - first:
+      213: -36568358459085821
+    second: Cut_Emerald_voyager_dither_11
+  - first:
+      213: -3013629046458915450
+    second: Cut_Emerald_voyager_dither_12
+  - first:
+      213: -5707036939813195505
+    second: Cut_Emerald_voyager_dither_13
+  - first:
+      213: 8624052815627696117
+    second: Cut_Emerald_voyager_dither_14
+  - first:
+      213: 5013998502613673223
+    second: Cut_Emerald_voyager_dither_15
+  - first:
+      213: -7530659189419971916
+    second: Cut_Emerald_voyager_dither_16
+  - first:
+      213: 7838568125362482953
+    second: Cut_Emerald_voyager_dither_17
+  - first:
+      213: 8586839109343169996
+    second: Cut_Emerald_voyager_dither_18
+  - first:
+      213: -8215631901371860377
+    second: Cut_Emerald_voyager_dither_19
+  - first:
+      213: -2463323634532225404
+    second: Cut_Emerald_voyager_dither_20
+  - first:
+      213: -8139495694893647920
+    second: Cut_Emerald_voyager_dither_21
+  - first:
+      213: -7997105079884592993
+    second: Cut_Emerald_voyager_dither_22
+  - first:
+      213: 6772860060485537407
+    second: Cut_Emerald_voyager_dither_23
+  - first:
+      213: 3394645385561378014
+    second: Cut_Emerald_voyager_dither_24
+  - first:
+      213: 4175975089095391425
+    second: Cut_Emerald_voyager_dither_25
+  - first:
+      213: -5178749088945511420
+    second: Cut_Emerald_voyager_dither_26
+  - first:
+      213: -6043054584926727889
+    second: Cut_Emerald_voyager_dither_27
+  - first:
+      213: 2882891831328087522
+    second: Cut_Emerald_voyager_dither_28
+  - first:
+      213: -796431763346935601
+    second: Cut_Emerald_voyager_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 300
+        width: 68
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a6c958db7418cb0800000000000000
+      internalID: -4863527243267413489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_1
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 301
+        width: 69
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2328ebbfaed72c000800000000000000
+      internalID: 54744593681252914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_2
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 301
+        width: 70
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0a40dc8da7d81a0800000000000000
+      internalID: -6805648390315794253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_3
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 301
+        width: 69
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ac2cbf4e34a3bd0800000000000000
+      internalID: -2649730779998664106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_4
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 301
+        width: 70
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da69c4d8ee992b720800000000000000
+      internalID: 2860517963185559213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_5
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 302
+        width: 70
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f34fc1fae3142a40800000000000000
+      internalID: 5342416957768418289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_6
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 301
+        width: 70
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07046b01a163ab430800000000000000
+      internalID: 3799408721217863792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_7
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 301
+        width: 71
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de96883d5174e5780800000000000000
+      internalID: -8692432071709660691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_8
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 205
+        width: 70
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62b94e6c3b2faf80800000000000000
+      internalID: -8093202466813136274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_9
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 205
+        width: 69
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e998e9b5f769b7a80800000000000000
+      internalID: -8468009200597956194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_10
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 204
+        width: 70
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdbcb9c8228f1460800000000000000
+      internalID: 7214628239765716407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_11
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 204
+        width: 69
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ce60095451e7ff0800000000000000
+      internalID: -36568358459085821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_12
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 204
+        width: 67
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685640169507d26d0800000000000000
+      internalID: -3013629046458915450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_13
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 205
+        width: 68
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01f662f3288cc0b0800000000000000
+      internalID: -5707036939813195505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_14
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 205
+        width: 68
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f732b7f75acea770800000000000000
+      internalID: 8624052815627696117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_15
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 205
+        width: 68
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705e0a4a21d459540800000000000000
+      internalID: 5013998502613673223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_16
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 109
+        width: 69
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba671acd59bd7790800000000000000
+      internalID: -7530659189419971916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_17
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 109
+        width: 70
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f2ee3fd2038cc60800000000000000
+      internalID: 7838568125362482953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_18
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 109
+        width: 69
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdc4d7cca49a2770800000000000000
+      internalID: 8586839109343169996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_19
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 109
+        width: 70
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76afc5160563cfd80800000000000000
+      internalID: -8215631901371860377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_20
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 109
+        width: 70
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ee1e4a43480ddd0800000000000000
+      internalID: -2463323634532225404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_21
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 109
+        width: 70
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7fa075ac3ba0f80800000000000000
+      internalID: -8139495694893647920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_22
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 109
+        width: 71
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98c102ec43940190800000000000000
+      internalID: -7997105079884592993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_23
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 109
+        width: 70
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ecba247580efd50800000000000000
+      internalID: 6772860060485537407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_24
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 13
+        width: 69
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc0ec81ef33c1f20800000000000000
+      internalID: 3394645385561378014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_25
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 13
+        width: 71
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c83960e73b04f930800000000000000
+      internalID: 4175975089095391425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_26
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 13
+        width: 69
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404668c44236128b0800000000000000
+      internalID: -5178749088945511420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_27
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 13
+        width: 67
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21952b5fd1c22ca0800000000000000
+      internalID: -6043054584926727889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_28
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 13
+        width: 68
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ed9f2ca8d6120820800000000000000
+      internalID: 2882891831328087522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_dither_29
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 13
+        width: 68
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc03ed9e78182f4f0800000000000000
+      internalID: -796431763346935601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cut_Emerald_voyager_dither_0: -4863527243267413489
+      Cut_Emerald_voyager_dither_1: 54744593681252914
+      Cut_Emerald_voyager_dither_10: 7214628239765716407
+      Cut_Emerald_voyager_dither_11: -36568358459085821
+      Cut_Emerald_voyager_dither_12: -3013629046458915450
+      Cut_Emerald_voyager_dither_13: -5707036939813195505
+      Cut_Emerald_voyager_dither_14: 8624052815627696117
+      Cut_Emerald_voyager_dither_15: 5013998502613673223
+      Cut_Emerald_voyager_dither_16: -7530659189419971916
+      Cut_Emerald_voyager_dither_17: 7838568125362482953
+      Cut_Emerald_voyager_dither_18: 8586839109343169996
+      Cut_Emerald_voyager_dither_19: -8215631901371860377
+      Cut_Emerald_voyager_dither_2: -6805648390315794253
+      Cut_Emerald_voyager_dither_20: -2463323634532225404
+      Cut_Emerald_voyager_dither_21: -8139495694893647920
+      Cut_Emerald_voyager_dither_22: -7997105079884592993
+      Cut_Emerald_voyager_dither_23: 6772860060485537407
+      Cut_Emerald_voyager_dither_24: 3394645385561378014
+      Cut_Emerald_voyager_dither_25: 4175975089095391425
+      Cut_Emerald_voyager_dither_26: -5178749088945511420
+      Cut_Emerald_voyager_dither_27: -6043054584926727889
+      Cut_Emerald_voyager_dither_28: 2882891831328087522
+      Cut_Emerald_voyager_dither_29: -796431763346935601
+      Cut_Emerald_voyager_dither_3: -2649730779998664106
+      Cut_Emerald_voyager_dither_4: 2860517963185559213
+      Cut_Emerald_voyager_dither_5: 5342416957768418289
+      Cut_Emerald_voyager_dither_6: 3799408721217863792
+      Cut_Emerald_voyager_dither_7: -8692432071709660691
+      Cut_Emerald_voyager_dither_8: -8093202466813136274
+      Cut_Emerald_voyager_dither_9: -8468009200597956194
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

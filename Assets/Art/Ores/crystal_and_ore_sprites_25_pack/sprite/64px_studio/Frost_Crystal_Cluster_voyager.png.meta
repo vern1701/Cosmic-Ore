@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 74fe38150db9d6a4d8ae2a2d4c5c9173
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1449303970573061261
+    second: Frost_Crystal_Cluster_voyager_0
+  - first:
+      213: -1371475739305458183
+    second: Frost_Crystal_Cluster_voyager_1
+  - first:
+      213: 1838663557678099269
+    second: Frost_Crystal_Cluster_voyager_2
+  - first:
+      213: 1643513391768570825
+    second: Frost_Crystal_Cluster_voyager_3
+  - first:
+      213: 5657092068554797383
+    second: Frost_Crystal_Cluster_voyager_4
+  - first:
+      213: 231079113480096891
+    second: Frost_Crystal_Cluster_voyager_5
+  - first:
+      213: 9067308128333522612
+    second: Frost_Crystal_Cluster_voyager_6
+  - first:
+      213: 6972161809468645477
+    second: Frost_Crystal_Cluster_voyager_7
+  - first:
+      213: 8091362970176598829
+    second: Frost_Crystal_Cluster_voyager_8
+  - first:
+      213: 6917414963576949186
+    second: Frost_Crystal_Cluster_voyager_9
+  - first:
+      213: -5111464798295913652
+    second: Frost_Crystal_Cluster_voyager_10
+  - first:
+      213: -8958984858487263829
+    second: Frost_Crystal_Cluster_voyager_11
+  - first:
+      213: -4080907005648747360
+    second: Frost_Crystal_Cluster_voyager_12
+  - first:
+      213: 6726129009802099012
+    second: Frost_Crystal_Cluster_voyager_13
+  - first:
+      213: -3069071828230717193
+    second: Frost_Crystal_Cluster_voyager_14
+  - first:
+      213: 3824526143270951336
+    second: Frost_Crystal_Cluster_voyager_15
+  - first:
+      213: -9116630434462574730
+    second: Frost_Crystal_Cluster_voyager_16
+  - first:
+      213: 1289782965971272306
+    second: Frost_Crystal_Cluster_voyager_17
+  - first:
+      213: 4793619863180811607
+    second: Frost_Crystal_Cluster_voyager_18
+  - first:
+      213: -4552761164988332940
+    second: Frost_Crystal_Cluster_voyager_19
+  - first:
+      213: 5581684437327614606
+    second: Frost_Crystal_Cluster_voyager_20
+  - first:
+      213: -1026140445328059788
+    second: Frost_Crystal_Cluster_voyager_21
+  - first:
+      213: -979136597208146801
+    second: Frost_Crystal_Cluster_voyager_22
+  - first:
+      213: -1207074136122762451
+    second: Frost_Crystal_Cluster_voyager_23
+  - first:
+      213: -8466517752681984047
+    second: Frost_Crystal_Cluster_voyager_24
+  - first:
+      213: -743324662975671434
+    second: Frost_Crystal_Cluster_voyager_25
+  - first:
+      213: -3594908690897295530
+    second: Frost_Crystal_Cluster_voyager_26
+  - first:
+      213: -1689209186435052892
+    second: Frost_Crystal_Cluster_voyager_27
+  - first:
+      213: 3667759426412845817
+    second: Frost_Crystal_Cluster_voyager_28
+  - first:
+      213: 7120875432959664221
+    second: Frost_Crystal_Cluster_voyager_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 195
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373fd6ea7b903ebe0800000000000000
+      internalID: -1449303970573061261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_1
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 194
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5c1acd41a87fce0800000000000000
+      internalID: -1371475739305458183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_2
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 194
+        width: 41
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bebd893ce348910800000000000000
+      internalID: 1838663557678099269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 194
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb86fbd8beeec610800000000000000
+      internalID: 1643513391768570825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_4
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 194
+        width: 41
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74173e78347028e40800000000000000
+      internalID: 5657092068554797383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_5
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 195
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c4ef9ba35f43300800000000000000
+      internalID: 231079113480096891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_6
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 195
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6e45ab3bc85dd70800000000000000
+      internalID: 9067308128333522612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_7
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 195
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5606ce1c93812c060800000000000000
+      internalID: 6972161809468645477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 131
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23302260cb4a4070800000000000000
+      internalID: 8091362970176598829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_9
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 131
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9c9f362489fff50800000000000000
+      internalID: 6917414963576949186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_10
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 131
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b88aff8dd6019b0800000000000000
+      internalID: -5111464798295913652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_11
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 130
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad63c9ecba4ba380800000000000000
+      internalID: -8958984858487263829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_12
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 130
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a447ee23b4bd57c0800000000000000
+      internalID: -4080907005648747360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_13
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 130
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44934b6a2b2085d50800000000000000
+      internalID: 6726129009802099012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_14
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 130
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f04620de677865d0800000000000000
+      internalID: -3069071828230717193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_15
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 130
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a91cdb9342731530800000000000000
+      internalID: 3824526143270951336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 66
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677d75dfbe83b7180800000000000000
+      internalID: -9116630434462574730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_17
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 66
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272411426ca36e110800000000000000
+      internalID: 1289782965971272306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_18
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 66
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d162d2edb568240800000000000000
+      internalID: 4793619863180811607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_19
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 66
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4744dad87d751d0c0800000000000000
+      internalID: -4552761164988332940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_20
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 67
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e821d373c60267d40800000000000000
+      internalID: 5581684437327614606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_21
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 67
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4725f82a3ba62c1f0800000000000000
+      internalID: -1026140445328059788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_22
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 67
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8cd2d8d3786962f0800000000000000
+      internalID: -979136597208146801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_23
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 67
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b57d2f77c9f3fe0800000000000000
+      internalID: -1207074136122762451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_24
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 3
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df0ad226f2e08a80800000000000000
+      internalID: -8466517752681984047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_25
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 3
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6735c86482e2fa5f0800000000000000
+      internalID: -743324662975671434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_26
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 3
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6572a1f97915c1ec0800000000000000
+      internalID: -3594908690897295530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_27
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 3
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa463bd139be88e0800000000000000
+      internalID: -1689209186435052892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_28
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 3
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa9de404cf76e230800000000000000
+      internalID: 3667759426412845817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_voyager_29
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 3
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50ed5f6a7e62d260800000000000000
+      internalID: 7120875432959664221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Frost_Crystal_Cluster_voyager_0: -1449303970573061261
+      Frost_Crystal_Cluster_voyager_1: -1371475739305458183
+      Frost_Crystal_Cluster_voyager_10: -5111464798295913652
+      Frost_Crystal_Cluster_voyager_11: -8958984858487263829
+      Frost_Crystal_Cluster_voyager_12: -4080907005648747360
+      Frost_Crystal_Cluster_voyager_13: 6726129009802099012
+      Frost_Crystal_Cluster_voyager_14: -3069071828230717193
+      Frost_Crystal_Cluster_voyager_15: 3824526143270951336
+      Frost_Crystal_Cluster_voyager_16: -9116630434462574730
+      Frost_Crystal_Cluster_voyager_17: 1289782965971272306
+      Frost_Crystal_Cluster_voyager_18: 4793619863180811607
+      Frost_Crystal_Cluster_voyager_19: -4552761164988332940
+      Frost_Crystal_Cluster_voyager_2: 1838663557678099269
+      Frost_Crystal_Cluster_voyager_20: 5581684437327614606
+      Frost_Crystal_Cluster_voyager_21: -1026140445328059788
+      Frost_Crystal_Cluster_voyager_22: -979136597208146801
+      Frost_Crystal_Cluster_voyager_23: -1207074136122762451
+      Frost_Crystal_Cluster_voyager_24: -8466517752681984047
+      Frost_Crystal_Cluster_voyager_25: -743324662975671434
+      Frost_Crystal_Cluster_voyager_26: -3594908690897295530
+      Frost_Crystal_Cluster_voyager_27: -1689209186435052892
+      Frost_Crystal_Cluster_voyager_28: 3667759426412845817
+      Frost_Crystal_Cluster_voyager_29: 7120875432959664221
+      Frost_Crystal_Cluster_voyager_3: 1643513391768570825
+      Frost_Crystal_Cluster_voyager_4: 5657092068554797383
+      Frost_Crystal_Cluster_voyager_5: 231079113480096891
+      Frost_Crystal_Cluster_voyager_6: 9067308128333522612
+      Frost_Crystal_Cluster_voyager_7: 6972161809468645477
+      Frost_Crystal_Cluster_voyager_8: 8091362970176598829
+      Frost_Crystal_Cluster_voyager_9: 6917414963576949186
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

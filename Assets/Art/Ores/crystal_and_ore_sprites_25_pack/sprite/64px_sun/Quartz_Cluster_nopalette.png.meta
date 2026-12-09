@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: b8afc07677299fb4587207d5ce63b41e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -143473402528638367
+    second: Quartz_Cluster_nopalette_0
+  - first:
+      213: 7247757628233638309
+    second: Quartz_Cluster_nopalette_1
+  - first:
+      213: -7485985096416990900
+    second: Quartz_Cluster_nopalette_2
+  - first:
+      213: -6044513778781510189
+    second: Quartz_Cluster_nopalette_3
+  - first:
+      213: -633084161094448133
+    second: Quartz_Cluster_nopalette_4
+  - first:
+      213: 421968228995395322
+    second: Quartz_Cluster_nopalette_5
+  - first:
+      213: 4016414624929183636
+    second: Quartz_Cluster_nopalette_6
+  - first:
+      213: -7269861708190124228
+    second: Quartz_Cluster_nopalette_7
+  - first:
+      213: 4221985786108485329
+    second: Quartz_Cluster_nopalette_8
+  - first:
+      213: -6415800521976162122
+    second: Quartz_Cluster_nopalette_9
+  - first:
+      213: -1621272759008075835
+    second: Quartz_Cluster_nopalette_10
+  - first:
+      213: 4677082325360415523
+    second: Quartz_Cluster_nopalette_11
+  - first:
+      213: -3342744577158474858
+    second: Quartz_Cluster_nopalette_12
+  - first:
+      213: 5977938992206345007
+    second: Quartz_Cluster_nopalette_13
+  - first:
+      213: 2306216304015141563
+    second: Quartz_Cluster_nopalette_14
+  - first:
+      213: 4079075193128230578
+    second: Quartz_Cluster_nopalette_15
+  - first:
+      213: -1778174046430802105
+    second: Quartz_Cluster_nopalette_16
+  - first:
+      213: -8220116907669456193
+    second: Quartz_Cluster_nopalette_17
+  - first:
+      213: -499128450987634833
+    second: Quartz_Cluster_nopalette_18
+  - first:
+      213: 2659888978226408386
+    second: Quartz_Cluster_nopalette_19
+  - first:
+      213: -972177066044135617
+    second: Quartz_Cluster_nopalette_20
+  - first:
+      213: -1701674030241035976
+    second: Quartz_Cluster_nopalette_21
+  - first:
+      213: -8499097215254861582
+    second: Quartz_Cluster_nopalette_22
+  - first:
+      213: 5047529274233230358
+    second: Quartz_Cluster_nopalette_23
+  - first:
+      213: 3885825553972135151
+    second: Quartz_Cluster_nopalette_24
+  - first:
+      213: -4066726004272172840
+    second: Quartz_Cluster_nopalette_25
+  - first:
+      213: 3405649689915326132
+    second: Quartz_Cluster_nopalette_26
+  - first:
+      213: -1070897359366227318
+    second: Quartz_Cluster_nopalette_27
+  - first:
+      213: 956090646345249452
+    second: Quartz_Cluster_nopalette_28
+  - first:
+      213: -2614575832436081249
+    second: Quartz_Cluster_nopalette_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 195
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a509753b7420ef0800000000000000
+      internalID: -143473402528638367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_1
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 195
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a16ef0a925359460800000000000000
+      internalID: 7247757628233638309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_2
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 195
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49623e97307c1890800000000000000
+      internalID: -7485985096416990900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 194
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d526cf4eb29d1ca0800000000000000
+      internalID: -6044513778781510189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_4
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 194
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb0a094f45d637f0800000000000000
+      internalID: -633084161094448133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_5
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 195
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe65cb5ed12bd500800000000000000
+      internalID: 421968228995395322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_6
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 195
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497769d42db2db730800000000000000
+      internalID: 4016414624929183636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_7
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 195
+        width: 38
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37fc153b434c1b90800000000000000
+      internalID: -7269861708190124228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 131
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de9eb314b1879a30800000000000000
+      internalID: 4221985786108485329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_9
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 131
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b858d9ea6f76f6a0800000000000000
+      internalID: -6415800521976162122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_10
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 131
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf5e4bf3051089e0800000000000000
+      internalID: -1621272759008075835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_11
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 131
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3239d5c389558e040800000000000000
+      internalID: 4677082325360415523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_12
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 130
+        width: 46
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6931b97848f2c91d0800000000000000
+      internalID: -3342744577158474858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_13
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 131
+        width: 43
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f237a6747d7e5f250800000000000000
+      internalID: 5977938992206345007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_14
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 131
+        width: 39
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba69087283510020800000000000000
+      internalID: 2306216304015141563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_15
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 131
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be148ab649cb9830800000000000000
+      internalID: 4079075193128230578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_16
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 67
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f4cad3028a257e0800000000000000
+      internalID: -1778174046430802105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_17
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 67
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbafd2a79374ced80800000000000000
+      internalID: -8220116907669456193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_18
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 66
+        width: 43
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f479d715db219f0800000000000000
+      internalID: -499128450987634833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_19
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 66
+        width: 44
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb6929dee2d9e420800000000000000
+      internalID: 2659888978226408386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_20
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 67
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3768a7fb122282f0800000000000000
+      internalID: -972177066044135617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_21
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 67
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839c9ff3c707268e0800000000000000
+      internalID: -1701674030241035976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_22
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 67
+        width: 38
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8e835ec142d0a80800000000000000
+      internalID: -8499097215254861582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_23
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 67
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6149e08c12d6c0640800000000000000
+      internalID: 5047529274233230358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_24
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 3
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe405abd0c93de530800000000000000
+      internalID: 3885825553972135151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_25
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 3
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0738cde361097c0800000000000000
+      internalID: -4066726004272172840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_26
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 3
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be72dc595c434f20800000000000000
+      internalID: 3405649689915326132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_27
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 3
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a721886886321f0800000000000000
+      internalID: -1070897359366227318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_28
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 3
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca27b749067b44d00800000000000000
+      internalID: 956090646345249452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quartz_Cluster_nopalette_29
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 3
+        width: 39
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d735d022927bbd0800000000000000
+      internalID: -2614575832436081249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Quartz_Cluster_nopalette_0: -143473402528638367
+      Quartz_Cluster_nopalette_1: 7247757628233638309
+      Quartz_Cluster_nopalette_10: -1621272759008075835
+      Quartz_Cluster_nopalette_11: 4677082325360415523
+      Quartz_Cluster_nopalette_12: -3342744577158474858
+      Quartz_Cluster_nopalette_13: 5977938992206345007
+      Quartz_Cluster_nopalette_14: 2306216304015141563
+      Quartz_Cluster_nopalette_15: 4079075193128230578
+      Quartz_Cluster_nopalette_16: -1778174046430802105
+      Quartz_Cluster_nopalette_17: -8220116907669456193
+      Quartz_Cluster_nopalette_18: -499128450987634833
+      Quartz_Cluster_nopalette_19: 2659888978226408386
+      Quartz_Cluster_nopalette_2: -7485985096416990900
+      Quartz_Cluster_nopalette_20: -972177066044135617
+      Quartz_Cluster_nopalette_21: -1701674030241035976
+      Quartz_Cluster_nopalette_22: -8499097215254861582
+      Quartz_Cluster_nopalette_23: 5047529274233230358
+      Quartz_Cluster_nopalette_24: 3885825553972135151
+      Quartz_Cluster_nopalette_25: -4066726004272172840
+      Quartz_Cluster_nopalette_26: 3405649689915326132
+      Quartz_Cluster_nopalette_27: -1070897359366227318
+      Quartz_Cluster_nopalette_28: 956090646345249452
+      Quartz_Cluster_nopalette_29: -2614575832436081249
+      Quartz_Cluster_nopalette_3: -6044513778781510189
+      Quartz_Cluster_nopalette_4: -633084161094448133
+      Quartz_Cluster_nopalette_5: 421968228995395322
+      Quartz_Cluster_nopalette_6: 4016414624929183636
+      Quartz_Cluster_nopalette_7: -7269861708190124228
+      Quartz_Cluster_nopalette_8: 4221985786108485329
+      Quartz_Cluster_nopalette_9: -6415800521976162122
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

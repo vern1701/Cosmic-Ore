@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 829bab4e53033a04fa0b1a235d2c1b3a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2996396371760292380
+    second: Frost_Crystal_Cluster_16-bit_dither_0
+  - first:
+      213: -2812141409890994792
+    second: Frost_Crystal_Cluster_16-bit_dither_1
+  - first:
+      213: 3137000013602135788
+    second: Frost_Crystal_Cluster_16-bit_dither_2
+  - first:
+      213: 1094588192517309754
+    second: Frost_Crystal_Cluster_16-bit_dither_3
+  - first:
+      213: -7838568099059349168
+    second: Frost_Crystal_Cluster_16-bit_dither_4
+  - first:
+      213: -4083251805759823155
+    second: Frost_Crystal_Cluster_16-bit_dither_5
+  - first:
+      213: -1797079046681544147
+    second: Frost_Crystal_Cluster_16-bit_dither_6
+  - first:
+      213: -974373781338664935
+    second: Frost_Crystal_Cluster_16-bit_dither_7
+  - first:
+      213: 5661660821747863798
+    second: Frost_Crystal_Cluster_16-bit_dither_8
+  - first:
+      213: 5328535232296849875
+    second: Frost_Crystal_Cluster_16-bit_dither_9
+  - first:
+      213: 4418133011913861628
+    second: Frost_Crystal_Cluster_16-bit_dither_10
+  - first:
+      213: -7659706643288397719
+    second: Frost_Crystal_Cluster_16-bit_dither_11
+  - first:
+      213: -2278716138227709744
+    second: Frost_Crystal_Cluster_16-bit_dither_12
+  - first:
+      213: 6033452180235931856
+    second: Frost_Crystal_Cluster_16-bit_dither_13
+  - first:
+      213: 8457642659003917433
+    second: Frost_Crystal_Cluster_16-bit_dither_14
+  - first:
+      213: -4861627051125469588
+    second: Frost_Crystal_Cluster_16-bit_dither_15
+  - first:
+      213: 2812040046282379682
+    second: Frost_Crystal_Cluster_16-bit_dither_16
+  - first:
+      213: 1965010461752188102
+    second: Frost_Crystal_Cluster_16-bit_dither_17
+  - first:
+      213: -152053866473754643
+    second: Frost_Crystal_Cluster_16-bit_dither_18
+  - first:
+      213: -8287085922094666044
+    second: Frost_Crystal_Cluster_16-bit_dither_19
+  - first:
+      213: 8466592219951516109
+    second: Frost_Crystal_Cluster_16-bit_dither_20
+  - first:
+      213: 5587389097598708536
+    second: Frost_Crystal_Cluster_16-bit_dither_21
+  - first:
+      213: 4864540791332183415
+    second: Frost_Crystal_Cluster_16-bit_dither_22
+  - first:
+      213: -155529379755139812
+    second: Frost_Crystal_Cluster_16-bit_dither_23
+  - first:
+      213: 4942383112834972085
+    second: Frost_Crystal_Cluster_16-bit_dither_24
+  - first:
+      213: 6113632120281813762
+    second: Frost_Crystal_Cluster_16-bit_dither_25
+  - first:
+      213: -8727092292506919836
+    second: Frost_Crystal_Cluster_16-bit_dither_26
+  - first:
+      213: -1241504826841357597
+    second: Frost_Crystal_Cluster_16-bit_dither_27
+  - first:
+      213: 5574715064940636127
+    second: Frost_Crystal_Cluster_16-bit_dither_28
+  - first:
+      213: 3772917084450283453
+    second: Frost_Crystal_Cluster_16-bit_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 195
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12aa01ef96559920800000000000000
+      internalID: 2996396371760292380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_1
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 194
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895f74d794449f8d0800000000000000
+      internalID: -2812141409890994792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_2
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 194
+        width: 41
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee962f44ecd88b20800000000000000
+      internalID: 3137000013602135788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 194
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35c4566922c03f00800000000000000
+      internalID: 1094588192517309754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_4
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 194
+        width: 41
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059cbdb28dfc73390800000000000000
+      internalID: -7838568099059349168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_5
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 195
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2a63ddd106557c0800000000000000
+      internalID: -4083251805759823155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_6
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 195
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2abf3dd02e7f07e0800000000000000
+      internalID: -1797079046681544147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_7
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 195
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910dad455345a72f0800000000000000
+      internalID: -974373781338664935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 131
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f017074582429e40800000000000000
+      internalID: 5661660821747863798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_9
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 131
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1153edf82c2f940800000000000000
+      internalID: 5328535232296849875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_10
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 131
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf96d89e09c505d30800000000000000
+      internalID: 4418133011913861628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_11
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 130
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968681b046143b590800000000000000
+      internalID: -7659706643288397719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_12
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 130
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8ccf4debf5060e0800000000000000
+      internalID: -2278716138227709744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_13
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 130
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0d4449ac02bb350800000000000000
+      internalID: 6033452180235931856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_14
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 130
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9746e1710359f5570800000000000000
+      internalID: 8457642659003917433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_15
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 130
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e8c3b74f7088cb0800000000000000
+      internalID: -4861627051125469588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 66
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a195d4f58f560720800000000000000
+      internalID: 2812040046282379682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_17
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 66
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc5aa89a9e154b10800000000000000
+      internalID: 1965010461752188102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_18
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 66
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def6b1660dbc3edf0800000000000000
+      internalID: -152053866473754643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_19
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 66
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce286eb24b5efc80800000000000000
+      internalID: -8287085922094666044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_20
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 67
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9cb4024c06f7570800000000000000
+      internalID: 8466592219951516109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_21
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 67
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83be240f7c46a8d40800000000000000
+      internalID: 5587389097598708536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_22
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 67
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d90c68312528340800000000000000
+      internalID: 4864540791332183415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_23
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 67
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1dde876ad277ddf0800000000000000
+      internalID: -155529379755139812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_24
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 3
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9fa68514fd69440800000000000000
+      internalID: 4942383112834972085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_25
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 3
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203d0d0a50cf7d450800000000000000
+      internalID: 6113632120281813762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_26
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 3
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c531f4cc323e680800000000000000
+      internalID: -8727092292506919836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_27
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 3
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2203110f945cee0800000000000000
+      internalID: -1241504826841357597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_28
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 3
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd72ec1c0dd5d5d40800000000000000
+      internalID: 5574715064940636127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frost_Crystal_Cluster_16-bit_dither_29
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 3
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf59a939181c5430800000000000000
+      internalID: 3772917084450283453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Frost_Crystal_Cluster_16-bit_dither_0: 2996396371760292380
+      Frost_Crystal_Cluster_16-bit_dither_1: -2812141409890994792
+      Frost_Crystal_Cluster_16-bit_dither_10: 4418133011913861628
+      Frost_Crystal_Cluster_16-bit_dither_11: -7659706643288397719
+      Frost_Crystal_Cluster_16-bit_dither_12: -2278716138227709744
+      Frost_Crystal_Cluster_16-bit_dither_13: 6033452180235931856
+      Frost_Crystal_Cluster_16-bit_dither_14: 8457642659003917433
+      Frost_Crystal_Cluster_16-bit_dither_15: -4861627051125469588
+      Frost_Crystal_Cluster_16-bit_dither_16: 2812040046282379682
+      Frost_Crystal_Cluster_16-bit_dither_17: 1965010461752188102
+      Frost_Crystal_Cluster_16-bit_dither_18: -152053866473754643
+      Frost_Crystal_Cluster_16-bit_dither_19: -8287085922094666044
+      Frost_Crystal_Cluster_16-bit_dither_2: 3137000013602135788
+      Frost_Crystal_Cluster_16-bit_dither_20: 8466592219951516109
+      Frost_Crystal_Cluster_16-bit_dither_21: 5587389097598708536
+      Frost_Crystal_Cluster_16-bit_dither_22: 4864540791332183415
+      Frost_Crystal_Cluster_16-bit_dither_23: -155529379755139812
+      Frost_Crystal_Cluster_16-bit_dither_24: 4942383112834972085
+      Frost_Crystal_Cluster_16-bit_dither_25: 6113632120281813762
+      Frost_Crystal_Cluster_16-bit_dither_26: -8727092292506919836
+      Frost_Crystal_Cluster_16-bit_dither_27: -1241504826841357597
+      Frost_Crystal_Cluster_16-bit_dither_28: 5574715064940636127
+      Frost_Crystal_Cluster_16-bit_dither_29: 3772917084450283453
+      Frost_Crystal_Cluster_16-bit_dither_3: 1094588192517309754
+      Frost_Crystal_Cluster_16-bit_dither_4: -7838568099059349168
+      Frost_Crystal_Cluster_16-bit_dither_5: -4083251805759823155
+      Frost_Crystal_Cluster_16-bit_dither_6: -1797079046681544147
+      Frost_Crystal_Cluster_16-bit_dither_7: -974373781338664935
+      Frost_Crystal_Cluster_16-bit_dither_8: 5661660821747863798
+      Frost_Crystal_Cluster_16-bit_dither_9: 5328535232296849875
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

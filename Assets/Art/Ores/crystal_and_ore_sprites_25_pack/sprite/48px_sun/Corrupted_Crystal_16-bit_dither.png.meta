@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: cb7b55acaa972df45a70219b63c39fa5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3769645567568627352
+    second: Corrupted_Crystal_16-bit_dither_0
+  - first:
+      213: -3429543104722620230
+    second: Corrupted_Crystal_16-bit_dither_1
+  - first:
+      213: -8328566442933623285
+    second: Corrupted_Crystal_16-bit_dither_2
+  - first:
+      213: -4985495945233491048
+    second: Corrupted_Crystal_16-bit_dither_3
+  - first:
+      213: 2327096284795918074
+    second: Corrupted_Crystal_16-bit_dither_4
+  - first:
+      213: 8498044002653659710
+    second: Corrupted_Crystal_16-bit_dither_5
+  - first:
+      213: 8807712378376748662
+    second: Corrupted_Crystal_16-bit_dither_6
+  - first:
+      213: 4974186916041022106
+    second: Corrupted_Crystal_16-bit_dither_7
+  - first:
+      213: 6565252050283493051
+    second: Corrupted_Crystal_16-bit_dither_8
+  - first:
+      213: 5670669908928725379
+    second: Corrupted_Crystal_16-bit_dither_9
+  - first:
+      213: 7663517365256387781
+    second: Corrupted_Crystal_16-bit_dither_10
+  - first:
+      213: 1543833899025038618
+    second: Corrupted_Crystal_16-bit_dither_11
+  - first:
+      213: 2583212190484541670
+    second: Corrupted_Crystal_16-bit_dither_12
+  - first:
+      213: -7214856958097548654
+    second: Corrupted_Crystal_16-bit_dither_13
+  - first:
+      213: -4997963023382774401
+    second: Corrupted_Crystal_16-bit_dither_14
+  - first:
+      213: -2397152363547895966
+    second: Corrupted_Crystal_16-bit_dither_15
+  - first:
+      213: 5611190203389153559
+    second: Corrupted_Crystal_16-bit_dither_16
+  - first:
+      213: -3762258651637779201
+    second: Corrupted_Crystal_16-bit_dither_17
+  - first:
+      213: -7937003350077467585
+    second: Corrupted_Crystal_16-bit_dither_18
+  - first:
+      213: -3933588990210781828
+    second: Corrupted_Crystal_16-bit_dither_19
+  - first:
+      213: -494468719228668800
+    second: Corrupted_Crystal_16-bit_dither_20
+  - first:
+      213: -822394266801259079
+    second: Corrupted_Crystal_16-bit_dither_21
+  - first:
+      213: -197917140198806859
+    second: Corrupted_Crystal_16-bit_dither_22
+  - first:
+      213: -2991935176266652140
+    second: Corrupted_Crystal_16-bit_dither_23
+  - first:
+      213: -4164596352794668701
+    second: Corrupted_Crystal_16-bit_dither_24
+  - first:
+      213: -957644053908688469
+    second: Corrupted_Crystal_16-bit_dither_25
+  - first:
+      213: 4712372410537214600
+    second: Corrupted_Crystal_16-bit_dither_26
+  - first:
+      213: -6051926905315012649
+    second: Corrupted_Crystal_16-bit_dither_27
+  - first:
+      213: 8463933359827766851
+    second: Corrupted_Crystal_16-bit_dither_28
+  - first:
+      213: 1276295192129567957
+    second: Corrupted_Crystal_16-bit_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 146
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86932f724578fabc0800000000000000
+      internalID: -3769645567568627352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 146
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab03e1d77b0d760d0800000000000000
+      internalID: -3429543104722620230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 146
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06e3b062fcfa6c80800000000000000
+      internalID: -8328566442933623285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_3
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 146
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b15332ad5ffcab0800000000000000
+      internalID: -4985495945233491048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_4
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 146
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af65465ddb18b4020800000000000000
+      internalID: 2327096284795918074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_5
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 146
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e326fcfeefd1fe570800000000000000
+      internalID: 8498044002653659710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_6
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 146
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ef4fc2eb74b3a70800000000000000
+      internalID: 8807712378376748662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_7
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 146
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a550155acd70540800000000000000
+      internalID: 4974186916041022106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_8
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 98
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb67d0e94f57c1b50800000000000000
+      internalID: 6565252050283493051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_9
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 98
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3818138dc3442be40800000000000000
+      internalID: 5670669908928725379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_10
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 98
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ccf42ec0784a5a60800000000000000
+      internalID: 7663517365256387781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_11
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 98
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1df79760cccc6510800000000000000
+      internalID: 1543833899025038618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_12
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 98
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e03a410dc969d320800000000000000
+      internalID: 2583212190484541670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_13
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 98
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a175392ddafdb90800000000000000
+      internalID: -7214856958097548654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_14
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 98
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d7bbe4c1ba3aab0800000000000000
+      internalID: -4997963023382774401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_15
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 98
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2675d3240aa9bbed0800000000000000
+      internalID: -2397152363547895966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 50
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7119928b2c3fedd40800000000000000
+      internalID: 5611190203389153559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_17
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 50
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff47dfb80b5c9cbc0800000000000000
+      internalID: -3762258651637779201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_18
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 50
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f341c8151891ad190800000000000000
+      internalID: -7937003350077467585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_19
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 50
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d491a87a51969c0800000000000000
+      internalID: -3933588990210781828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_20
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 50
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08435d5d15b4329f0800000000000000
+      internalID: -494468719228668800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_21
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 50
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd3ef585c44694f0800000000000000
+      internalID: -822394266801259079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_22
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 50
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba2d7bd86bd04df0800000000000000
+      internalID: -197917140198806859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_23
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 50
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41661a32fc28a76d0800000000000000
+      internalID: -2991935176266652140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_24
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 2
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36159ce9ea16436c0800000000000000
+      internalID: -4164596352794668701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_25
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 2
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1f1898ec3c5b2f0800000000000000
+      internalID: -957644053908688469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_26
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 2
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8820c6b7db5b56140800000000000000
+      internalID: 4712372410537214600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_27
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 2
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dfc11a4b8c330ca0800000000000000
+      internalID: -6051926905315012649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_28
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 2
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ecc130c8ee57570800000000000000
+      internalID: 8463933359827766851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corrupted_Crystal_16-bit_dither_29
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 2
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dcfb6317bf46b110800000000000000
+      internalID: 1276295192129567957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Corrupted_Crystal_16-bit_dither_0: -3769645567568627352
+      Corrupted_Crystal_16-bit_dither_1: -3429543104722620230
+      Corrupted_Crystal_16-bit_dither_10: 7663517365256387781
+      Corrupted_Crystal_16-bit_dither_11: 1543833899025038618
+      Corrupted_Crystal_16-bit_dither_12: 2583212190484541670
+      Corrupted_Crystal_16-bit_dither_13: -7214856958097548654
+      Corrupted_Crystal_16-bit_dither_14: -4997963023382774401
+      Corrupted_Crystal_16-bit_dither_15: -2397152363547895966
+      Corrupted_Crystal_16-bit_dither_16: 5611190203389153559
+      Corrupted_Crystal_16-bit_dither_17: -3762258651637779201
+      Corrupted_Crystal_16-bit_dither_18: -7937003350077467585
+      Corrupted_Crystal_16-bit_dither_19: -3933588990210781828
+      Corrupted_Crystal_16-bit_dither_2: -8328566442933623285
+      Corrupted_Crystal_16-bit_dither_20: -494468719228668800
+      Corrupted_Crystal_16-bit_dither_21: -822394266801259079
+      Corrupted_Crystal_16-bit_dither_22: -197917140198806859
+      Corrupted_Crystal_16-bit_dither_23: -2991935176266652140
+      Corrupted_Crystal_16-bit_dither_24: -4164596352794668701
+      Corrupted_Crystal_16-bit_dither_25: -957644053908688469
+      Corrupted_Crystal_16-bit_dither_26: 4712372410537214600
+      Corrupted_Crystal_16-bit_dither_27: -6051926905315012649
+      Corrupted_Crystal_16-bit_dither_28: 8463933359827766851
+      Corrupted_Crystal_16-bit_dither_29: 1276295192129567957
+      Corrupted_Crystal_16-bit_dither_3: -4985495945233491048
+      Corrupted_Crystal_16-bit_dither_4: 2327096284795918074
+      Corrupted_Crystal_16-bit_dither_5: 8498044002653659710
+      Corrupted_Crystal_16-bit_dither_6: 8807712378376748662
+      Corrupted_Crystal_16-bit_dither_7: 4974186916041022106
+      Corrupted_Crystal_16-bit_dither_8: 6565252050283493051
+      Corrupted_Crystal_16-bit_dither_9: 5670669908928725379
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

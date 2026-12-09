@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 452dbafd09f272c4ebd6dc5bc268b013
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4191894223065560004
+    second: Emerald_Spikes_voyager_0
+  - first:
+      213: -6150517548294452669
+    second: Emerald_Spikes_voyager_1
+  - first:
+      213: -28109809372203691
+    second: Emerald_Spikes_voyager_2
+  - first:
+      213: -5195269415866774404
+    second: Emerald_Spikes_voyager_3
+  - first:
+      213: -2509849287389122387
+    second: Emerald_Spikes_voyager_4
+  - first:
+      213: 6032100175288046911
+    second: Emerald_Spikes_voyager_5
+  - first:
+      213: 8284811476882488272
+    second: Emerald_Spikes_voyager_6
+  - first:
+      213: -7149322159498605188
+    second: Emerald_Spikes_voyager_7
+  - first:
+      213: 5054694979739511022
+    second: Emerald_Spikes_voyager_8
+  - first:
+      213: 5713285329905785990
+    second: Emerald_Spikes_voyager_9
+  - first:
+      213: 3505558113873878858
+    second: Emerald_Spikes_voyager_10
+  - first:
+      213: 967857638218310267
+    second: Emerald_Spikes_voyager_11
+  - first:
+      213: 7891757567992618442
+    second: Emerald_Spikes_voyager_12
+  - first:
+      213: -2208635498308425376
+    second: Emerald_Spikes_voyager_13
+  - first:
+      213: -1691195572922972716
+    second: Emerald_Spikes_voyager_14
+  - first:
+      213: 7698250638872696773
+    second: Emerald_Spikes_voyager_15
+  - first:
+      213: -5039064040473559925
+    second: Emerald_Spikes_voyager_16
+  - first:
+      213: 8129216291259481937
+    second: Emerald_Spikes_voyager_17
+  - first:
+      213: 3282801855181626327
+    second: Emerald_Spikes_voyager_18
+  - first:
+      213: 7987179068688435321
+    second: Emerald_Spikes_voyager_19
+  - first:
+      213: -5363146409410419948
+    second: Emerald_Spikes_voyager_20
+  - first:
+      213: -6981064521699742521
+    second: Emerald_Spikes_voyager_21
+  - first:
+      213: -2356608406540937455
+    second: Emerald_Spikes_voyager_22
+  - first:
+      213: -3083389719375583076
+    second: Emerald_Spikes_voyager_23
+  - first:
+      213: -2882390588078624206
+    second: Emerald_Spikes_voyager_24
+  - first:
+      213: 1022066975382948003
+    second: Emerald_Spikes_voyager_25
+  - first:
+      213: -44121544399795256
+    second: Emerald_Spikes_voyager_26
+  - first:
+      213: 3156543697944216712
+    second: Emerald_Spikes_voyager_27
+  - first:
+      213: 6988120505013674876
+    second: Emerald_Spikes_voyager_28
+  - first:
+      213: -8664377170459142394
+    second: Emerald_Spikes_voyager_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 292
+        width: 50
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3b5d516999c2a30800000000000000
+      internalID: 4191894223065560004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_1
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 292
+        width: 52
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a4a1d60e8f4aaa0800000000000000
+      internalID: -6150517548294452669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_2
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 292
+        width: 51
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5557aadf6422c9ff0800000000000000
+      internalID: -28109809372203691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_3
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 292
+        width: 50
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c4fc2fdf1b6e7b0800000000000000
+      internalID: -5195269415866774404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_4
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 291
+        width: 50
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da07761fe593b2dd0800000000000000
+      internalID: -2509849287389122387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_5
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 292
+        width: 49
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f359d95662356b350800000000000000
+      internalID: 6032100175288046911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_6
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 292
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dbf8a6b42099f270800000000000000
+      internalID: 8284811476882488272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_7
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 292
+        width: 49
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7dc14aef5188cc90800000000000000
+      internalID: -7149322159498605188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_8
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 196
+        width: 50
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8e25b9d42e52640800000000000000
+      internalID: 5054694979739511022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_9
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 196
+        width: 50
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c1c7dbcbaa94f40800000000000000
+      internalID: 5713285329905785990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_10
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 196
+        width: 52
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fd0f4088e36a030800000000000000
+      internalID: 3505558113873878858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_11
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 196
+        width: 54
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72a62fd4658e6d00800000000000000
+      internalID: 967857638218310267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_12
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 196
+        width: 54
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd53bd12b7258d60800000000000000
+      internalID: 7891757567992618442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_13
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 197
+        width: 53
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069220557b95951e0800000000000000
+      internalID: -2208635498308425376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_14
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 197
+        width: 52
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d58636369aa788e0800000000000000
+      internalID: -1691195572922972716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_15
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 196
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c75ee14b2ea5da60800000000000000
+      internalID: 7698250638872696773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_16
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 100
+        width: 52
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8cf02b04f5a11ab0800000000000000
+      internalID: -5039064040473559925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_17
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 100
+        width: 51
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ff6de7527c0d070800000000000000
+      internalID: 8129216291259481937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_18
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 100
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db181ee4eade8d20800000000000000
+      internalID: 3282801855181626327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_19
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 100
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9780c9a8b0928de60800000000000000
+      internalID: 7987179068688435321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_20
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 99
+        width: 49
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4132eac71c64295b0800000000000000
+      internalID: -5363146409410419948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_21
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 100
+        width: 48
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc21060ec64e1f90800000000000000
+      internalID: -6981064521699742521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_22
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 100
+        width: 49
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1179d6dd325ab4fd0800000000000000
+      internalID: -2356608406540937455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_23
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 100
+        width: 50
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98e68003699535d0800000000000000
+      internalID: -3083389719375583076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_24
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 4
+        width: 50
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232f4ad1801bff7d0800000000000000
+      internalID: -2882390588078624206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_25
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 3
+        width: 52
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8cb5cbf7c1f2e00800000000000000
+      internalID: 1022066975382948003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_26
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 3
+        width: 54
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbcb1b60bf336ff0800000000000000
+      internalID: -44121544399795256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_27
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 3
+        width: 54
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88486f9e4cb4ecb20800000000000000
+      internalID: 3156543697944216712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_28
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 3
+        width: 54
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73a6fc139acaf060800000000000000
+      internalID: 6988120505013674876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_29
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 4
+        width: 52
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60757ca8ed2f1c780800000000000000
+      internalID: -8664377170459142394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Emerald_Spikes_voyager_0: 4191894223065560004
+      Emerald_Spikes_voyager_1: -6150517548294452669
+      Emerald_Spikes_voyager_10: 3505558113873878858
+      Emerald_Spikes_voyager_11: 967857638218310267
+      Emerald_Spikes_voyager_12: 7891757567992618442
+      Emerald_Spikes_voyager_13: -2208635498308425376
+      Emerald_Spikes_voyager_14: -1691195572922972716
+      Emerald_Spikes_voyager_15: 7698250638872696773
+      Emerald_Spikes_voyager_16: -5039064040473559925
+      Emerald_Spikes_voyager_17: 8129216291259481937
+      Emerald_Spikes_voyager_18: 3282801855181626327
+      Emerald_Spikes_voyager_19: 7987179068688435321
+      Emerald_Spikes_voyager_2: -28109809372203691
+      Emerald_Spikes_voyager_20: -5363146409410419948
+      Emerald_Spikes_voyager_21: -6981064521699742521
+      Emerald_Spikes_voyager_22: -2356608406540937455
+      Emerald_Spikes_voyager_23: -3083389719375583076
+      Emerald_Spikes_voyager_24: -2882390588078624206
+      Emerald_Spikes_voyager_25: 1022066975382948003
+      Emerald_Spikes_voyager_26: -44121544399795256
+      Emerald_Spikes_voyager_27: 3156543697944216712
+      Emerald_Spikes_voyager_28: 6988120505013674876
+      Emerald_Spikes_voyager_29: -8664377170459142394
+      Emerald_Spikes_voyager_3: -5195269415866774404
+      Emerald_Spikes_voyager_4: -2509849287389122387
+      Emerald_Spikes_voyager_5: 6032100175288046911
+      Emerald_Spikes_voyager_6: 8284811476882488272
+      Emerald_Spikes_voyager_7: -7149322159498605188
+      Emerald_Spikes_voyager_8: 5054694979739511022
+      Emerald_Spikes_voyager_9: 5713285329905785990
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

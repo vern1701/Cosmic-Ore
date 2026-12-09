@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 7163cf58930641243944c1952c694676
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6317655655811050903
+    second: Mana_Crystal_nopalette_0
+  - first:
+      213: 3990689714420777562
+    second: Mana_Crystal_nopalette_1
+  - first:
+      213: 8159508492398484739
+    second: Mana_Crystal_nopalette_2
+  - first:
+      213: -4743630317836858611
+    second: Mana_Crystal_nopalette_3
+  - first:
+      213: 5773974601317089123
+    second: Mana_Crystal_nopalette_4
+  - first:
+      213: 4643469417468660918
+    second: Mana_Crystal_nopalette_5
+  - first:
+      213: 1572691291655989226
+    second: Mana_Crystal_nopalette_6
+  - first:
+      213: 5181815613352967472
+    second: Mana_Crystal_nopalette_7
+  - first:
+      213: -7799154144500527873
+    second: Mana_Crystal_nopalette_8
+  - first:
+      213: 2696451208787202467
+    second: Mana_Crystal_nopalette_9
+  - first:
+      213: -7479641348192596609
+    second: Mana_Crystal_nopalette_10
+  - first:
+      213: -4451485189483783159
+    second: Mana_Crystal_nopalette_11
+  - first:
+      213: -6962858902563123657
+    second: Mana_Crystal_nopalette_12
+  - first:
+      213: -2647689501594928153
+    second: Mana_Crystal_nopalette_13
+  - first:
+      213: -1948215781958838934
+    second: Mana_Crystal_nopalette_14
+  - first:
+      213: 7817520322230836807
+    second: Mana_Crystal_nopalette_15
+  - first:
+      213: 2668215708759815282
+    second: Mana_Crystal_nopalette_16
+  - first:
+      213: -3875045680669538509
+    second: Mana_Crystal_nopalette_17
+  - first:
+      213: 1105079206725860534
+    second: Mana_Crystal_nopalette_18
+  - first:
+      213: 7935299368435236225
+    second: Mana_Crystal_nopalette_19
+  - first:
+      213: -5541888860973848450
+    second: Mana_Crystal_nopalette_20
+  - first:
+      213: 2003508440791373329
+    second: Mana_Crystal_nopalette_21
+  - first:
+      213: 5570002777116060575
+    second: Mana_Crystal_nopalette_22
+  - first:
+      213: 7992941458489917017
+    second: Mana_Crystal_nopalette_23
+  - first:
+      213: 4344465119787962650
+    second: Mana_Crystal_nopalette_24
+  - first:
+      213: 7861908206101486006
+    second: Mana_Crystal_nopalette_25
+  - first:
+      213: 6248782967133712729
+    second: Mana_Crystal_nopalette_26
+  - first:
+      213: 2128322895512945169
+    second: Mana_Crystal_nopalette_27
+  - first:
+      213: 7358488382992729992
+    second: Mana_Crystal_nopalette_28
+  - first:
+      213: -4694150729730899159
+    second: Mana_Crystal_nopalette_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 292
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79dead9b852dca750800000000000000
+      internalID: 6317655655811050903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_1
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 293
+        width: 56
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a520bd4d627c16730800000000000000
+      internalID: 3990689714420777562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_2
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 292
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30dd13f2eb56c3170800000000000000
+      internalID: 8159508492398484739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_3
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 292
+        width: 60
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b8f87db5d3b2eb0800000000000000
+      internalID: -4743630317836858611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_4
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 292
+        width: 61
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ff1adde47412050800000000000000
+      internalID: 5773974601317089123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_5
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 292
+        width: 60
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc0c9145dae07040800000000000000
+      internalID: 4643469417468660918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_6
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 292
+        width: 59
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae76184b56253d510800000000000000
+      internalID: 1572691291655989226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_7
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 293
+        width: 55
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03df97d88d189e740800000000000000
+      internalID: 5181815613352967472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_8
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 196
+        width: 54
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcc78490a6d3c390800000000000000
+      internalID: -7799154144500527873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_9
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 196
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a11fe58618bb6520800000000000000
+      internalID: 2696451208787202467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_10
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 196
+        width: 58
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d08a992d9f23890800000000000000
+      internalID: -7479641348192596609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_11
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 195
+        width: 59
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c18ed1ec52932c0800000000000000
+      internalID: -4451485189483783159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_12
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 195
+        width: 57
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e0f8b08b4fe5f90800000000000000
+      internalID: -6962858902563123657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_13
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 196
+        width: 56
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb37e52d64814bd0800000000000000
+      internalID: -2647689501594928153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_14
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 197
+        width: 55
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a659882811c86f4e0800000000000000
+      internalID: -1948215781958838934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_15
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 197
+        width: 56
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e57f660596d7c60800000000000000
+      internalID: 7817520322230836807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_16
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 101
+        width: 57
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274feb0ec08670520800000000000000
+      internalID: 2668215708759815282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_17
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 100
+        width: 56
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337c74bfb72193ac0800000000000000
+      internalID: -3875045680669538509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_18
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 99
+        width: 60
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcb09dfea7065f00800000000000000
+      internalID: 1105079206725860534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_19
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 100
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18db6f98bb8df1e60800000000000000
+      internalID: 7935299368435236225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_20
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 100
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78a5f071714713b0800000000000000
+      internalID: -5541888860973848450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_21
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 101
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116ddd5df44edcb10800000000000000
+      internalID: 2003508440791373329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_22
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 100
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b21ffb300ac4d40800000000000000
+      internalID: 5570002777116060575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_23
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 100
+        width: 54
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95eb8c778e1acee60800000000000000
+      internalID: 7992941458489917017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_24
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 4
+        width: 56
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11590c2204aa4c30800000000000000
+      internalID: 4344465119787962650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_25
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 4
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b95869fbdb1b1d60800000000000000
+      internalID: 7861908206101486006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_26
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 4
+        width: 59
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951348a400328b650800000000000000
+      internalID: 6248782967133712729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_27
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 3
+        width: 57
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112416aa562598d10800000000000000
+      internalID: 2128322895512945169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_28
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 3
+        width: 56
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887ce18823a9e1660800000000000000
+      internalID: 7358488382992729992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_nopalette_29
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 3
+        width: 55
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923cf3038c60bdeb0800000000000000
+      internalID: -4694150729730899159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mana_Crystal_nopalette_0: 6317655655811050903
+      Mana_Crystal_nopalette_1: 3990689714420777562
+      Mana_Crystal_nopalette_10: -7479641348192596609
+      Mana_Crystal_nopalette_11: -4451485189483783159
+      Mana_Crystal_nopalette_12: -6962858902563123657
+      Mana_Crystal_nopalette_13: -2647689501594928153
+      Mana_Crystal_nopalette_14: -1948215781958838934
+      Mana_Crystal_nopalette_15: 7817520322230836807
+      Mana_Crystal_nopalette_16: 2668215708759815282
+      Mana_Crystal_nopalette_17: -3875045680669538509
+      Mana_Crystal_nopalette_18: 1105079206725860534
+      Mana_Crystal_nopalette_19: 7935299368435236225
+      Mana_Crystal_nopalette_2: 8159508492398484739
+      Mana_Crystal_nopalette_20: -5541888860973848450
+      Mana_Crystal_nopalette_21: 2003508440791373329
+      Mana_Crystal_nopalette_22: 5570002777116060575
+      Mana_Crystal_nopalette_23: 7992941458489917017
+      Mana_Crystal_nopalette_24: 4344465119787962650
+      Mana_Crystal_nopalette_25: 7861908206101486006
+      Mana_Crystal_nopalette_26: 6248782967133712729
+      Mana_Crystal_nopalette_27: 2128322895512945169
+      Mana_Crystal_nopalette_28: 7358488382992729992
+      Mana_Crystal_nopalette_29: -4694150729730899159
+      Mana_Crystal_nopalette_3: -4743630317836858611
+      Mana_Crystal_nopalette_4: 5773974601317089123
+      Mana_Crystal_nopalette_5: 4643469417468660918
+      Mana_Crystal_nopalette_6: 1572691291655989226
+      Mana_Crystal_nopalette_7: 5181815613352967472
+      Mana_Crystal_nopalette_8: -7799154144500527873
+      Mana_Crystal_nopalette_9: 2696451208787202467
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

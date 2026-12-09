@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: d5627664f3d94b64392faff8db8a7949
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7296121930637991015
+    second: Cut_Ruby_nopalette_0
+  - first:
+      213: -1680199258850870695
+    second: Cut_Ruby_nopalette_1
+  - first:
+      213: -3192245316014367142
+    second: Cut_Ruby_nopalette_2
+  - first:
+      213: 6321794277767818284
+    second: Cut_Ruby_nopalette_3
+  - first:
+      213: 8726091139096090199
+    second: Cut_Ruby_nopalette_4
+  - first:
+      213: -3801991897229565791
+    second: Cut_Ruby_nopalette_5
+  - first:
+      213: 1152059483795170755
+    second: Cut_Ruby_nopalette_6
+  - first:
+      213: -1319638725510383344
+    second: Cut_Ruby_nopalette_7
+  - first:
+      213: 6086870198991454774
+    second: Cut_Ruby_nopalette_8
+  - first:
+      213: 3672041238154641517
+    second: Cut_Ruby_nopalette_9
+  - first:
+      213: -7532495415981680658
+    second: Cut_Ruby_nopalette_10
+  - first:
+      213: 3785824943118652244
+    second: Cut_Ruby_nopalette_11
+  - first:
+      213: 1883140919857286361
+    second: Cut_Ruby_nopalette_12
+  - first:
+      213: -8699790899568791319
+    second: Cut_Ruby_nopalette_13
+  - first:
+      213: 3085113756898423522
+    second: Cut_Ruby_nopalette_14
+  - first:
+      213: -7886493360893837233
+    second: Cut_Ruby_nopalette_15
+  - first:
+      213: -8021312944351473153
+    second: Cut_Ruby_nopalette_16
+  - first:
+      213: 1909741739219064089
+    second: Cut_Ruby_nopalette_17
+  - first:
+      213: -1377425692732646997
+    second: Cut_Ruby_nopalette_18
+  - first:
+      213: 817393227326145874
+    second: Cut_Ruby_nopalette_19
+  - first:
+      213: -8088457926603043565
+    second: Cut_Ruby_nopalette_20
+  - first:
+      213: -233851884526769902
+    second: Cut_Ruby_nopalette_21
+  - first:
+      213: 4143501469859046298
+    second: Cut_Ruby_nopalette_22
+  - first:
+      213: -3063389842847955235
+    second: Cut_Ruby_nopalette_23
+  - first:
+      213: 5185104176721673885
+    second: Cut_Ruby_nopalette_24
+  - first:
+      213: 4192528813195718841
+    second: Cut_Ruby_nopalette_25
+  - first:
+      213: -2509852466311137620
+    second: Cut_Ruby_nopalette_26
+  - first:
+      213: 4190278120509698494
+    second: Cut_Ruby_nopalette_27
+  - first:
+      213: -1436083349961416776
+    second: Cut_Ruby_nopalette_28
+  - first:
+      213: -791921616041060945
+    second: Cut_Ruby_nopalette_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 297
+        width: 74
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993a266b2c7feba90800000000000000
+      internalID: -7296121930637991015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_1
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 298
+        width: 70
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ab1581dabbea8e0800000000000000
+      internalID: -1680199258850870695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_2
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 297
+        width: 68
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e1f0f5ccdd2b3d0800000000000000
+      internalID: -3192245316014367142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_3
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 296
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ca27db6668bb750800000000000000
+      internalID: 6321794277767818284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_4
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 296
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756918f78ad491970800000000000000
+      internalID: 8726091139096090199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_5
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 296
+        width: 65
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0e7b6638c9c3bc0800000000000000
+      internalID: -3801991897229565791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_6
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 295
+        width: 68
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c52bb32fffecff00800000000000000
+      internalID: 1152059483795170755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_7
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 296
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019ba162293bfade0800000000000000
+      internalID: -1319638725510383344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_8
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 200
+        width: 65
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6320cc44238e87450800000000000000
+      internalID: 6086870198991454774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_9
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 201
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d600bc00d06b5f230800000000000000
+      internalID: 3672041238154641517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_10
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 201
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7572af353377790800000000000000
+      internalID: -7532495415981680658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_11
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 202
+        width: 71
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45396644ab3f98430800000000000000
+      internalID: 3785824943118652244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_12
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 202
+        width: 71
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc881670b2422a10800000000000000
+      internalID: 1883140919857286361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_13
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 202
+        width: 74
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e0b6033542244780800000000000000
+      internalID: -8699790899568791319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_14
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 202
+        width: 75
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2f993cd9680da20800000000000000
+      internalID: 3085113756898423522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_15
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 202
+        width: 74
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40427c921c8d8290800000000000000
+      internalID: -7886493360893837233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_16
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 106
+        width: 70
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff110b730629ea090800000000000000
+      internalID: -8021312944351473153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_17
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 106
+        width: 68
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91593ea5ef3c08a10800000000000000
+      internalID: 1909741739219064089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_18
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 106
+        width: 67
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba99c2061a662ece0800000000000000
+      internalID: -1377425692732646997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_19
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 106
+        width: 67
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255c59c3fc6f75b00800000000000000
+      internalID: 817393227326145874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_20
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 105
+        width: 65
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d0228ce5600cf80800000000000000
+      internalID: -8088457926603043565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_21
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 105
+        width: 68
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219e9b433f031ccf0800000000000000
+      internalID: -233851884526769902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_22
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 105
+        width: 68
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93e14532aca08930800000000000000
+      internalID: 4143501469859046298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_23
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 105
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd602802b27ac75d0800000000000000
+      internalID: -3063389842847955235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_24
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 9
+        width: 67
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9eb3e0e6c035f740800000000000000
+      internalID: 5185104176721673885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_25
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 9
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0fe1d1ebade2a30800000000000000
+      internalID: 4192528813195718841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_26
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 9
+        width: 71
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6f2eaca763b2dd0800000000000000
+      internalID: -2509852466311137620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_27
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 9
+        width: 72
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb17213efbbd62a30800000000000000
+      internalID: 4190278120509698494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_28
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 9
+        width: 74
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf52b94dc1021ce0800000000000000
+      internalID: -1436083349961416776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_nopalette_29
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 9
+        width: 75
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa55be96c778205f0800000000000000
+      internalID: -791921616041060945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cut_Ruby_nopalette_0: -7296121930637991015
+      Cut_Ruby_nopalette_1: -1680199258850870695
+      Cut_Ruby_nopalette_10: -7532495415981680658
+      Cut_Ruby_nopalette_11: 3785824943118652244
+      Cut_Ruby_nopalette_12: 1883140919857286361
+      Cut_Ruby_nopalette_13: -8699790899568791319
+      Cut_Ruby_nopalette_14: 3085113756898423522
+      Cut_Ruby_nopalette_15: -7886493360893837233
+      Cut_Ruby_nopalette_16: -8021312944351473153
+      Cut_Ruby_nopalette_17: 1909741739219064089
+      Cut_Ruby_nopalette_18: -1377425692732646997
+      Cut_Ruby_nopalette_19: 817393227326145874
+      Cut_Ruby_nopalette_2: -3192245316014367142
+      Cut_Ruby_nopalette_20: -8088457926603043565
+      Cut_Ruby_nopalette_21: -233851884526769902
+      Cut_Ruby_nopalette_22: 4143501469859046298
+      Cut_Ruby_nopalette_23: -3063389842847955235
+      Cut_Ruby_nopalette_24: 5185104176721673885
+      Cut_Ruby_nopalette_25: 4192528813195718841
+      Cut_Ruby_nopalette_26: -2509852466311137620
+      Cut_Ruby_nopalette_27: 4190278120509698494
+      Cut_Ruby_nopalette_28: -1436083349961416776
+      Cut_Ruby_nopalette_29: -791921616041060945
+      Cut_Ruby_nopalette_3: 6321794277767818284
+      Cut_Ruby_nopalette_4: 8726091139096090199
+      Cut_Ruby_nopalette_5: -3801991897229565791
+      Cut_Ruby_nopalette_6: 1152059483795170755
+      Cut_Ruby_nopalette_7: -1319638725510383344
+      Cut_Ruby_nopalette_8: 6086870198991454774
+      Cut_Ruby_nopalette_9: 3672041238154641517
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

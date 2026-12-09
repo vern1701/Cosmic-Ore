@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 5de12b72e50337246ba23e9e1cdba2d4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5978325671213924791
+    second: Gold_Ingot_voyager_dither_0
+  - first:
+      213: 5312076393770097966
+    second: Gold_Ingot_voyager_dither_1
+  - first:
+      213: 6058825249265576695
+    second: Gold_Ingot_voyager_dither_2
+  - first:
+      213: -8544120955954397033
+    second: Gold_Ingot_voyager_dither_3
+  - first:
+      213: 2232168443010663176
+    second: Gold_Ingot_voyager_dither_4
+  - first:
+      213: 7105341643250492458
+    second: Gold_Ingot_voyager_dither_5
+  - first:
+      213: 4553794586277515107
+    second: Gold_Ingot_voyager_dither_6
+  - first:
+      213: 1864585969567443662
+    second: Gold_Ingot_voyager_dither_7
+  - first:
+      213: -8437914366344063005
+    second: Gold_Ingot_voyager_dither_8
+  - first:
+      213: -5459542750305213306
+    second: Gold_Ingot_voyager_dither_9
+  - first:
+      213: 8523949825199548281
+    second: Gold_Ingot_voyager_dither_10
+  - first:
+      213: 2946623970639218890
+    second: Gold_Ingot_voyager_dither_11
+  - first:
+      213: 8988773719223650467
+    second: Gold_Ingot_voyager_dither_12
+  - first:
+      213: 6790709308012369388
+    second: Gold_Ingot_voyager_dither_13
+  - first:
+      213: 4141827418256465243
+    second: Gold_Ingot_voyager_dither_14
+  - first:
+      213: 6879122834189962157
+    second: Gold_Ingot_voyager_dither_15
+  - first:
+      213: -2903371345989370167
+    second: Gold_Ingot_voyager_dither_16
+  - first:
+      213: -2454584117770306783
+    second: Gold_Ingot_voyager_dither_17
+  - first:
+      213: -8798208409768458896
+    second: Gold_Ingot_voyager_dither_18
+  - first:
+      213: 167821725930767832
+    second: Gold_Ingot_voyager_dither_19
+  - first:
+      213: 4807960829082487280
+    second: Gold_Ingot_voyager_dither_20
+  - first:
+      213: 4806747039903285334
+    second: Gold_Ingot_voyager_dither_21
+  - first:
+      213: -1165696520633553112
+    second: Gold_Ingot_voyager_dither_22
+  - first:
+      213: 1020284486032132091
+    second: Gold_Ingot_voyager_dither_23
+  - first:
+      213: 8456649092325201359
+    second: Gold_Ingot_voyager_dither_24
+  - first:
+      213: -3134193439746076732
+    second: Gold_Ingot_voyager_dither_25
+  - first:
+      213: -1033303316072371965
+    second: Gold_Ingot_voyager_dither_26
+  - first:
+      213: -3950449347832975051
+    second: Gold_Ingot_voyager_dither_27
+  - first:
+      213: 3653422145662334608
+    second: Gold_Ingot_voyager_dither_28
+  - first:
+      213: -7286491561093740775
+    second: Gold_Ingot_voyager_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 202
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ef1bff978b80da0800000000000000
+      internalID: -5978325671213924791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 202
+        width: 46
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d9766e55948b940800000000000000
+      internalID: 5312076393770097966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_2
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 201
+        width: 49
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa64a29675451450800000000000000
+      internalID: 6058825249265576695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_3
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 201
+        width: 53
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7900e5e524f2d6980800000000000000
+      internalID: -8544120955954397033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_4
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 201
+        width: 55
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 803cc745f514afe10800000000000000
+      internalID: 2232168443010663176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_5
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 202
+        width: 55
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a246cbd249e3b9260800000000000000
+      internalID: 7105341643250492458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_6
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 202
+        width: 53
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f0b279c04523f30800000000000000
+      internalID: 4553794586277515107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_7
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 203
+        width: 51
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecaae317f0750e910800000000000000
+      internalID: 1864585969567443662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_8
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 139
+        width: 52
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e795ecf69186ea80800000000000000
+      internalID: -8437914366344063005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_9
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 138
+        width: 53
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 684aff36bcecb34b0800000000000000
+      internalID: -5459542750305213306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_10
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 138
+        width: 54
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977a54644372b4670800000000000000
+      internalID: 8523949825199548281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_11
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 137
+        width: 54
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac80a90b3e284e820800000000000000
+      internalID: 2946623970639218890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_12
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 137
+        width: 52
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a841b4b21a8ebc70800000000000000
+      internalID: 8988773719223650467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_13
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 137
+        width: 50
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5140d03227d3e50800000000000000
+      internalID: 6790709308012369388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 138
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d5622b71aba7930800000000000000
+      internalID: 4141827418256465243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_15
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 138
+        width: 44
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabcb2245cd877f50800000000000000
+      internalID: 6879122834189962157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 74
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce714fb42725b7d0800000000000000
+      internalID: -2903371345989370167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_17
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 73
+        width: 49
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b3cf4ffb09fedd0800000000000000
+      internalID: -2454584117770306783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_18
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 73
+        width: 53
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07585e3f01c76e580800000000000000
+      internalID: -8798208409768458896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 73
+        width: 55
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d542b778f8345200800000000000000
+      internalID: 167821725930767832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_20
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 74
+        width: 55
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9447f76ee49b240800000000000000
+      internalID: 4807960829082487280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_21
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 74
+        width: 53
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650889e27fef4b240800000000000000
+      internalID: 4806747039903285334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_22
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 75
+        width: 51
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f6abbc03d92dfe0800000000000000
+      internalID: -1165696520633553112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_23
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 75
+        width: 52
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf789c79557c82e00800000000000000
+      internalID: 1020284486032132091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 11
+        width: 53
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc55c225b8d0c5570800000000000000
+      internalID: 8456649092325201359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_25
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 10
+        width: 54
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf43961cab1184d0800000000000000
+      internalID: -3134193439746076732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_26
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 9
+        width: 54
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309e544db18f8a1f0800000000000000
+      internalID: -1033303316072371965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_27
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 9
+        width: 52
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531fd3f9f3f2d29c0800000000000000
+      internalID: -3950449347832975051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_28
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 9
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096bfb6b51093b230800000000000000
+      internalID: 3653422145662334608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_dither_29
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 10
+        width: 48
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917402ad78e21ea90800000000000000
+      internalID: -7286491561093740775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gold_Ingot_voyager_dither_0: -5978325671213924791
+      Gold_Ingot_voyager_dither_1: 5312076393770097966
+      Gold_Ingot_voyager_dither_10: 8523949825199548281
+      Gold_Ingot_voyager_dither_11: 2946623970639218890
+      Gold_Ingot_voyager_dither_12: 8988773719223650467
+      Gold_Ingot_voyager_dither_13: 6790709308012369388
+      Gold_Ingot_voyager_dither_14: 4141827418256465243
+      Gold_Ingot_voyager_dither_15: 6879122834189962157
+      Gold_Ingot_voyager_dither_16: -2903371345989370167
+      Gold_Ingot_voyager_dither_17: -2454584117770306783
+      Gold_Ingot_voyager_dither_18: -8798208409768458896
+      Gold_Ingot_voyager_dither_19: 167821725930767832
+      Gold_Ingot_voyager_dither_2: 6058825249265576695
+      Gold_Ingot_voyager_dither_20: 4807960829082487280
+      Gold_Ingot_voyager_dither_21: 4806747039903285334
+      Gold_Ingot_voyager_dither_22: -1165696520633553112
+      Gold_Ingot_voyager_dither_23: 1020284486032132091
+      Gold_Ingot_voyager_dither_24: 8456649092325201359
+      Gold_Ingot_voyager_dither_25: -3134193439746076732
+      Gold_Ingot_voyager_dither_26: -1033303316072371965
+      Gold_Ingot_voyager_dither_27: -3950449347832975051
+      Gold_Ingot_voyager_dither_28: 3653422145662334608
+      Gold_Ingot_voyager_dither_29: -7286491561093740775
+      Gold_Ingot_voyager_dither_3: -8544120955954397033
+      Gold_Ingot_voyager_dither_4: 2232168443010663176
+      Gold_Ingot_voyager_dither_5: 7105341643250492458
+      Gold_Ingot_voyager_dither_6: 4553794586277515107
+      Gold_Ingot_voyager_dither_7: 1864585969567443662
+      Gold_Ingot_voyager_dither_8: -8437914366344063005
+      Gold_Ingot_voyager_dither_9: -5459542750305213306
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

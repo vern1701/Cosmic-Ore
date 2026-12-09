@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: f265b881cee981a4590fc6f12e252c0a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9005314310530511181
+    second: Iron_Ingot_voyager_0
+  - first:
+      213: 9112775004627502328
+    second: Iron_Ingot_voyager_1
+  - first:
+      213: 5113430608219795814
+    second: Iron_Ingot_voyager_2
+  - first:
+      213: -4577998235512506809
+    second: Iron_Ingot_voyager_3
+  - first:
+      213: -4827168792146306046
+    second: Iron_Ingot_voyager_4
+  - first:
+      213: 5416686063069859386
+    second: Iron_Ingot_voyager_5
+  - first:
+      213: 7777809551306542370
+    second: Iron_Ingot_voyager_6
+  - first:
+      213: -5871976427854588722
+    second: Iron_Ingot_voyager_7
+  - first:
+      213: 1651664991496107103
+    second: Iron_Ingot_voyager_8
+  - first:
+      213: -4557028129285137305
+    second: Iron_Ingot_voyager_9
+  - first:
+      213: -8781934163770339049
+    second: Iron_Ingot_voyager_10
+  - first:
+      213: -874255533649593215
+    second: Iron_Ingot_voyager_11
+  - first:
+      213: -6103198196878566015
+    second: Iron_Ingot_voyager_12
+  - first:
+      213: 79579700795228697
+    second: Iron_Ingot_voyager_13
+  - first:
+      213: -8595994447634282333
+    second: Iron_Ingot_voyager_14
+  - first:
+      213: 3520268957443653397
+    second: Iron_Ingot_voyager_15
+  - first:
+      213: 7196708286964973288
+    second: Iron_Ingot_voyager_16
+  - first:
+      213: -7776730261950949046
+    second: Iron_Ingot_voyager_17
+  - first:
+      213: -7637507270111706958
+    second: Iron_Ingot_voyager_18
+  - first:
+      213: 5126889713130057582
+    second: Iron_Ingot_voyager_19
+  - first:
+      213: -307995417898986795
+    second: Iron_Ingot_voyager_20
+  - first:
+      213: -4043628814739588765
+    second: Iron_Ingot_voyager_21
+  - first:
+      213: 6059420524475013743
+    second: Iron_Ingot_voyager_22
+  - first:
+      213: -7563018264741830308
+    second: Iron_Ingot_voyager_23
+  - first:
+      213: 665787844233540309
+    second: Iron_Ingot_voyager_24
+  - first:
+      213: -7910977426026558804
+    second: Iron_Ingot_voyager_25
+  - first:
+      213: -8354181908955551159
+    second: Iron_Ingot_voyager_26
+  - first:
+      213: 2867083486444675742
+    second: Iron_Ingot_voyager_27
+  - first:
+      213: -1267359421830852819
+    second: Iron_Ingot_voyager_28
+  - first:
+      213: 7314848451727796489
+    second: Iron_Ingot_voyager_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 308
+        width: 82
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41b9e937ad49fc70800000000000000
+      internalID: 9005314310530511181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_1
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 308
+        width: 85
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f481ecc594177e70800000000000000
+      internalID: 9112775004627502328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_2
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 306
+        width: 85
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661fc8acb0e86f640800000000000000
+      internalID: 5113430608219795814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_3
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 304
+        width: 84
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74679ed2cdea770c0800000000000000
+      internalID: -4577998235512506809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_4
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 303
+        width: 78
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c94491f83720db0800000000000000
+      internalID: -4827168792146306046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_5
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 302
+        width: 72
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e8619864feb2b40800000000000000
+      internalID: 5416686063069859386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_6
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 302
+        width: 64
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d444c049450fb60800000000000000
+      internalID: 7777809551306542370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_7
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 302
+        width: 56
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec49248cc8c828ea0800000000000000
+      internalID: -5871976427854588722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_8
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 206
+        width: 57
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54f2121f84ebe610800000000000000
+      internalID: 1651664991496107103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_9
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 206
+        width: 64
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c1f728f0f22c0c0800000000000000
+      internalID: -4557028129285137305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_10
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 206
+        width: 74
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7111a9f186d402680800000000000000
+      internalID: -8781934163770339049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_11
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 206
+        width: 81
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c75e169350ed3f0800000000000000
+      internalID: -874255533649593215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_12
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 207
+        width: 85
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d9f3973951d4ba0800000000000000
+      internalID: -6103198196878566015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_13
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 209
+        width: 87
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9124b35f059ba1100800000000000000
+      internalID: 79579700795228697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_14
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 211
+        width: 87
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a84789e794e4b880800000000000000
+      internalID: -8595994447634282333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_15
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 213
+        width: 82
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f734237f18ad030800000000000000
+      internalID: 3520268957443653397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_16
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 115
+        width: 85
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee38a4ae08dfd360800000000000000
+      internalID: 7196708286964973288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_17
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 113
+        width: 85
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4912669701831490800000000000000
+      internalID: -7776730261950949046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_18
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 111
+        width: 84
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b047836a9f120690800000000000000
+      internalID: -7637507270111706958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_19
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 110
+        width: 78
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fa8b9d70f562740800000000000000
+      internalID: 5126889713130057582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_20
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 109
+        width: 72
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2deab9cc7c9bbf0800000000000000
+      internalID: -307995417898986795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_21
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 109
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369b9ed540522e7c0800000000000000
+      internalID: -4043628814739588765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_22
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 110
+        width: 56
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a5b02ecd2671450800000000000000
+      internalID: 6059420524475013743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_23
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 110
+        width: 57
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51a54475f2ca0790800000000000000
+      internalID: -7563018264741830308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_24
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 14
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2305f448a5d3900800000000000000
+      internalID: 665787844233540309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_25
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 14
+        width: 74
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa8d87f1ff863290800000000000000
+      internalID: -7910977426026558804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_26
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 15
+        width: 81
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94aa5bfe0dbff0c80800000000000000
+      internalID: -8354181908955551159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_27
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 17
+        width: 85
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e926cee8d3de9c720800000000000000
+      internalID: 2867083486444675742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_28
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 18
+        width: 87
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f0703125f696ee0800000000000000
+      internalID: -1267359421830852819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_29
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 20
+        width: 87
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9092d0f39ef838560800000000000000
+      internalID: 7314848451727796489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Iron_Ingot_voyager_0: 9005314310530511181
+      Iron_Ingot_voyager_1: 9112775004627502328
+      Iron_Ingot_voyager_10: -8781934163770339049
+      Iron_Ingot_voyager_11: -874255533649593215
+      Iron_Ingot_voyager_12: -6103198196878566015
+      Iron_Ingot_voyager_13: 79579700795228697
+      Iron_Ingot_voyager_14: -8595994447634282333
+      Iron_Ingot_voyager_15: 3520268957443653397
+      Iron_Ingot_voyager_16: 7196708286964973288
+      Iron_Ingot_voyager_17: -7776730261950949046
+      Iron_Ingot_voyager_18: -7637507270111706958
+      Iron_Ingot_voyager_19: 5126889713130057582
+      Iron_Ingot_voyager_2: 5113430608219795814
+      Iron_Ingot_voyager_20: -307995417898986795
+      Iron_Ingot_voyager_21: -4043628814739588765
+      Iron_Ingot_voyager_22: 6059420524475013743
+      Iron_Ingot_voyager_23: -7563018264741830308
+      Iron_Ingot_voyager_24: 665787844233540309
+      Iron_Ingot_voyager_25: -7910977426026558804
+      Iron_Ingot_voyager_26: -8354181908955551159
+      Iron_Ingot_voyager_27: 2867083486444675742
+      Iron_Ingot_voyager_28: -1267359421830852819
+      Iron_Ingot_voyager_29: 7314848451727796489
+      Iron_Ingot_voyager_3: -4577998235512506809
+      Iron_Ingot_voyager_4: -4827168792146306046
+      Iron_Ingot_voyager_5: 5416686063069859386
+      Iron_Ingot_voyager_6: 7777809551306542370
+      Iron_Ingot_voyager_7: -5871976427854588722
+      Iron_Ingot_voyager_8: 1651664991496107103
+      Iron_Ingot_voyager_9: -4557028129285137305
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

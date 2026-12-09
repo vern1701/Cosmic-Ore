@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 406b187e13d49574fa993842c8509bc0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3478135208702330810
+    second: Cut_Ruby_voyager_0
+  - first:
+      213: -8247240154540628920
+    second: Cut_Ruby_voyager_1
+  - first:
+      213: 4624438160756347066
+    second: Cut_Ruby_voyager_2
+  - first:
+      213: 616248708867240464
+    second: Cut_Ruby_voyager_3
+  - first:
+      213: 5722523911383827311
+    second: Cut_Ruby_voyager_4
+  - first:
+      213: 4871284797528351871
+    second: Cut_Ruby_voyager_5
+  - first:
+      213: -8381472862353293163
+    second: Cut_Ruby_voyager_6
+  - first:
+      213: -3618860319979420229
+    second: Cut_Ruby_voyager_7
+  - first:
+      213: 5352222475038150561
+    second: Cut_Ruby_voyager_8
+  - first:
+      213: -269103648300138372
+    second: Cut_Ruby_voyager_9
+  - first:
+      213: 8521311850772271192
+    second: Cut_Ruby_voyager_10
+  - first:
+      213: 727446582982257219
+    second: Cut_Ruby_voyager_11
+  - first:
+      213: 8087296168838326113
+    second: Cut_Ruby_voyager_12
+  - first:
+      213: 4522273204653547790
+    second: Cut_Ruby_voyager_13
+  - first:
+      213: 2511539913481324371
+    second: Cut_Ruby_voyager_14
+  - first:
+      213: -197526850394881807
+    second: Cut_Ruby_voyager_15
+  - first:
+      213: 164258012220697001
+    second: Cut_Ruby_voyager_16
+  - first:
+      213: 5948309243192632015
+    second: Cut_Ruby_voyager_17
+  - first:
+      213: 7183774623577635756
+    second: Cut_Ruby_voyager_18
+  - first:
+      213: -1926388515435724221
+    second: Cut_Ruby_voyager_19
+  - first:
+      213: -8182415562907201333
+    second: Cut_Ruby_voyager_20
+  - first:
+      213: 1483758026161765123
+    second: Cut_Ruby_voyager_21
+  - first:
+      213: -9207011951425651308
+    second: Cut_Ruby_voyager_22
+  - first:
+      213: 1283431180604112679
+    second: Cut_Ruby_voyager_23
+  - first:
+      213: -4069003113070821984
+    second: Cut_Ruby_voyager_24
+  - first:
+      213: -4112890766437472873
+    second: Cut_Ruby_voyager_25
+  - first:
+      213: 7141323986349510435
+    second: Cut_Ruby_voyager_26
+  - first:
+      213: 42499642671244701
+    second: Cut_Ruby_voyager_27
+  - first:
+      213: 1535334682231356810
+    second: Cut_Ruby_voyager_28
+  - first:
+      213: 3713460551228637257
+    second: Cut_Ruby_voyager_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 198
+        width: 50
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab74b7b5b81d44030800000000000000
+      internalID: 3478135208702330810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_1
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 198
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844a44376caeb8d80800000000000000
+      internalID: -8247240154540628920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 198
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab094a1810e4d2040800000000000000
+      internalID: 4624438160756347066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_3
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 197
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01233598fea5d8800800000000000000
+      internalID: 616248708867240464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_4
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 197
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6346bc9d2d7a6f40800000000000000
+      internalID: 5722523911383827311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_5
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 197
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f742074d6b74a9340800000000000000
+      internalID: 4871284797528351871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_6
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 197
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5900bd0b6d60fab80800000000000000
+      internalID: -8381472862353293163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_7
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 197
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5ced766b937cdc0800000000000000
+      internalID: -3618860319979420229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 133
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afc287dbf9e64a40800000000000000
+      internalID: 5352222475038150561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_9
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 134
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c700f4b58a3f34cf0800000000000000
+      internalID: -269103648300138372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_10
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 134
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8509b9dfaf7c14670800000000000000
+      internalID: 8521311850772271192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_11
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 134
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34aaab320d8681a00800000000000000
+      internalID: 727446582982257219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_12
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 134
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1676cf86409db3070800000000000000
+      internalID: 8087296168838326113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_13
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 134
+        width: 49
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0164a4058752ce30800000000000000
+      internalID: 4522273204653547790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_14
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 134
+        width: 50
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357054e9e38cad220800000000000000
+      internalID: 2511539913481324371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_15
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 134
+        width: 50
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f08c98406e324df0800000000000000
+      internalID: -197526850394881807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_16
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 70
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a92de5bacf874200800000000000000
+      internalID: 164258012220697001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_17
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 70
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc26baebdb3ac8250800000000000000
+      internalID: 5948309243192632015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_18
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 70
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab7fc875f4e1b360800000000000000
+      internalID: 7183774623577635756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_19
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 70
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342cf060ad71445e0800000000000000
+      internalID: -1926388515435724221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_20
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 70
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0d948d568327e80800000000000000
+      internalID: -8182415562907201333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_21
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 70
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30bb102401e579410800000000000000
+      internalID: 1483758026161765123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_22
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 70
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d7f78396f1a3080800000000000000
+      internalID: -9207011951425651308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_23
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 70
+        width: 45
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f719ddbd9afc110800000000000000
+      internalID: 1283431180604112679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_24
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 6
+        width: 45
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad74772a3ff787c0800000000000000
+      internalID: -4069003113070821984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_25
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 6
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795a28293a31ce6c0800000000000000
+      internalID: -4112890766437472873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_26
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 6
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fc65844541b1360800000000000000
+      internalID: 7141323986349510435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_27
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 6
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d952088233df69000800000000000000
+      internalID: 42499642671244701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_28
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 6
+        width: 49
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8dbcb942ca9e4510800000000000000
+      internalID: 1535334682231356810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_29
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 6
+        width: 51
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940c86352bcd88330800000000000000
+      internalID: 3713460551228637257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cut_Ruby_voyager_0: 3478135208702330810
+      Cut_Ruby_voyager_1: -8247240154540628920
+      Cut_Ruby_voyager_10: 8521311850772271192
+      Cut_Ruby_voyager_11: 727446582982257219
+      Cut_Ruby_voyager_12: 8087296168838326113
+      Cut_Ruby_voyager_13: 4522273204653547790
+      Cut_Ruby_voyager_14: 2511539913481324371
+      Cut_Ruby_voyager_15: -197526850394881807
+      Cut_Ruby_voyager_16: 164258012220697001
+      Cut_Ruby_voyager_17: 5948309243192632015
+      Cut_Ruby_voyager_18: 7183774623577635756
+      Cut_Ruby_voyager_19: -1926388515435724221
+      Cut_Ruby_voyager_2: 4624438160756347066
+      Cut_Ruby_voyager_20: -8182415562907201333
+      Cut_Ruby_voyager_21: 1483758026161765123
+      Cut_Ruby_voyager_22: -9207011951425651308
+      Cut_Ruby_voyager_23: 1283431180604112679
+      Cut_Ruby_voyager_24: -4069003113070821984
+      Cut_Ruby_voyager_25: -4112890766437472873
+      Cut_Ruby_voyager_26: 7141323986349510435
+      Cut_Ruby_voyager_27: 42499642671244701
+      Cut_Ruby_voyager_28: 1535334682231356810
+      Cut_Ruby_voyager_29: 3713460551228637257
+      Cut_Ruby_voyager_3: 616248708867240464
+      Cut_Ruby_voyager_4: 5722523911383827311
+      Cut_Ruby_voyager_5: 4871284797528351871
+      Cut_Ruby_voyager_6: -8381472862353293163
+      Cut_Ruby_voyager_7: -3618860319979420229
+      Cut_Ruby_voyager_8: 5352222475038150561
+      Cut_Ruby_voyager_9: -269103648300138372
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: da1437b6970184b47ba50bbbb4860ea9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4754639099460637853
+    second: Citrine_Geode_16-bit_dither_0
+  - first:
+      213: -7621476561437387544
+    second: Citrine_Geode_16-bit_dither_1
+  - first:
+      213: -7063242637876936125
+    second: Citrine_Geode_16-bit_dither_2
+  - first:
+      213: -1108008480502034146
+    second: Citrine_Geode_16-bit_dither_3
+  - first:
+      213: -2845417715840275967
+    second: Citrine_Geode_16-bit_dither_4
+  - first:
+      213: 4855890740195603951
+    second: Citrine_Geode_16-bit_dither_5
+  - first:
+      213: -6317278087299264156
+    second: Citrine_Geode_16-bit_dither_6
+  - first:
+      213: -1505189122687846506
+    second: Citrine_Geode_16-bit_dither_7
+  - first:
+      213: 3228807812480437597
+    second: Citrine_Geode_16-bit_dither_8
+  - first:
+      213: -433502191860274435
+    second: Citrine_Geode_16-bit_dither_9
+  - first:
+      213: 3589145518357855139
+    second: Citrine_Geode_16-bit_dither_10
+  - first:
+      213: -32190511236442401
+    second: Citrine_Geode_16-bit_dither_11
+  - first:
+      213: -762644202998901414
+    second: Citrine_Geode_16-bit_dither_12
+  - first:
+      213: -3245678055466998326
+    second: Citrine_Geode_16-bit_dither_13
+  - first:
+      213: 5634465564552704925
+    second: Citrine_Geode_16-bit_dither_14
+  - first:
+      213: 7514669935749608622
+    second: Citrine_Geode_16-bit_dither_15
+  - first:
+      213: 6240244661503950297
+    second: Citrine_Geode_16-bit_dither_16
+  - first:
+      213: 3917780717961929978
+    second: Citrine_Geode_16-bit_dither_17
+  - first:
+      213: 8276960468884251079
+    second: Citrine_Geode_16-bit_dither_18
+  - first:
+      213: 2622330966910986074
+    second: Citrine_Geode_16-bit_dither_19
+  - first:
+      213: -2834718080560763290
+    second: Citrine_Geode_16-bit_dither_20
+  - first:
+      213: 2938175781281598389
+    second: Citrine_Geode_16-bit_dither_21
+  - first:
+      213: 2480412608096426192
+    second: Citrine_Geode_16-bit_dither_22
+  - first:
+      213: -7124430043156141713
+    second: Citrine_Geode_16-bit_dither_23
+  - first:
+      213: 7822438567984203492
+    second: Citrine_Geode_16-bit_dither_24
+  - first:
+      213: 5278667111042951974
+    second: Citrine_Geode_16-bit_dither_25
+  - first:
+      213: 3919590768659994262
+    second: Citrine_Geode_16-bit_dither_26
+  - first:
+      213: 6587570757589116609
+    second: Citrine_Geode_16-bit_dither_27
+  - first:
+      213: 5027616093315514229
+    second: Citrine_Geode_16-bit_dither_28
+  - first:
+      213: -6580844460040259342
+    second: Citrine_Geode_16-bit_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 297
+        width: 66
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94d88ed11fdbf140800000000000000
+      internalID: 4754639099460637853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 298
+        width: 69
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e41f8b92731b3690800000000000000
+      internalID: -7621476561437387544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_2
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 298
+        width: 72
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342c3f65e325afd90800000000000000
+      internalID: -7063242637876936125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_3
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 298
+        width: 75
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e115e8f48209f90f0800000000000000
+      internalID: -1108008480502034146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_4
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 298
+        width: 75
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10aacb1c9ab0388d0800000000000000
+      internalID: -2845417715840275967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_5
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 298
+        width: 75
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5b77d86e6936340800000000000000
+      internalID: 4855890740195603951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_6
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 300
+        width: 74
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4611b2bcc058458a0800000000000000
+      internalID: -6317278087299264156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_7
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 300
+        width: 73
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697b86eb77e7c1be0800000000000000
+      internalID: -1505189122687846506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 203
+        width: 73
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d07e639970fcc20800000000000000
+      internalID: 3228807812480437597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_9
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 202
+        width: 72
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfaa0d4ad04ebf9f0800000000000000
+      internalID: -433502191860274435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_10
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 202
+        width: 70
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3abb7e435d43fc130800000000000000
+      internalID: 3589145518357855139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_11
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 202
+        width: 70
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd61d9c86e2ad8ff0800000000000000
+      internalID: -32190511236442401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_12
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 201
+        width: 69
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a555d36532b8a65f0800000000000000
+      internalID: -762644202998901414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_13
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 202
+        width: 68
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5eb90410905f2d0800000000000000
+      internalID: -3245678055466998326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_14
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 202
+        width: 68
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93b55a0494a13e40800000000000000
+      internalID: 5634465564552704925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_15
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 202
+        width: 66
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4b9acfd78794860800000000000000
+      internalID: 7514669935749608622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 107
+        width: 69
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd7878157dc99650800000000000000
+      internalID: 6240244661503950297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_17
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 107
+        width: 72
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4eef14ec0ce5630800000000000000
+      internalID: 3917780717961929978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_18
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 107
+        width: 75
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1ebc771bbadd270800000000000000
+      internalID: 8276960468884251079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_19
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 107
+        width: 75
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a576c36ee14646420800000000000000
+      internalID: 2622330966910986074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_20
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 107
+        width: 75
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e6cc9bcee09a8d0800000000000000
+      internalID: -2834718080560763290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_21
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 107
+        width: 74
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb02f25e4f76c820800000000000000
+      internalID: 2938175781281598389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_22
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 107
+        width: 73
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8dcf110223c6220800000000000000
+      internalID: 2480412608096426192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_23
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 107
+        width: 73
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69ae826f90f02d90800000000000000
+      internalID: -7124430043156141713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_24
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 11
+        width: 72
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6830abe62ee8c60800000000000000
+      internalID: 7822438567984203492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_25
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 11
+        width: 70
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ba04915c7914940800000000000000
+      internalID: 5278667111042951974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_26
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 11
+        width: 70
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69611e6890f256630800000000000000
+      internalID: 3919590768659994262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_27
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 10
+        width: 69
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6a9da93b0cb6b50800000000000000
+      internalID: 6587570757589116609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_28
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 10
+        width: 68
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fbb1d033ea5c540800000000000000
+      internalID: 5027616093315514229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_16-bit_dither_29
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 10
+        width: 68
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8f33594d42ca4a0800000000000000
+      internalID: -6580844460040259342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Citrine_Geode_16-bit_dither_0: 4754639099460637853
+      Citrine_Geode_16-bit_dither_1: -7621476561437387544
+      Citrine_Geode_16-bit_dither_10: 3589145518357855139
+      Citrine_Geode_16-bit_dither_11: -32190511236442401
+      Citrine_Geode_16-bit_dither_12: -762644202998901414
+      Citrine_Geode_16-bit_dither_13: -3245678055466998326
+      Citrine_Geode_16-bit_dither_14: 5634465564552704925
+      Citrine_Geode_16-bit_dither_15: 7514669935749608622
+      Citrine_Geode_16-bit_dither_16: 6240244661503950297
+      Citrine_Geode_16-bit_dither_17: 3917780717961929978
+      Citrine_Geode_16-bit_dither_18: 8276960468884251079
+      Citrine_Geode_16-bit_dither_19: 2622330966910986074
+      Citrine_Geode_16-bit_dither_2: -7063242637876936125
+      Citrine_Geode_16-bit_dither_20: -2834718080560763290
+      Citrine_Geode_16-bit_dither_21: 2938175781281598389
+      Citrine_Geode_16-bit_dither_22: 2480412608096426192
+      Citrine_Geode_16-bit_dither_23: -7124430043156141713
+      Citrine_Geode_16-bit_dither_24: 7822438567984203492
+      Citrine_Geode_16-bit_dither_25: 5278667111042951974
+      Citrine_Geode_16-bit_dither_26: 3919590768659994262
+      Citrine_Geode_16-bit_dither_27: 6587570757589116609
+      Citrine_Geode_16-bit_dither_28: 5027616093315514229
+      Citrine_Geode_16-bit_dither_29: -6580844460040259342
+      Citrine_Geode_16-bit_dither_3: -1108008480502034146
+      Citrine_Geode_16-bit_dither_4: -2845417715840275967
+      Citrine_Geode_16-bit_dither_5: 4855890740195603951
+      Citrine_Geode_16-bit_dither_6: -6317278087299264156
+      Citrine_Geode_16-bit_dither_7: -1505189122687846506
+      Citrine_Geode_16-bit_dither_8: 3228807812480437597
+      Citrine_Geode_16-bit_dither_9: -433502191860274435
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

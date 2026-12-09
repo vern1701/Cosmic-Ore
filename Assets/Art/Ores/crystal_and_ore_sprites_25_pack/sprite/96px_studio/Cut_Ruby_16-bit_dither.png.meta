@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 937643d7c95de0c47b14cb8d5e2ad7ae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8574991417643913711
+    second: Cut_Ruby_16-bit_dither_0
+  - first:
+      213: 8094459037446278969
+    second: Cut_Ruby_16-bit_dither_1
+  - first:
+      213: -486775727208254759
+    second: Cut_Ruby_16-bit_dither_2
+  - first:
+      213: 3683970620806842240
+    second: Cut_Ruby_16-bit_dither_3
+  - first:
+      213: -4753729834507689384
+    second: Cut_Ruby_16-bit_dither_4
+  - first:
+      213: -6232077216809368969
+    second: Cut_Ruby_16-bit_dither_5
+  - first:
+      213: -5563476292558027961
+    second: Cut_Ruby_16-bit_dither_6
+  - first:
+      213: 304543639339359469
+    second: Cut_Ruby_16-bit_dither_7
+  - first:
+      213: -491284146624879221
+    second: Cut_Ruby_16-bit_dither_8
+  - first:
+      213: 2648151894413336476
+    second: Cut_Ruby_16-bit_dither_9
+  - first:
+      213: 6476525727147298950
+    second: Cut_Ruby_16-bit_dither_10
+  - first:
+      213: 4770252124546791729
+    second: Cut_Ruby_16-bit_dither_11
+  - first:
+      213: -2189904371666262993
+    second: Cut_Ruby_16-bit_dither_12
+  - first:
+      213: 9167104528363218400
+    second: Cut_Ruby_16-bit_dither_13
+  - first:
+      213: -4429138635655059513
+    second: Cut_Ruby_16-bit_dither_14
+  - first:
+      213: -728177155174684176
+    second: Cut_Ruby_16-bit_dither_15
+  - first:
+      213: -5749443763993323290
+    second: Cut_Ruby_16-bit_dither_16
+  - first:
+      213: 3897039835603897825
+    second: Cut_Ruby_16-bit_dither_17
+  - first:
+      213: 1721003299377003945
+    second: Cut_Ruby_16-bit_dither_18
+  - first:
+      213: -5432911538939827142
+    second: Cut_Ruby_16-bit_dither_19
+  - first:
+      213: -4657167095411370132
+    second: Cut_Ruby_16-bit_dither_20
+  - first:
+      213: -1008181481410873820
+    second: Cut_Ruby_16-bit_dither_21
+  - first:
+      213: 6506850469328311757
+    second: Cut_Ruby_16-bit_dither_22
+  - first:
+      213: -5015810435544757220
+    second: Cut_Ruby_16-bit_dither_23
+  - first:
+      213: 5592092612510072216
+    second: Cut_Ruby_16-bit_dither_24
+  - first:
+      213: 2164545819526724139
+    second: Cut_Ruby_16-bit_dither_25
+  - first:
+      213: 5927313836882345513
+    second: Cut_Ruby_16-bit_dither_26
+  - first:
+      213: -523154874637069438
+    second: Cut_Ruby_16-bit_dither_27
+  - first:
+      213: 2771636207766143860
+    second: Cut_Ruby_16-bit_dither_28
+  - first:
+      213: 6708854619784611695
+    second: Cut_Ruby_16-bit_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 297
+        width: 74
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11eaf47ecb28ff880800000000000000
+      internalID: -8574991417643913711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_1
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 298
+        width: 70
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f8fe7bb9b455070800000000000000
+      internalID: 8094459037446278969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_2
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 297
+        width: 68
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2387e1e00ae39f0800000000000000
+      internalID: -486775727208254759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_3
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 296
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087ca28d2c7102330800000000000000
+      internalID: 3683970620806842240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_4
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 296
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8522effd6eb570eb0800000000000000
+      internalID: -4753729834507689384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_5
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 296
+        width: 65
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772c54f4ac63389a0800000000000000
+      internalID: -6232077216809368969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_6
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 295
+        width: 68
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74385c9d9cf8ac2b0800000000000000
+      internalID: -5563476292558027961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_7
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 296
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec5d6193d4f93400800000000000000
+      internalID: 304543639339359469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_8
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 200
+        width: 65
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85a4acebab9e29f0800000000000000
+      internalID: -491284146624879221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_9
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 201
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fd8c11e1020c420800000000000000
+      internalID: 2648151894413336476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_10
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 201
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6801b41b5dd31e950800000000000000
+      internalID: 6476525727147298950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_11
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 202
+        width: 71
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139f9ac8807533240800000000000000
+      internalID: 4770252124546791729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_12
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 202
+        width: 71
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24e1ca9395eb91e0800000000000000
+      internalID: -2189904371666262993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_13
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 202
+        width: 74
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5e6f7cff8183f70800000000000000
+      internalID: 9167104528363218400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_14
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 202
+        width: 75
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c762d0a0e98882c0800000000000000
+      internalID: -4429138635655059513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_15
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 202
+        width: 74
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f922444cbef4e5f0800000000000000
+      internalID: -728177155174684176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_16
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 106
+        width: 70
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8d717cb5fd530b0800000000000000
+      internalID: -5749443763993323290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_17
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 106
+        width: 68
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed87b44511151630800000000000000
+      internalID: 3897039835603897825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_18
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 106
+        width: 67
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad34ace16b32e710800000000000000
+      internalID: 1721003299377003945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_19
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 106
+        width: 67
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3cee597dbb6a94b0800000000000000
+      internalID: -5432911538939827142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_20
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 105
+        width: 65
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c671e52933b6e5fb0800000000000000
+      internalID: -4657167095411370132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_21
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 105
+        width: 68
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426b063c8483202f0800000000000000
+      internalID: -1008181481410873820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_22
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 105
+        width: 68
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5d5eee60afc4a50800000000000000
+      internalID: 6506850469328311757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_23
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 105
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c48a8dbf2446ab0800000000000000
+      internalID: -5015810435544757220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_24
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 9
+        width: 67
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89dbfb75a9a1b9d40800000000000000
+      internalID: 5592092612510072216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_25
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 9
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a72f064f20a0e10800000000000000
+      internalID: 2164545819526724139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_26
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 9
+        width: 71
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e31a7c78c024250800000000000000
+      internalID: 5927313836882345513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_27
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 9
+        width: 72
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2835ebec9616db8f0800000000000000
+      internalID: -523154874637069438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_28
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 9
+        width: 74
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473038a3274d67620800000000000000
+      internalID: 2771636207766143860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_dither_29
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 9
+        width: 75
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67000e4bb3aa1d50800000000000000
+      internalID: 6708854619784611695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cut_Ruby_16-bit_dither_0: -8574991417643913711
+      Cut_Ruby_16-bit_dither_1: 8094459037446278969
+      Cut_Ruby_16-bit_dither_10: 6476525727147298950
+      Cut_Ruby_16-bit_dither_11: 4770252124546791729
+      Cut_Ruby_16-bit_dither_12: -2189904371666262993
+      Cut_Ruby_16-bit_dither_13: 9167104528363218400
+      Cut_Ruby_16-bit_dither_14: -4429138635655059513
+      Cut_Ruby_16-bit_dither_15: -728177155174684176
+      Cut_Ruby_16-bit_dither_16: -5749443763993323290
+      Cut_Ruby_16-bit_dither_17: 3897039835603897825
+      Cut_Ruby_16-bit_dither_18: 1721003299377003945
+      Cut_Ruby_16-bit_dither_19: -5432911538939827142
+      Cut_Ruby_16-bit_dither_2: -486775727208254759
+      Cut_Ruby_16-bit_dither_20: -4657167095411370132
+      Cut_Ruby_16-bit_dither_21: -1008181481410873820
+      Cut_Ruby_16-bit_dither_22: 6506850469328311757
+      Cut_Ruby_16-bit_dither_23: -5015810435544757220
+      Cut_Ruby_16-bit_dither_24: 5592092612510072216
+      Cut_Ruby_16-bit_dither_25: 2164545819526724139
+      Cut_Ruby_16-bit_dither_26: 5927313836882345513
+      Cut_Ruby_16-bit_dither_27: -523154874637069438
+      Cut_Ruby_16-bit_dither_28: 2771636207766143860
+      Cut_Ruby_16-bit_dither_29: 6708854619784611695
+      Cut_Ruby_16-bit_dither_3: 3683970620806842240
+      Cut_Ruby_16-bit_dither_4: -4753729834507689384
+      Cut_Ruby_16-bit_dither_5: -6232077216809368969
+      Cut_Ruby_16-bit_dither_6: -5563476292558027961
+      Cut_Ruby_16-bit_dither_7: 304543639339359469
+      Cut_Ruby_16-bit_dither_8: -491284146624879221
+      Cut_Ruby_16-bit_dither_9: 2648151894413336476
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: be4f55e5da8d0c943ad229b1a5d6dae8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3533392829547832724
+    second: Cut_Ruby_16-bit_0
+  - first:
+      213: -5788728714619228343
+    second: Cut_Ruby_16-bit_1
+  - first:
+      213: -3623486968241013266
+    second: Cut_Ruby_16-bit_2
+  - first:
+      213: -6509864453494774306
+    second: Cut_Ruby_16-bit_3
+  - first:
+      213: -534361496228104309
+    second: Cut_Ruby_16-bit_4
+  - first:
+      213: 4344976108332883812
+    second: Cut_Ruby_16-bit_5
+  - first:
+      213: 6214773343854492984
+    second: Cut_Ruby_16-bit_6
+  - first:
+      213: 281668802819604648
+    second: Cut_Ruby_16-bit_7
+  - first:
+      213: -2408099049451355986
+    second: Cut_Ruby_16-bit_8
+  - first:
+      213: 5116140118047285111
+    second: Cut_Ruby_16-bit_9
+  - first:
+      213: 6389196047553288230
+    second: Cut_Ruby_16-bit_10
+  - first:
+      213: -9025252391167576761
+    second: Cut_Ruby_16-bit_11
+  - first:
+      213: -8113648131929477321
+    second: Cut_Ruby_16-bit_12
+  - first:
+      213: -6582606732766608672
+    second: Cut_Ruby_16-bit_13
+  - first:
+      213: -7541292128262152601
+    second: Cut_Ruby_16-bit_14
+  - first:
+      213: -1351564460576968442
+    second: Cut_Ruby_16-bit_15
+  - first:
+      213: -5702487063570035550
+    second: Cut_Ruby_16-bit_16
+  - first:
+      213: 5736127985154050633
+    second: Cut_Ruby_16-bit_17
+  - first:
+      213: -3316269362338686290
+    second: Cut_Ruby_16-bit_18
+  - first:
+      213: 7252638124014074385
+    second: Cut_Ruby_16-bit_19
+  - first:
+      213: 4910980224520784965
+    second: Cut_Ruby_16-bit_20
+  - first:
+      213: 3597274948888025108
+    second: Cut_Ruby_16-bit_21
+  - first:
+      213: 2128943641093670502
+    second: Cut_Ruby_16-bit_22
+  - first:
+      213: -8136255753297398985
+    second: Cut_Ruby_16-bit_23
+  - first:
+      213: -858249053510772105
+    second: Cut_Ruby_16-bit_24
+  - first:
+      213: -6159828203475992500
+    second: Cut_Ruby_16-bit_25
+  - first:
+      213: 660756235854606018
+    second: Cut_Ruby_16-bit_26
+  - first:
+      213: -2779027064243994447
+    second: Cut_Ruby_16-bit_27
+  - first:
+      213: 5811443493873723017
+    second: Cut_Ruby_16-bit_28
+  - first:
+      213: 4535548601898543434
+    second: Cut_Ruby_16-bit_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 198
+        width: 50
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a93e631fdd6fec0800000000000000
+      internalID: -3533392829547832724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_1
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 198
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f640077ed4aafa0800000000000000
+      internalID: -5788728714619228343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 198
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eedbcb9ecc9c6bdc0800000000000000
+      internalID: -3623486968241013266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_3
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 197
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5608135c058a5a0800000000000000
+      internalID: -6509864453494774306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_4
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 197
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b877da3ec019598f0800000000000000
+      internalID: -534361496228104309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_5
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 197
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f9db6ffb47c4c30800000000000000
+      internalID: 4344976108332883812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_6
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 197
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d7300dd6f4f3650800000000000000
+      internalID: 6214773343854492984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_7
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 197
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a04f58a840b8e300800000000000000
+      internalID: 281668802819604648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 133
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea00f755ca6b49ed0800000000000000
+      internalID: -2408099049451355986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_9
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 134
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f5555b45e200740800000000000000
+      internalID: 5116140118047285111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_10
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 134
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6285ebe24fbfaa850800000000000000
+      internalID: 6389196047553288230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_11
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 134
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7453630a4ccdfb280800000000000000
+      internalID: -9025252391167576761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_12
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 134
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73fe4df0308866f80800000000000000
+      internalID: -8113648131929477321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_13
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 134
+        width: 49
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e20a5d7d02e5a4a0800000000000000
+      internalID: -6582606732766608672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_14
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 134
+        width: 50
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e1c7bc3c2f75790800000000000000
+      internalID: -7541292128262152601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_15
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 134
+        width: 50
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6017444b8474e3de0800000000000000
+      internalID: -1351564460576968442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_16
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 70
+        width: 47
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2acc5af8a32bcd0b0800000000000000
+      internalID: -5702487063570035550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_17
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 70
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ac84dd202da9f40800000000000000
+      internalID: 5736127985154050633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_18
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 70
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa9a46d59e3af1d0800000000000000
+      internalID: -3316269362338686290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_19
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 70
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a705a92fb86a460800000000000000
+      internalID: 7252638124014074385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_20
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 70
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c8785ae7e472440800000000000000
+      internalID: 4910980224520784965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_21
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 70
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418d1efb1861ce130800000000000000
+      internalID: 3597274948888025108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_22
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 69
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666073246f68b8d10800000000000000
+      internalID: 2128943641093670502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_23
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 70
+        width: 45
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733faf60086361f80800000000000000
+      internalID: -8136255753297398985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_24
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 6
+        width: 45
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77adca47803e614f0800000000000000
+      internalID: -858249053510772105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_25
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 6
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40816692e4e38aa0800000000000000
+      internalID: -6159828203475992500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_26
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 6
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ceec31bb4a7b2900800000000000000
+      internalID: 660756235854606018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_27
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 6
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b04a86eb99ee69d0800000000000000
+      internalID: -2779027064243994447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_28
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 6
+        width: 49
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986299c311566a050800000000000000
+      internalID: 5811443493873723017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_16-bit_29
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 6
+        width: 51
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49aead4c6181fe30800000000000000
+      internalID: 4535548601898543434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cut_Ruby_16-bit_0: -3533392829547832724
+      Cut_Ruby_16-bit_1: -5788728714619228343
+      Cut_Ruby_16-bit_10: 6389196047553288230
+      Cut_Ruby_16-bit_11: -9025252391167576761
+      Cut_Ruby_16-bit_12: -8113648131929477321
+      Cut_Ruby_16-bit_13: -6582606732766608672
+      Cut_Ruby_16-bit_14: -7541292128262152601
+      Cut_Ruby_16-bit_15: -1351564460576968442
+      Cut_Ruby_16-bit_16: -5702487063570035550
+      Cut_Ruby_16-bit_17: 5736127985154050633
+      Cut_Ruby_16-bit_18: -3316269362338686290
+      Cut_Ruby_16-bit_19: 7252638124014074385
+      Cut_Ruby_16-bit_2: -3623486968241013266
+      Cut_Ruby_16-bit_20: 4910980224520784965
+      Cut_Ruby_16-bit_21: 3597274948888025108
+      Cut_Ruby_16-bit_22: 2128943641093670502
+      Cut_Ruby_16-bit_23: -8136255753297398985
+      Cut_Ruby_16-bit_24: -858249053510772105
+      Cut_Ruby_16-bit_25: -6159828203475992500
+      Cut_Ruby_16-bit_26: 660756235854606018
+      Cut_Ruby_16-bit_27: -2779027064243994447
+      Cut_Ruby_16-bit_28: 5811443493873723017
+      Cut_Ruby_16-bit_29: 4535548601898543434
+      Cut_Ruby_16-bit_3: -6509864453494774306
+      Cut_Ruby_16-bit_4: -534361496228104309
+      Cut_Ruby_16-bit_5: 4344976108332883812
+      Cut_Ruby_16-bit_6: 6214773343854492984
+      Cut_Ruby_16-bit_7: 281668802819604648
+      Cut_Ruby_16-bit_8: -2408099049451355986
+      Cut_Ruby_16-bit_9: 5116140118047285111
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

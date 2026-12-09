@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 83a286a8134bc964b82718dde0b01228
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8723182350410119876
+    second: Emerald_Spikes_voyager_dither_0
+  - first:
+      213: -2318784893826487853
+    second: Emerald_Spikes_voyager_dither_1
+  - first:
+      213: 2515902631495113399
+    second: Emerald_Spikes_voyager_dither_2
+  - first:
+      213: 6320974301012676159
+    second: Emerald_Spikes_voyager_dither_3
+  - first:
+      213: 236046062739594699
+    second: Emerald_Spikes_voyager_dither_4
+  - first:
+      213: -6601215997527058842
+    second: Emerald_Spikes_voyager_dither_5
+  - first:
+      213: 7869539361974588110
+    second: Emerald_Spikes_voyager_dither_6
+  - first:
+      213: 6411801799354572882
+    second: Emerald_Spikes_voyager_dither_7
+  - first:
+      213: 277271446074383767
+    second: Emerald_Spikes_voyager_dither_8
+  - first:
+      213: -4489582104649198999
+    second: Emerald_Spikes_voyager_dither_9
+  - first:
+      213: -3259511970019219436
+    second: Emerald_Spikes_voyager_dither_10
+  - first:
+      213: 1441859527928144197
+    second: Emerald_Spikes_voyager_dither_11
+  - first:
+      213: 2385431177301831973
+    second: Emerald_Spikes_voyager_dither_12
+  - first:
+      213: -8054181960497030081
+    second: Emerald_Spikes_voyager_dither_13
+  - first:
+      213: 3980322117826098374
+    second: Emerald_Spikes_voyager_dither_14
+  - first:
+      213: 447758727163984031
+    second: Emerald_Spikes_voyager_dither_15
+  - first:
+      213: 9093040731572313295
+    second: Emerald_Spikes_voyager_dither_16
+  - first:
+      213: -170263725055601648
+    second: Emerald_Spikes_voyager_dither_17
+  - first:
+      213: -5132171107389251234
+    second: Emerald_Spikes_voyager_dither_18
+  - first:
+      213: -3143989651219643789
+    second: Emerald_Spikes_voyager_dither_19
+  - first:
+      213: -736665251349626019
+    second: Emerald_Spikes_voyager_dither_20
+  - first:
+      213: -4771859954789537949
+    second: Emerald_Spikes_voyager_dither_21
+  - first:
+      213: 6951420219742318458
+    second: Emerald_Spikes_voyager_dither_22
+  - first:
+      213: 6186969096676550534
+    second: Emerald_Spikes_voyager_dither_23
+  - first:
+      213: 2818361062805167715
+    second: Emerald_Spikes_voyager_dither_24
+  - first:
+      213: -1680338684947199134
+    second: Emerald_Spikes_voyager_dither_25
+  - first:
+      213: 7983847116976920753
+    second: Emerald_Spikes_voyager_dither_26
+  - first:
+      213: 717810538218951168
+    second: Emerald_Spikes_voyager_dither_27
+  - first:
+      213: -6683921876955520377
+    second: Emerald_Spikes_voyager_dither_28
+  - first:
+      213: 5557468927206761779
+    second: Emerald_Spikes_voyager_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 145
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3509d4aed701f680800000000000000
+      internalID: -8723182350410119876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_1
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 145
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d92eecac6502dfd0800000000000000
+      internalID: -2318784893826487853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_2
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 145
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba9cbf0d184ae220800000000000000
+      internalID: 2515902631495113399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_3
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 145
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ecb3603ac98b750800000000000000
+      internalID: 6320974301012676159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_4
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 145
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd1938b4aa964300800000000000000
+      internalID: 236046062739594699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_5
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 145
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66616c56605c364a0800000000000000
+      internalID: -6601215997527058842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_6
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 145
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec21378ea58363d60800000000000000
+      internalID: 7869539361974588110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_7
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 146
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2506dbce3cb4bf850800000000000000
+      internalID: 6411801799354572882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 98
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d5f9149e019d300800000000000000
+      internalID: 277271446074383767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_9
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 97
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9621f66dcdcc1b1c0800000000000000
+      internalID: -4489582104649198999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_10
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 98
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418eed50223e3c2d0800000000000000
+      internalID: -3259511970019219436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_11
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 98
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5416b22f993820410800000000000000
+      internalID: 1441859527928144197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_12
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 98
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521b7376401ca1120800000000000000
+      internalID: 2385431177301831973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_13
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 98
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c17380e2cc93090800000000000000
+      internalID: -8054181960497030081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_14
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 98
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4b7a4a0e1fc3730800000000000000
+      internalID: 3980322117826098374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_15
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 98
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98b0b5a032c63600800000000000000
+      internalID: 447758727163984031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_16
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 49
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc968d4e58f03e70800000000000000
+      internalID: 9093040731572313295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_17
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 49
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0141ded4b0a13adf0800000000000000
+      internalID: -170263725055601648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_18
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 50
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e516a89b19dd6c8b0800000000000000
+      internalID: -5132171107389251234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_19
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 49
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3728c8dd11e4e54d0800000000000000
+      internalID: -3143989651219643789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_20
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 49
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d538eee5bd6d6c5f0800000000000000
+      internalID: -736665251349626019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_21
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 49
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367abdc47a2f6cdb0800000000000000
+      internalID: -4771859954789537949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_22
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 49
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f65321cd7687060800000000000000
+      internalID: 6951420219742318458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_23
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 50
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687a9bb0d978cd550800000000000000
+      internalID: 6186969096676550534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_24
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e5b4d4474dc1720800000000000000
+      internalID: 2818361062805167715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_25
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1
+        width: 27
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b006d6edc3ea8e0800000000000000
+      internalID: -1680338684947199134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_26
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b89f6417a25cce60800000000000000
+      internalID: 7983847116976920753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_27
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 1
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0029292a1ec26f900800000000000000
+      internalID: 717810538218951168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_28
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 1
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782aa914770fd33a0800000000000000
+      internalID: -6683921876955520377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emerald_Spikes_voyager_dither_29
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1
+        width: 27
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3352e686b88102d40800000000000000
+      internalID: 5557468927206761779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Emerald_Spikes_voyager_dither_0: -8723182350410119876
+      Emerald_Spikes_voyager_dither_1: -2318784893826487853
+      Emerald_Spikes_voyager_dither_10: -3259511970019219436
+      Emerald_Spikes_voyager_dither_11: 1441859527928144197
+      Emerald_Spikes_voyager_dither_12: 2385431177301831973
+      Emerald_Spikes_voyager_dither_13: -8054181960497030081
+      Emerald_Spikes_voyager_dither_14: 3980322117826098374
+      Emerald_Spikes_voyager_dither_15: 447758727163984031
+      Emerald_Spikes_voyager_dither_16: 9093040731572313295
+      Emerald_Spikes_voyager_dither_17: -170263725055601648
+      Emerald_Spikes_voyager_dither_18: -5132171107389251234
+      Emerald_Spikes_voyager_dither_19: -3143989651219643789
+      Emerald_Spikes_voyager_dither_2: 2515902631495113399
+      Emerald_Spikes_voyager_dither_20: -736665251349626019
+      Emerald_Spikes_voyager_dither_21: -4771859954789537949
+      Emerald_Spikes_voyager_dither_22: 6951420219742318458
+      Emerald_Spikes_voyager_dither_23: 6186969096676550534
+      Emerald_Spikes_voyager_dither_24: 2818361062805167715
+      Emerald_Spikes_voyager_dither_25: -1680338684947199134
+      Emerald_Spikes_voyager_dither_26: 7983847116976920753
+      Emerald_Spikes_voyager_dither_27: 717810538218951168
+      Emerald_Spikes_voyager_dither_28: -6683921876955520377
+      Emerald_Spikes_voyager_dither_29: 5557468927206761779
+      Emerald_Spikes_voyager_dither_3: 6320974301012676159
+      Emerald_Spikes_voyager_dither_4: 236046062739594699
+      Emerald_Spikes_voyager_dither_5: -6601215997527058842
+      Emerald_Spikes_voyager_dither_6: 7869539361974588110
+      Emerald_Spikes_voyager_dither_7: 6411801799354572882
+      Emerald_Spikes_voyager_dither_8: 277271446074383767
+      Emerald_Spikes_voyager_dither_9: -4489582104649198999
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

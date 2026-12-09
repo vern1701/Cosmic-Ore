@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: c9b88269bb4f6bf4b972ea6869dad784
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8048443440639370518
+    second: Obsidian_Shard_voyager_dither_0
+  - first:
+      213: 4127435742669534353
+    second: Obsidian_Shard_voyager_dither_1
+  - first:
+      213: -7018584378860148992
+    second: Obsidian_Shard_voyager_dither_2
+  - first:
+      213: 4669350759705134564
+    second: Obsidian_Shard_voyager_dither_3
+  - first:
+      213: -9178489721543322022
+    second: Obsidian_Shard_voyager_dither_4
+  - first:
+      213: -3784446302292138697
+    second: Obsidian_Shard_voyager_dither_5
+  - first:
+      213: 8026185608119963677
+    second: Obsidian_Shard_voyager_dither_6
+  - first:
+      213: 7685738056636194462
+    second: Obsidian_Shard_voyager_dither_7
+  - first:
+      213: -7323362313403148317
+    second: Obsidian_Shard_voyager_dither_8
+  - first:
+      213: 6524467283932739145
+    second: Obsidian_Shard_voyager_dither_9
+  - first:
+      213: 723571272933113114
+    second: Obsidian_Shard_voyager_dither_10
+  - first:
+      213: 8145699717059046224
+    second: Obsidian_Shard_voyager_dither_11
+  - first:
+      213: -5285497822579440908
+    second: Obsidian_Shard_voyager_dither_12
+  - first:
+      213: -5349439700108525737
+    second: Obsidian_Shard_voyager_dither_13
+  - first:
+      213: -6610864611142809543
+    second: Obsidian_Shard_voyager_dither_14
+  - first:
+      213: 5380912739923845735
+    second: Obsidian_Shard_voyager_dither_15
+  - first:
+      213: -1737392969265417702
+    second: Obsidian_Shard_voyager_dither_16
+  - first:
+      213: 3451014622036874140
+    second: Obsidian_Shard_voyager_dither_17
+  - first:
+      213: -5384416048776372858
+    second: Obsidian_Shard_voyager_dither_18
+  - first:
+      213: -2884441975137185276
+    second: Obsidian_Shard_voyager_dither_19
+  - first:
+      213: -5189725494334732307
+    second: Obsidian_Shard_voyager_dither_20
+  - first:
+      213: -6873104256445200009
+    second: Obsidian_Shard_voyager_dither_21
+  - first:
+      213: -1417043196196421897
+    second: Obsidian_Shard_voyager_dither_22
+  - first:
+      213: 6293566143574764478
+    second: Obsidian_Shard_voyager_dither_23
+  - first:
+      213: 111609716412208764
+    second: Obsidian_Shard_voyager_dither_24
+  - first:
+      213: -4353844870108059087
+    second: Obsidian_Shard_voyager_dither_25
+  - first:
+      213: 9081347168733658777
+    second: Obsidian_Shard_voyager_dither_26
+  - first:
+      213: -7720064948598752844
+    second: Obsidian_Shard_voyager_dither_27
+  - first:
+      213: -4910210521392538370
+    second: Obsidian_Shard_voyager_dither_28
+  - first:
+      213: -2399693512134648486
+    second: Obsidian_Shard_voyager_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 146
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea1edd455f2e4090800000000000000
+      internalID: -8048443440639370518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 146
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194711b90f8974930800000000000000
+      internalID: 4127435742669534353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_2
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 146
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0076fe781baf89e90800000000000000
+      internalID: -7018584378860148992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_3
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 146
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5cce3d6cddcc040800000000000000
+      internalID: 4669350759705134564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_4
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 146
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5616dc5a347f9080800000000000000
+      internalID: -9178489721543322022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_5
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 146
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73526509322fa7bc0800000000000000
+      internalID: -3784446302292138697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_6
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 146
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10d759394db26f60800000000000000
+      internalID: 8026185608119963677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_7
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 146
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e508eaa0a39aa60800000000000000
+      internalID: 7685738056636194462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_8
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 98
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e75f1cd6c03e5a90800000000000000
+      internalID: -7323362313403148317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_9
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 98
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946f7773d609b8a50800000000000000
+      internalID: 6524467283932739145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_10
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 98
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1dfad43d34aa0a00800000000000000
+      internalID: 723571272933113114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_11
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 98
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05bed422cb65b0170800000000000000
+      internalID: 8145699717059046224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_12
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 98
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f24d00fbb326a6b0800000000000000
+      internalID: -5285497822579440908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_13
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 98
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fb8af6fe8f2c5b0800000000000000
+      internalID: -5349439700108525737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_14
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 98
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938c1aa79ad7144a0800000000000000
+      internalID: -6610864611142809543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_15
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 98
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762e88ea0a7dcaa40800000000000000
+      internalID: 5380912739923845735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 50
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a127cafac4a83e7e0800000000000000
+      internalID: -1737392969265417702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_17
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 50
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93df25b38774ef20800000000000000
+      internalID: 3451014622036874140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_18
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 50
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d95c9a126b645b0800000000000000
+      internalID: -5384416048776372858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_19
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 50
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402d8b85e4768f7d0800000000000000
+      internalID: -2884441975137185276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_20
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 50
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7c364c8246af7b0800000000000000
+      internalID: -5189725494334732307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_21
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 50
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779cb521814dd90a0800000000000000
+      internalID: -6873104256445200009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_22
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 50
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fef35b88b6a55ce0800000000000000
+      internalID: -1417043196196421897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_23
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 50
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbe236101d375750800000000000000
+      internalID: 6293566143574764478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_24
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 2
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c765b3c12748c8100800000000000000
+      internalID: 111609716412208764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_25
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 2
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a6d0688290493c0800000000000000
+      internalID: -4353844870108059087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_26
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 2
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e7e5a822d670e70800000000000000
+      internalID: 9081347168733658777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_27
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9b3d7f4d1dcd490800000000000000
+      internalID: -7720064948598752844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_28
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 2
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc1304db8d6bdbb0800000000000000
+      internalID: -4910210521392538370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_voyager_dither_29
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 2
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d976ff67392bed0800000000000000
+      internalID: -2399693512134648486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Obsidian_Shard_voyager_dither_0: -8048443440639370518
+      Obsidian_Shard_voyager_dither_1: 4127435742669534353
+      Obsidian_Shard_voyager_dither_10: 723571272933113114
+      Obsidian_Shard_voyager_dither_11: 8145699717059046224
+      Obsidian_Shard_voyager_dither_12: -5285497822579440908
+      Obsidian_Shard_voyager_dither_13: -5349439700108525737
+      Obsidian_Shard_voyager_dither_14: -6610864611142809543
+      Obsidian_Shard_voyager_dither_15: 5380912739923845735
+      Obsidian_Shard_voyager_dither_16: -1737392969265417702
+      Obsidian_Shard_voyager_dither_17: 3451014622036874140
+      Obsidian_Shard_voyager_dither_18: -5384416048776372858
+      Obsidian_Shard_voyager_dither_19: -2884441975137185276
+      Obsidian_Shard_voyager_dither_2: -7018584378860148992
+      Obsidian_Shard_voyager_dither_20: -5189725494334732307
+      Obsidian_Shard_voyager_dither_21: -6873104256445200009
+      Obsidian_Shard_voyager_dither_22: -1417043196196421897
+      Obsidian_Shard_voyager_dither_23: 6293566143574764478
+      Obsidian_Shard_voyager_dither_24: 111609716412208764
+      Obsidian_Shard_voyager_dither_25: -4353844870108059087
+      Obsidian_Shard_voyager_dither_26: 9081347168733658777
+      Obsidian_Shard_voyager_dither_27: -7720064948598752844
+      Obsidian_Shard_voyager_dither_28: -4910210521392538370
+      Obsidian_Shard_voyager_dither_29: -2399693512134648486
+      Obsidian_Shard_voyager_dither_3: 4669350759705134564
+      Obsidian_Shard_voyager_dither_4: -9178489721543322022
+      Obsidian_Shard_voyager_dither_5: -3784446302292138697
+      Obsidian_Shard_voyager_dither_6: 8026185608119963677
+      Obsidian_Shard_voyager_dither_7: 7685738056636194462
+      Obsidian_Shard_voyager_dither_8: -7323362313403148317
+      Obsidian_Shard_voyager_dither_9: 6524467283932739145
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

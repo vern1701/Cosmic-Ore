@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 25567d9a41d0f9841ae15ca06f1ca913
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5521118742388047441
+    second: Gold_Ingot_voyager_0
+  - first:
+      213: -4331155201219830676
+    second: Gold_Ingot_voyager_1
+  - first:
+      213: 5311806224495277773
+    second: Gold_Ingot_voyager_2
+  - first:
+      213: 5971243628230294750
+    second: Gold_Ingot_voyager_3
+  - first:
+      213: 2574308089452005975
+    second: Gold_Ingot_voyager_4
+  - first:
+      213: 7326936010185393913
+    second: Gold_Ingot_voyager_5
+  - first:
+      213: 517953970616576552
+    second: Gold_Ingot_voyager_6
+  - first:
+      213: 3776061106554261644
+    second: Gold_Ingot_voyager_7
+  - first:
+      213: -201227092018196950
+    second: Gold_Ingot_voyager_8
+  - first:
+      213: -717891027208109449
+    second: Gold_Ingot_voyager_9
+  - first:
+      213: 843582631862089656
+    second: Gold_Ingot_voyager_10
+  - first:
+      213: -8151890821705880939
+    second: Gold_Ingot_voyager_11
+  - first:
+      213: -2912450370481099058
+    second: Gold_Ingot_voyager_12
+  - first:
+      213: 2376869920858436597
+    second: Gold_Ingot_voyager_13
+  - first:
+      213: 8243996877918308813
+    second: Gold_Ingot_voyager_14
+  - first:
+      213: -1502552098092726396
+    second: Gold_Ingot_voyager_15
+  - first:
+      213: -3311998338889677733
+    second: Gold_Ingot_voyager_16
+  - first:
+      213: -7162498872594000855
+    second: Gold_Ingot_voyager_17
+  - first:
+      213: 1165588749553950747
+    second: Gold_Ingot_voyager_18
+  - first:
+      213: -5329147633595849997
+    second: Gold_Ingot_voyager_19
+  - first:
+      213: 5971390417858409418
+    second: Gold_Ingot_voyager_20
+  - first:
+      213: 330423503868088533
+    second: Gold_Ingot_voyager_21
+  - first:
+      213: -654789111876708105
+    second: Gold_Ingot_voyager_22
+  - first:
+      213: -2323584895585310910
+    second: Gold_Ingot_voyager_23
+  - first:
+      213: -798565464197926413
+    second: Gold_Ingot_voyager_24
+  - first:
+      213: -5661959319152259604
+    second: Gold_Ingot_voyager_25
+  - first:
+      213: -6354389713102726290
+    second: Gold_Ingot_voyager_26
+  - first:
+      213: 2349224662252044042
+    second: Gold_Ingot_voyager_27
+  - first:
+      213: 3532328767356755401
+    second: Gold_Ingot_voyager_28
+  - first:
+      213: 2220364074268550255
+    second: Gold_Ingot_voyager_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 151
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e7aca7e34fe9c40800000000000000
+      internalID: 5521118742388047441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_1
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 151
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6cd43cba45a4e3c0800000000000000
+      internalID: -4331155201219830676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_2
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 151
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6ffb63e9357b940800000000000000
+      internalID: 5311806224495277773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_3
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 150
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc3bff517e1ed250800000000000000
+      internalID: 5971243628230294750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_4
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 151
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a833e6197c9b320800000000000000
+      internalID: 2574308089452005975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_5
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 151
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f64e134b718ea560800000000000000
+      internalID: 7326936010185393913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_6
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 151
+        width: 40
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82aaa9c5464203700800000000000000
+      internalID: 517953970616576552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_7
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 152
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80d55ae193476430800000000000000
+      internalID: 3776061106554261644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_8
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 104
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e0215a609153df0800000000000000
+      internalID: -201227092018196950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_9
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 103
+        width: 40
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77202df0ae98906f0800000000000000
+      internalID: -717891027208109449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_10
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 103
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b734d62fe105bb00800000000000000
+      internalID: 843582631862089656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_11
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 102
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a247cfc7aaede80800000000000000
+      internalID: -8151890821705880939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_12
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 102
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecee481a1d5e497d0800000000000000
+      internalID: -2912450370481099058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_13
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 103
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3f31e89965cf020800000000000000
+      internalID: 2376869920858436597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_14
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 103
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc900cd5b7f886270800000000000000
+      internalID: 8243996877918308813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_15
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 103
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4874aa0e3dcd52be0800000000000000
+      internalID: -1502552098092726396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_16
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 55
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b540cc9fe0b6902d0800000000000000
+      internalID: -3311998338889677733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_17
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 55
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92416e25931b99c90800000000000000
+      internalID: -7162498872594000855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_18
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 54
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10ea5bcac00d2010800000000000000
+      internalID: 1165588749553950747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_19
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 55
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2e7e756701b06b0800000000000000
+      internalID: -5329147633595849997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_20
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 55
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac33f9f72f3aed250800000000000000
+      internalID: 5971390417858409418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_21
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 55
+        width: 40
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d05f751d66e59400800000000000000
+      internalID: 330423503868088533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_22
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 56
+        width: 38
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f89bcf95c8b9e6f0800000000000000
+      internalID: -654789111876708105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_23
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 56
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247ac2d29d7f0cfd0800000000000000
+      internalID: -2323584895585310910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_24
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 8
+        width: 40
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f17698f0fceae4f0800000000000000
+      internalID: -798565464197926413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_25
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 7
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced87316ffdac61b0800000000000000
+      internalID: -5661959319152259604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_26
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 7
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b9d12193ca0d7a0800000000000000
+      internalID: -6354389713102726290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_27
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 7
+        width: 40
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0fbe13326f1a9020800000000000000
+      internalID: 2349224662252044042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_28
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 7
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd51308c4a550130800000000000000
+      internalID: 3532328767356755401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold_Ingot_voyager_29
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 7
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64e0de8c5150de10800000000000000
+      internalID: 2220364074268550255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gold_Ingot_voyager_0: 5521118742388047441
+      Gold_Ingot_voyager_1: -4331155201219830676
+      Gold_Ingot_voyager_10: 843582631862089656
+      Gold_Ingot_voyager_11: -8151890821705880939
+      Gold_Ingot_voyager_12: -2912450370481099058
+      Gold_Ingot_voyager_13: 2376869920858436597
+      Gold_Ingot_voyager_14: 8243996877918308813
+      Gold_Ingot_voyager_15: -1502552098092726396
+      Gold_Ingot_voyager_16: -3311998338889677733
+      Gold_Ingot_voyager_17: -7162498872594000855
+      Gold_Ingot_voyager_18: 1165588749553950747
+      Gold_Ingot_voyager_19: -5329147633595849997
+      Gold_Ingot_voyager_2: 5311806224495277773
+      Gold_Ingot_voyager_20: 5971390417858409418
+      Gold_Ingot_voyager_21: 330423503868088533
+      Gold_Ingot_voyager_22: -654789111876708105
+      Gold_Ingot_voyager_23: -2323584895585310910
+      Gold_Ingot_voyager_24: -798565464197926413
+      Gold_Ingot_voyager_25: -5661959319152259604
+      Gold_Ingot_voyager_26: -6354389713102726290
+      Gold_Ingot_voyager_27: 2349224662252044042
+      Gold_Ingot_voyager_28: 3532328767356755401
+      Gold_Ingot_voyager_29: 2220364074268550255
+      Gold_Ingot_voyager_3: 5971243628230294750
+      Gold_Ingot_voyager_4: 2574308089452005975
+      Gold_Ingot_voyager_5: 7326936010185393913
+      Gold_Ingot_voyager_6: 517953970616576552
+      Gold_Ingot_voyager_7: 3776061106554261644
+      Gold_Ingot_voyager_8: -201227092018196950
+      Gold_Ingot_voyager_9: -717891027208109449
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

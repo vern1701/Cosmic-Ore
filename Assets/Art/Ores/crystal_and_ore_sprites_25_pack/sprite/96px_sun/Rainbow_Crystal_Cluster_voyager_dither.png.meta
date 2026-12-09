@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: d80cb664e9ed54c4e8e7973943640bac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7242832585716982400
+    second: Rainbow_Crystal_Cluster_voyager_dither_0
+  - first:
+      213: 1605549537946682780
+    second: Rainbow_Crystal_Cluster_voyager_dither_1
+  - first:
+      213: 2513619435497718973
+    second: Rainbow_Crystal_Cluster_voyager_dither_2
+  - first:
+      213: 8445344852483588416
+    second: Rainbow_Crystal_Cluster_voyager_dither_3
+  - first:
+      213: 127307043277305496
+    second: Rainbow_Crystal_Cluster_voyager_dither_4
+  - first:
+      213: -1964210838623778739
+    second: Rainbow_Crystal_Cluster_voyager_dither_5
+  - first:
+      213: -8642845707179638183
+    second: Rainbow_Crystal_Cluster_voyager_dither_6
+  - first:
+      213: -358908741612665469
+    second: Rainbow_Crystal_Cluster_voyager_dither_7
+  - first:
+      213: -8284624329114250233
+    second: Rainbow_Crystal_Cluster_voyager_dither_8
+  - first:
+      213: -1101365541648005781
+    second: Rainbow_Crystal_Cluster_voyager_dither_9
+  - first:
+      213: -7832477735215603450
+    second: Rainbow_Crystal_Cluster_voyager_dither_10
+  - first:
+      213: -746947759201036727
+    second: Rainbow_Crystal_Cluster_voyager_dither_11
+  - first:
+      213: -2119362952356690564
+    second: Rainbow_Crystal_Cluster_voyager_dither_12
+  - first:
+      213: 3205571080271461692
+    second: Rainbow_Crystal_Cluster_voyager_dither_13
+  - first:
+      213: -3828416206005322318
+    second: Rainbow_Crystal_Cluster_voyager_dither_14
+  - first:
+      213: -5221325924742402183
+    second: Rainbow_Crystal_Cluster_voyager_dither_15
+  - first:
+      213: -371094063911227743
+    second: Rainbow_Crystal_Cluster_voyager_dither_16
+  - first:
+      213: -7118366262624072560
+    second: Rainbow_Crystal_Cluster_voyager_dither_17
+  - first:
+      213: -1549048796871856186
+    second: Rainbow_Crystal_Cluster_voyager_dither_18
+  - first:
+      213: -6693884709300811006
+    second: Rainbow_Crystal_Cluster_voyager_dither_19
+  - first:
+      213: 6034650415995137832
+    second: Rainbow_Crystal_Cluster_voyager_dither_20
+  - first:
+      213: 2302643754494211991
+    second: Rainbow_Crystal_Cluster_voyager_dither_21
+  - first:
+      213: 7534684742276690720
+    second: Rainbow_Crystal_Cluster_voyager_dither_22
+  - first:
+      213: 5441186330840963651
+    second: Rainbow_Crystal_Cluster_voyager_dither_23
+  - first:
+      213: 5719058578384537648
+    second: Rainbow_Crystal_Cluster_voyager_dither_24
+  - first:
+      213: 7168416951704997009
+    second: Rainbow_Crystal_Cluster_voyager_dither_25
+  - first:
+      213: 246225070525334538
+    second: Rainbow_Crystal_Cluster_voyager_dither_26
+  - first:
+      213: -1324742053518379291
+    second: Rainbow_Crystal_Cluster_voyager_dither_27
+  - first:
+      213: 5928483894482420306
+    second: Rainbow_Crystal_Cluster_voyager_dither_28
+  - first:
+      213: 1260157192048254860
+    second: Rainbow_Crystal_Cluster_voyager_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 294
+        width: 64
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d17b0332a4c7b90800000000000000
+      internalID: -7242832585716982400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 294
+        width: 65
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95ca965cce084610800000000000000
+      internalID: 1605549537946682780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_2
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 293
+        width: 66
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db40c511f8b22e220800000000000000
+      internalID: 2513619435497718973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_3
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 292
+        width: 66
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04145f1e564e33570800000000000000
+      internalID: 8445344852483588416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_4
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 292
+        width: 66
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896f2f3d41944c100800000000000000
+      internalID: 127307043277305496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_5
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 293
+        width: 63
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d488bdb26a8bdb4e0800000000000000
+      internalID: -1964210838623778739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_6
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 293
+        width: 61
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9524c0ffe917e0880800000000000000
+      internalID: -8642845707179638183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_7
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 294
+        width: 58
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385056da666e40bf0800000000000000
+      internalID: -358908741612665469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_8
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 197
+        width: 59
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7041695011a170d80800000000000000
+      internalID: -8284624329114250233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_9
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 198
+        width: 63
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65073a00e927b0f0800000000000000
+      internalID: -1101365541648005781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_10
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 198
+        width: 68
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60161518ff27d4390800000000000000
+      internalID: -7832477735215603450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_11
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 198
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9465c0378fe42a5f0800000000000000
+      internalID: -746947759201036727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_12
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 198
+        width: 69
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7508aaaf928692e0800000000000000
+      internalID: -2119362952356690564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_13
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 198
+        width: 65
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d78d5e9e97c7c20800000000000000
+      internalID: 3205571080271461692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_14
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 198
+        width: 63
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd34b49ebbbedac0800000000000000
+      internalID: -3828416206005322318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_15
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 198
+        width: 64
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fe0373cbf1a87b0800000000000000
+      internalID: -5221325924742402183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_16
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 102
+        width: 65
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aea05e3aeb99daf0800000000000000
+      internalID: -371094063911227743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_17
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 102
+        width: 66
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09cca2f499b763d90800000000000000
+      internalID: -7118366262624072560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_18
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 101
+        width: 66
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfe4b2935ca08ae0800000000000000
+      internalID: -1549048796871856186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_19
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 101
+        width: 66
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bc4b6925b8a13a0800000000000000
+      internalID: -6693884709300811006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_20
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 101
+        width: 63
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fad0594926fb350800000000000000
+      internalID: 6034650415995137832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_21
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 101
+        width: 61
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79736e67b42a4ff10800000000000000
+      internalID: 2302643754494211991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_22
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 102
+        width: 58
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02335f54ad3909860800000000000000
+      internalID: 7534684742276690720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_23
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 102
+        width: 59
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a9c76a32af28b40800000000000000
+      internalID: 5441186330840963651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_24
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 5
+        width: 63
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038c246e97d2e5f40800000000000000
+      internalID: 5719058578384537648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_25
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 5
+        width: 68
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cc348dc355b7360800000000000000
+      internalID: 7168416951704997009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_26
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 5
+        width: 70
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a044577a564ca6300800000000000000
+      internalID: 246225070525334538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_27
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 5
+        width: 70
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6f3010f129d9de0800000000000000
+      internalID: -1324742053518379291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_28
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 5
+        width: 65
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252cf3b01b4364250800000000000000
+      internalID: 5928483894482420306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rainbow_Crystal_Cluster_voyager_dither_29
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 6
+        width: 63
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f90312a4afc7110800000000000000
+      internalID: 1260157192048254860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Rainbow_Crystal_Cluster_voyager_dither_0: -7242832585716982400
+      Rainbow_Crystal_Cluster_voyager_dither_1: 1605549537946682780
+      Rainbow_Crystal_Cluster_voyager_dither_10: -7832477735215603450
+      Rainbow_Crystal_Cluster_voyager_dither_11: -746947759201036727
+      Rainbow_Crystal_Cluster_voyager_dither_12: -2119362952356690564
+      Rainbow_Crystal_Cluster_voyager_dither_13: 3205571080271461692
+      Rainbow_Crystal_Cluster_voyager_dither_14: -3828416206005322318
+      Rainbow_Crystal_Cluster_voyager_dither_15: -5221325924742402183
+      Rainbow_Crystal_Cluster_voyager_dither_16: -371094063911227743
+      Rainbow_Crystal_Cluster_voyager_dither_17: -7118366262624072560
+      Rainbow_Crystal_Cluster_voyager_dither_18: -1549048796871856186
+      Rainbow_Crystal_Cluster_voyager_dither_19: -6693884709300811006
+      Rainbow_Crystal_Cluster_voyager_dither_2: 2513619435497718973
+      Rainbow_Crystal_Cluster_voyager_dither_20: 6034650415995137832
+      Rainbow_Crystal_Cluster_voyager_dither_21: 2302643754494211991
+      Rainbow_Crystal_Cluster_voyager_dither_22: 7534684742276690720
+      Rainbow_Crystal_Cluster_voyager_dither_23: 5441186330840963651
+      Rainbow_Crystal_Cluster_voyager_dither_24: 5719058578384537648
+      Rainbow_Crystal_Cluster_voyager_dither_25: 7168416951704997009
+      Rainbow_Crystal_Cluster_voyager_dither_26: 246225070525334538
+      Rainbow_Crystal_Cluster_voyager_dither_27: -1324742053518379291
+      Rainbow_Crystal_Cluster_voyager_dither_28: 5928483894482420306
+      Rainbow_Crystal_Cluster_voyager_dither_29: 1260157192048254860
+      Rainbow_Crystal_Cluster_voyager_dither_3: 8445344852483588416
+      Rainbow_Crystal_Cluster_voyager_dither_4: 127307043277305496
+      Rainbow_Crystal_Cluster_voyager_dither_5: -1964210838623778739
+      Rainbow_Crystal_Cluster_voyager_dither_6: -8642845707179638183
+      Rainbow_Crystal_Cluster_voyager_dither_7: -358908741612665469
+      Rainbow_Crystal_Cluster_voyager_dither_8: -8284624329114250233
+      Rainbow_Crystal_Cluster_voyager_dither_9: -1101365541648005781
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

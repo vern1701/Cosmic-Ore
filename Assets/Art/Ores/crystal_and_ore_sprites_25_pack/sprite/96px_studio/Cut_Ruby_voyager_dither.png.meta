@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: ffedf51f02fbd64468d7e540d0767341
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1064918192060173199
+    second: Cut_Ruby_voyager_dither_0
+  - first:
+      213: -8333080063857890781
+    second: Cut_Ruby_voyager_dither_1
+  - first:
+      213: -3868769477592580864
+    second: Cut_Ruby_voyager_dither_2
+  - first:
+      213: -140597788270771149
+    second: Cut_Ruby_voyager_dither_3
+  - first:
+      213: -6386862542984104342
+    second: Cut_Ruby_voyager_dither_4
+  - first:
+      213: -1234947005563339649
+    second: Cut_Ruby_voyager_dither_5
+  - first:
+      213: 2665768037565009353
+    second: Cut_Ruby_voyager_dither_6
+  - first:
+      213: -8373573846247993898
+    second: Cut_Ruby_voyager_dither_7
+  - first:
+      213: -7460747708172209787
+    second: Cut_Ruby_voyager_dither_8
+  - first:
+      213: -577435953150383356
+    second: Cut_Ruby_voyager_dither_9
+  - first:
+      213: 8224416433723721604
+    second: Cut_Ruby_voyager_dither_10
+  - first:
+      213: -468923560121957816
+    second: Cut_Ruby_voyager_dither_11
+  - first:
+      213: 5400804882135227165
+    second: Cut_Ruby_voyager_dither_12
+  - first:
+      213: -7474939039883429212
+    second: Cut_Ruby_voyager_dither_13
+  - first:
+      213: -1699331311035469353
+    second: Cut_Ruby_voyager_dither_14
+  - first:
+      213: 6456908759395220361
+    second: Cut_Ruby_voyager_dither_15
+  - first:
+      213: -9192705759647221504
+    second: Cut_Ruby_voyager_dither_16
+  - first:
+      213: 3894868438290932095
+    second: Cut_Ruby_voyager_dither_17
+  - first:
+      213: 2378235489354814355
+    second: Cut_Ruby_voyager_dither_18
+  - first:
+      213: 6497734691547015980
+    second: Cut_Ruby_voyager_dither_19
+  - first:
+      213: -6369249384406811395
+    second: Cut_Ruby_voyager_dither_20
+  - first:
+      213: 1283433148152601970
+    second: Cut_Ruby_voyager_dither_21
+  - first:
+      213: -5686037765036044156
+    second: Cut_Ruby_voyager_dither_22
+  - first:
+      213: -7836300270665939525
+    second: Cut_Ruby_voyager_dither_23
+  - first:
+      213: -5227024087762698923
+    second: Cut_Ruby_voyager_dither_24
+  - first:
+      213: -3041771847440972322
+    second: Cut_Ruby_voyager_dither_25
+  - first:
+      213: -4552078408502288640
+    second: Cut_Ruby_voyager_dither_26
+  - first:
+      213: 7397191609274079568
+    second: Cut_Ruby_voyager_dither_27
+  - first:
+      213: 5135538131178144541
+    second: Cut_Ruby_voyager_dither_28
+  - first:
+      213: 5790793427969514347
+    second: Cut_Ruby_voyager_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 297
+        width: 74
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174f667eb86a831f0800000000000000
+      internalID: -1064918192060173199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_1
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 298
+        width: 70
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a6cdc15d3fa5c80800000000000000
+      internalID: -8333080063857890781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_2
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 297
+        width: 68
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d783268ae5f4ac0800000000000000
+      internalID: -3868769477592580864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_3
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 296
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3344ae57e0f7c0ef0800000000000000
+      internalID: -140597788270771149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_4
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 296
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a663f203b5e4d57a0800000000000000
+      internalID: -6386862542984104342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_5
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 296
+        width: 65
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7cf6f0dd369cdee0800000000000000
+      internalID: -1234947005563339649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_6
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 295
+        width: 68
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd07a408e5bef420800000000000000
+      internalID: 2665768037565009353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_7
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 296
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd03e1b3f61bcb80800000000000000
+      internalID: -8373573846247993898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_8
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 200
+        width: 65
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581f597fc79167890800000000000000
+      internalID: -7460747708172209787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_9
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 201
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40baeeb5f098cf7f0800000000000000
+      internalID: -577435953150383356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_10
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 201
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487ccf0fb2ff22270800000000000000
+      internalID: 8224416433723721604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_11
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 202
+        width: 71
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8428e1ca18c0e79f0800000000000000
+      internalID: -468923560121957816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_12
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 202
+        width: 71
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b9dd4fc6383fa40800000000000000
+      internalID: 5400804882135227165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_13
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 202
+        width: 74
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa7c021c8ea34890800000000000000
+      internalID: -7474939039883429212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_14
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 202
+        width: 75
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d138021d23ca68e0800000000000000
+      internalID: -1699331311035469353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_15
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 202
+        width: 74
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b3cd67e4c8b9950800000000000000
+      internalID: 6456908759395220361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_16
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 106
+        width: 70
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0093a8f01d2fc6080800000000000000
+      internalID: -9192705759647221504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_17
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 106
+        width: 68
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71263f653a5d0630800000000000000
+      internalID: 3894868438290932095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_18
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 106
+        width: 67
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393983fb390310120800000000000000
+      internalID: 2378235489354814355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_19
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 106
+        width: 67
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b646686479c2a50800000000000000
+      internalID: 6497734691547015980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_20
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 105
+        width: 65
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc7e8c3e61eb97a0800000000000000
+      internalID: -6369249384406811395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_21
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 105
+        width: 68
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27dd898f5abafc110800000000000000
+      internalID: 1283433148152601970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_22
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 105
+        width: 68
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480129357c22711b0800000000000000
+      internalID: -5686037765036044156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_23
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 105
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5c8ad1c6edf3390800000000000000
+      internalID: -7836300270665939525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_24
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 9
+        width: 67
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d7e704941e577b0800000000000000
+      internalID: -5227024087762698923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_25
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 9
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed54f79ee9479c5d0800000000000000
+      internalID: -3041771847440972322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_26
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 9
+        width: 71
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00fde7f2ec4c3d0c0800000000000000
+      internalID: -4552078408502288640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_27
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 9
+        width: 72
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059184e939a18a660800000000000000
+      internalID: 7397191609274079568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_28
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 9
+        width: 74
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13c85798b8154740800000000000000
+      internalID: 5135538131178144541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Ruby_voyager_dither_29
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 9
+        width: 75
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b1ac911f70d5050800000000000000
+      internalID: 5790793427969514347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cut_Ruby_voyager_dither_0: -1064918192060173199
+      Cut_Ruby_voyager_dither_1: -8333080063857890781
+      Cut_Ruby_voyager_dither_10: 8224416433723721604
+      Cut_Ruby_voyager_dither_11: -468923560121957816
+      Cut_Ruby_voyager_dither_12: 5400804882135227165
+      Cut_Ruby_voyager_dither_13: -7474939039883429212
+      Cut_Ruby_voyager_dither_14: -1699331311035469353
+      Cut_Ruby_voyager_dither_15: 6456908759395220361
+      Cut_Ruby_voyager_dither_16: -9192705759647221504
+      Cut_Ruby_voyager_dither_17: 3894868438290932095
+      Cut_Ruby_voyager_dither_18: 2378235489354814355
+      Cut_Ruby_voyager_dither_19: 6497734691547015980
+      Cut_Ruby_voyager_dither_2: -3868769477592580864
+      Cut_Ruby_voyager_dither_20: -6369249384406811395
+      Cut_Ruby_voyager_dither_21: 1283433148152601970
+      Cut_Ruby_voyager_dither_22: -5686037765036044156
+      Cut_Ruby_voyager_dither_23: -7836300270665939525
+      Cut_Ruby_voyager_dither_24: -5227024087762698923
+      Cut_Ruby_voyager_dither_25: -3041771847440972322
+      Cut_Ruby_voyager_dither_26: -4552078408502288640
+      Cut_Ruby_voyager_dither_27: 7397191609274079568
+      Cut_Ruby_voyager_dither_28: 5135538131178144541
+      Cut_Ruby_voyager_dither_29: 5790793427969514347
+      Cut_Ruby_voyager_dither_3: -140597788270771149
+      Cut_Ruby_voyager_dither_4: -6386862542984104342
+      Cut_Ruby_voyager_dither_5: -1234947005563339649
+      Cut_Ruby_voyager_dither_6: 2665768037565009353
+      Cut_Ruby_voyager_dither_7: -8373573846247993898
+      Cut_Ruby_voyager_dither_8: -7460747708172209787
+      Cut_Ruby_voyager_dither_9: -577435953150383356
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

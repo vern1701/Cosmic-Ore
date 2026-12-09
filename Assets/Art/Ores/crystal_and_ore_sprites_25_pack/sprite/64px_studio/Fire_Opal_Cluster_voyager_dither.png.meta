@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 288fb6bf7398dcc49953cae5165681a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1815855446457289586
+    second: Fire_Opal_Cluster_voyager_dither_0
+  - first:
+      213: 9147310347870789129
+    second: Fire_Opal_Cluster_voyager_dither_1
+  - first:
+      213: 470913952052154710
+    second: Fire_Opal_Cluster_voyager_dither_2
+  - first:
+      213: 400473168446193993
+    second: Fire_Opal_Cluster_voyager_dither_3
+  - first:
+      213: 4711133728725395727
+    second: Fire_Opal_Cluster_voyager_dither_4
+  - first:
+      213: 3025267718859559793
+    second: Fire_Opal_Cluster_voyager_dither_5
+  - first:
+      213: -6935168094885485424
+    second: Fire_Opal_Cluster_voyager_dither_6
+  - first:
+      213: 3929853236706184779
+    second: Fire_Opal_Cluster_voyager_dither_7
+  - first:
+      213: 8852046941855755901
+    second: Fire_Opal_Cluster_voyager_dither_8
+  - first:
+      213: 413389476432137206
+    second: Fire_Opal_Cluster_voyager_dither_9
+  - first:
+      213: 4202085762889688313
+    second: Fire_Opal_Cluster_voyager_dither_10
+  - first:
+      213: -3608167629908234792
+    second: Fire_Opal_Cluster_voyager_dither_11
+  - first:
+      213: 3863429782298976450
+    second: Fire_Opal_Cluster_voyager_dither_12
+  - first:
+      213: -5697631534883099342
+    second: Fire_Opal_Cluster_voyager_dither_13
+  - first:
+      213: 708964450712351635
+    second: Fire_Opal_Cluster_voyager_dither_14
+  - first:
+      213: 961721147474087583
+    second: Fire_Opal_Cluster_voyager_dither_15
+  - first:
+      213: -8333239574044672720
+    second: Fire_Opal_Cluster_voyager_dither_16
+  - first:
+      213: 7002678131775822220
+    second: Fire_Opal_Cluster_voyager_dither_17
+  - first:
+      213: -4857839210980836290
+    second: Fire_Opal_Cluster_voyager_dither_18
+  - first:
+      213: -2904772028763019584
+    second: Fire_Opal_Cluster_voyager_dither_19
+  - first:
+      213: -1252290701213846814
+    second: Fire_Opal_Cluster_voyager_dither_20
+  - first:
+      213: 3252839362666965953
+    second: Fire_Opal_Cluster_voyager_dither_21
+  - first:
+      213: 5287880340886357669
+    second: Fire_Opal_Cluster_voyager_dither_22
+  - first:
+      213: -7569075613113397476
+    second: Fire_Opal_Cluster_voyager_dither_23
+  - first:
+      213: 6527516030279542895
+    second: Fire_Opal_Cluster_voyager_dither_24
+  - first:
+      213: 3324503964676355947
+    second: Fire_Opal_Cluster_voyager_dither_25
+  - first:
+      213: 4280641350289585919
+    second: Fire_Opal_Cluster_voyager_dither_26
+  - first:
+      213: -4835391664295648956
+    second: Fire_Opal_Cluster_voyager_dither_27
+  - first:
+      213: -5540204787861692013
+    second: Fire_Opal_Cluster_voyager_dither_28
+  - first:
+      213: -4630060622091661781
+    second: Fire_Opal_Cluster_voyager_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 195
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b8b8168e6333910800000000000000
+      internalID: 1815855446457289586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 195
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ed71ffb46c1fe70800000000000000
+      internalID: 9147310347870789129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_2
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 195
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65118df8eb5098600800000000000000
+      internalID: 470913952052154710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_3
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 194
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9418f439934ce8500800000000000000
+      internalID: 400473168446193993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_4
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 195
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09e9066a2f416140800000000000000
+      internalID: 4711133728725395727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_5
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 194
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173941536f8ebf920800000000000000
+      internalID: 3025267718859559793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_6
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 194
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0946abe9c5551cf90800000000000000
+      internalID: -6935168094885485424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_7
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 195
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e8a4192b4a98630800000000000000
+      internalID: 3929853236706184779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 131
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e25602bc9c8da70800000000000000
+      internalID: 8852046941855755901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_9
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 131
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb4f90e987acb500800000000000000
+      internalID: 413389476432137206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_10
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 131
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f424ccdcbec05a30800000000000000
+      internalID: 4202085762889688313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_11
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 131
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dda14158a63dedc0800000000000000
+      internalID: -3608167629908234792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_12
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 131
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0689ceae8ad9530800000000000000
+      internalID: 3863429782298976450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_13
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 131
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23daa3e6e42fde0b0800000000000000
+      internalID: -5697631534883099342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_14
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 131
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393f613696fb6d900800000000000000
+      internalID: 708964450712351635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_15
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 131
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e8c28c948b85d00800000000000000
+      internalID: 961721147474087583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_16
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 67
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03df6d042c26a5c80800000000000000
+      internalID: -8333239574044672720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_17
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 67
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89d4e8b8a28e2160800000000000000
+      internalID: 7002678131775822220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_18
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 67
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3cf58db9fc759cb0800000000000000
+      internalID: -4857839210980836290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_19
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 67
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6e610ea3d20b7d0800000000000000
+      internalID: -2904772028763019584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_20
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 67
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2bf9efd38fe9ee0800000000000000
+      internalID: -1252290701213846814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_21
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 67
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb2c238a28642d20800000000000000
+      internalID: 3252839362666965953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_22
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 67
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a68d455723526940800000000000000
+      internalID: 5287880340886357669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_23
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 67
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1fcd4225dd35f690800000000000000
+      internalID: -7569075613113397476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_24
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 3
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68ea7ace35669a50800000000000000
+      internalID: 6527516030279542895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_25
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 3
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6779ecedb2032e20800000000000000
+      internalID: 3324503964676355947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_26
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 2
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6fbd6d0a4e76b30800000000000000
+      internalID: 4280641350289585919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_27
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 2
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441e5cb76ec35ecb0800000000000000
+      internalID: -4835391664295648956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_28
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 3
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391e594491d3d13b0800000000000000
+      internalID: -5540204787861692013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Opal_Cluster_voyager_dither_29
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 3
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ec3b33568bebfb0800000000000000
+      internalID: -4630060622091661781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fire_Opal_Cluster_voyager_dither_0: 1815855446457289586
+      Fire_Opal_Cluster_voyager_dither_1: 9147310347870789129
+      Fire_Opal_Cluster_voyager_dither_10: 4202085762889688313
+      Fire_Opal_Cluster_voyager_dither_11: -3608167629908234792
+      Fire_Opal_Cluster_voyager_dither_12: 3863429782298976450
+      Fire_Opal_Cluster_voyager_dither_13: -5697631534883099342
+      Fire_Opal_Cluster_voyager_dither_14: 708964450712351635
+      Fire_Opal_Cluster_voyager_dither_15: 961721147474087583
+      Fire_Opal_Cluster_voyager_dither_16: -8333239574044672720
+      Fire_Opal_Cluster_voyager_dither_17: 7002678131775822220
+      Fire_Opal_Cluster_voyager_dither_18: -4857839210980836290
+      Fire_Opal_Cluster_voyager_dither_19: -2904772028763019584
+      Fire_Opal_Cluster_voyager_dither_2: 470913952052154710
+      Fire_Opal_Cluster_voyager_dither_20: -1252290701213846814
+      Fire_Opal_Cluster_voyager_dither_21: 3252839362666965953
+      Fire_Opal_Cluster_voyager_dither_22: 5287880340886357669
+      Fire_Opal_Cluster_voyager_dither_23: -7569075613113397476
+      Fire_Opal_Cluster_voyager_dither_24: 6527516030279542895
+      Fire_Opal_Cluster_voyager_dither_25: 3324503964676355947
+      Fire_Opal_Cluster_voyager_dither_26: 4280641350289585919
+      Fire_Opal_Cluster_voyager_dither_27: -4835391664295648956
+      Fire_Opal_Cluster_voyager_dither_28: -5540204787861692013
+      Fire_Opal_Cluster_voyager_dither_29: -4630060622091661781
+      Fire_Opal_Cluster_voyager_dither_3: 400473168446193993
+      Fire_Opal_Cluster_voyager_dither_4: 4711133728725395727
+      Fire_Opal_Cluster_voyager_dither_5: 3025267718859559793
+      Fire_Opal_Cluster_voyager_dither_6: -6935168094885485424
+      Fire_Opal_Cluster_voyager_dither_7: 3929853236706184779
+      Fire_Opal_Cluster_voyager_dither_8: 8852046941855755901
+      Fire_Opal_Cluster_voyager_dither_9: 413389476432137206
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

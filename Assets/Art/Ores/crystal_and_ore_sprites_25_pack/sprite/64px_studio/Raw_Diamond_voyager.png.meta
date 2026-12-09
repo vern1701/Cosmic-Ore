@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 3c5921269e3db2f4d954293fbd1952dc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6841546131246282920
+    second: Raw_Diamond_voyager_0
+  - first:
+      213: -6362932976652777366
+    second: Raw_Diamond_voyager_1
+  - first:
+      213: 7828392133541065351
+    second: Raw_Diamond_voyager_2
+  - first:
+      213: 4604855707622090920
+    second: Raw_Diamond_voyager_3
+  - first:
+      213: -7253848089550528715
+    second: Raw_Diamond_voyager_4
+  - first:
+      213: -3192786136976388402
+    second: Raw_Diamond_voyager_5
+  - first:
+      213: -4350532206039618136
+    second: Raw_Diamond_voyager_6
+  - first:
+      213: 6389631211501501020
+    second: Raw_Diamond_voyager_7
+  - first:
+      213: -2399679702021607211
+    second: Raw_Diamond_voyager_8
+  - first:
+      213: 4906975332432676228
+    second: Raw_Diamond_voyager_9
+  - first:
+      213: -3514274074998538873
+    second: Raw_Diamond_voyager_10
+  - first:
+      213: 4397019683239201598
+    second: Raw_Diamond_voyager_11
+  - first:
+      213: 7084794136103281904
+    second: Raw_Diamond_voyager_12
+  - first:
+      213: -786618270321947695
+    second: Raw_Diamond_voyager_13
+  - first:
+      213: 7918018053771197816
+    second: Raw_Diamond_voyager_14
+  - first:
+      213: 854120105661806039
+    second: Raw_Diamond_voyager_15
+  - first:
+      213: 1566773494658911405
+    second: Raw_Diamond_voyager_16
+  - first:
+      213: 6999608661266666797
+    second: Raw_Diamond_voyager_17
+  - first:
+      213: -5861123263840810346
+    second: Raw_Diamond_voyager_18
+  - first:
+      213: -8673635752700500302
+    second: Raw_Diamond_voyager_19
+  - first:
+      213: 3723831564460698739
+    second: Raw_Diamond_voyager_20
+  - first:
+      213: 4178109119249166052
+    second: Raw_Diamond_voyager_21
+  - first:
+      213: 99716608428288432
+    second: Raw_Diamond_voyager_22
+  - first:
+      213: -164017713277690909
+    second: Raw_Diamond_voyager_23
+  - first:
+      213: -604760421511713585
+    second: Raw_Diamond_voyager_24
+  - first:
+      213: -1928034134631083697
+    second: Raw_Diamond_voyager_25
+  - first:
+      213: 5767506254667856991
+    second: Raw_Diamond_voyager_26
+  - first:
+      213: 1192120072155111252
+    second: Raw_Diamond_voyager_27
+  - first:
+      213: -8758493956625649557
+    second: Raw_Diamond_voyager_28
+  - first:
+      213: 8943328370131462510
+    second: Raw_Diamond_voyager_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 195
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8f16355fd02fe50800000000000000
+      internalID: 6841546131246282920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 195
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a680ef48b2252b7a0800000000000000
+      internalID: -6362932976652777366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_2
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 194
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7827d2a3b2904ac60800000000000000
+      internalID: 7828392133541065351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_3
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 194
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8aeb65edbb7ef30800000000000000
+      internalID: 4604855707622090920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_4
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 194
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fd1b75897255b90800000000000000
+      internalID: -7253848089550528715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_5
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 195
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece0bbdace1f0b3d0800000000000000
+      internalID: -3192786136976388402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_6
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 195
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8adac1b320ecf93c0800000000000000
+      internalID: -4350532206039618136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_7
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 195
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5abb4fabb78ca850800000000000000
+      internalID: 6389631211501501020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_8
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 131
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0794a6600a2bed0800000000000000
+      internalID: -2399679702021607211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_9
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 131
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485014b0114191440800000000000000
+      internalID: 4906975332432676228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_10
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 131
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78df854295aca3fc0800000000000000
+      internalID: -3514274074998538873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_11
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 131
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b8fd10b1a550d30800000000000000
+      internalID: 4397019683239201598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_12
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 131
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4e43ddabe325260800000000000000
+      internalID: 7084794136103281904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_13
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 131
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbc0afc9de5515f0800000000000000
+      internalID: -786618270321947695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_14
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 131
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d792ce77372ed60800000000000000
+      internalID: 7918018053771197816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_15
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 131
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5bd75f5b17adb00800000000000000
+      internalID: 854120105661806039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_16
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 67
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac44a8313c4eb510800000000000000
+      internalID: 1566773494658911405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_17
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 67
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d251c8dedfa932160800000000000000
+      internalID: 6999608661266666797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_18
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 67
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a8df1f17b19aea0800000000000000
+      internalID: -5861123263840810346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_19
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 67
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6a821ec3e01a780800000000000000
+      internalID: -8673635752700500302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_20
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 67
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c21130415bda330800000000000000
+      internalID: 3723831564460698739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_21
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 67
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eeaaad7b10abf930800000000000000
+      internalID: 4178109119249166052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_22
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 67
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9239f1ab3426100800000000000000
+      internalID: 99716608428288432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_23
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 67
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb163f32ca49bdf0800000000000000
+      internalID: -164017713277690909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_24
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 3
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc249dc9957b97f0800000000000000
+      internalID: -604760421511713585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_25
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 3
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f419c727b2f3e35e0800000000000000
+      internalID: -1928034134631083697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_26
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 2
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c325d816c4a0050800000000000000
+      internalID: 5767506254667856991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_27
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 2
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f1b66b3e24b8010800000000000000
+      internalID: 1192120072155111252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_28
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 3
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b603ce3a624937680800000000000000
+      internalID: -8758493956625649557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raw_Diamond_voyager_29
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 3
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69eb53d4c51d1c70800000000000000
+      internalID: 8943328370131462510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Raw_Diamond_voyager_0: 6841546131246282920
+      Raw_Diamond_voyager_1: -6362932976652777366
+      Raw_Diamond_voyager_10: -3514274074998538873
+      Raw_Diamond_voyager_11: 4397019683239201598
+      Raw_Diamond_voyager_12: 7084794136103281904
+      Raw_Diamond_voyager_13: -786618270321947695
+      Raw_Diamond_voyager_14: 7918018053771197816
+      Raw_Diamond_voyager_15: 854120105661806039
+      Raw_Diamond_voyager_16: 1566773494658911405
+      Raw_Diamond_voyager_17: 6999608661266666797
+      Raw_Diamond_voyager_18: -5861123263840810346
+      Raw_Diamond_voyager_19: -8673635752700500302
+      Raw_Diamond_voyager_2: 7828392133541065351
+      Raw_Diamond_voyager_20: 3723831564460698739
+      Raw_Diamond_voyager_21: 4178109119249166052
+      Raw_Diamond_voyager_22: 99716608428288432
+      Raw_Diamond_voyager_23: -164017713277690909
+      Raw_Diamond_voyager_24: -604760421511713585
+      Raw_Diamond_voyager_25: -1928034134631083697
+      Raw_Diamond_voyager_26: 5767506254667856991
+      Raw_Diamond_voyager_27: 1192120072155111252
+      Raw_Diamond_voyager_28: -8758493956625649557
+      Raw_Diamond_voyager_29: 8943328370131462510
+      Raw_Diamond_voyager_3: 4604855707622090920
+      Raw_Diamond_voyager_4: -7253848089550528715
+      Raw_Diamond_voyager_5: -3192786136976388402
+      Raw_Diamond_voyager_6: -4350532206039618136
+      Raw_Diamond_voyager_7: 6389631211501501020
+      Raw_Diamond_voyager_8: -2399679702021607211
+      Raw_Diamond_voyager_9: 4906975332432676228
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

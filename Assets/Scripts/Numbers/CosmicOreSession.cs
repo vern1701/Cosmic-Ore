@@ -3,9 +3,8 @@ using System;
 namespace CosmicOre.Numbers
 {
     /// <summary>
-    /// Integrates CurrencyWallet, MiningLoopState, PickaxeUpgradeModel, and ActiveSkillModel into a single cohesive game session.
-    /// Automatically syncs pickaxe roster damage and active skill buffs to mining stats, awards Pickaxe Mastery XP on ore breaks,
-    /// and coordinates Awakening soft resets while preserving Pickaxe Mastery.
+    /// Integrates CurrencyWallet, MiningLoopState, PickaxeUpgradeModel, ActiveSkillModel,
+    /// and the 25-Layer PrestigeLayerSystem into a single cohesive game session.
     /// </summary>
     public class CosmicOreSession : IDisposable
     {
@@ -13,6 +12,7 @@ namespace CosmicOre.Numbers
         public MiningLoopState Mining { get; }
         public PickaxeUpgradeModel Pickaxes { get; }
         public ActiveSkillModel Skills { get; }
+        public PrestigeLayerSystem Prestige { get; }
 
         /// <summary>
         /// Unarmed click damage before any pickaxes are unlocked (defaults to 1.0).
@@ -42,6 +42,7 @@ namespace CosmicOre.Numbers
             Mining = new MiningLoopState(Wallet, seed);
             Pickaxes = new PickaxeUpgradeModel(Wallet, pickaxeCount);
             Skills = new ActiveSkillModel();
+            Prestige = new PrestigeLayerSystem();
 
             BaseUnarmedClickDamage = (HyperDouble)1.0;
             BaseMasteryXpPerBreak = (HyperDouble)1.0;
@@ -50,12 +51,14 @@ namespace CosmicOre.Numbers
 
             Pickaxes.OnRosterDamageChanged += SyncClickDamageFromPickaxes;
             Mining.OnOreBroken += HandleOreBroken;
+            Prestige.OnPrestigeModifiersChanged += SyncStatsFromPickaxes;
 
             SyncClickDamageFromPickaxes();
         }
 
         /// <summary>
-        /// Recalculates mining stats from role-specific damage, unlocked pickaxe perks, and active skill buffs.
+        /// Recalculates mining stats from role-specific damage, unlocked pickaxe perks, active skill buffs,
+        /// and permanent 25-layer prestige upgrades.
         /// </summary>
         public void SyncStatsFromPickaxes()
         {
@@ -63,16 +66,26 @@ namespace CosmicOre.Numbers
             Mining.BaseDps = Pickaxes.GetDpsPickaxeDamage();
 
             var bonuses = Pickaxes.GetAggregatedGlobalPerkBonuses();
+            PrestigeGlobalBonuses prestigeBonuses = Prestige != null
+                ? Prestige.GetAggregatedBonuses()
+                : new PrestigeGlobalBonuses((HyperDouble)1.0, (HyperDouble)1.0, (HyperDouble)1.0, 0.0, 0.0, (HyperDouble)1.0);
+
             double skillDamageMult = Skills != null ? Skills.GetDamageMultiplier() : 1.0;
             double skillGoldMult = Skills != null ? Skills.GetGoldMultiplier() : 1.0;
             double skillCritBonus = Skills != null ? Skills.GetBonusCritChance() : 0.0;
 
-            Mining.DpsMultiplier = (HyperDouble)(bonuses.globalDpsMultiplier * skillDamageMult);
-            Mining.ClickDamageMultiplier = (HyperDouble)(bonuses.globalClickMultiplier * skillDamageMult);
+            Mining.DpsMultiplier = (HyperDouble)(bonuses.globalDpsMultiplier * skillDamageMult) * prestigeBonuses.DpsMultiplier;
+            Mining.ClickDamageMultiplier = (HyperDouble)(bonuses.globalClickMultiplier * skillDamageMult) * prestigeBonuses.ClickDamageMultiplier;
             Mining.DpsToClickDamageRatio = bonuses.dpsToClickRatio;
-            Mining.GoldMultiplier = (HyperDouble)(bonuses.goldDropMultiplier * skillGoldMult);
+            Mining.GoldMultiplier = (HyperDouble)(bonuses.goldDropMultiplier * skillGoldMult) * prestigeBonuses.GoldMultiplier;
             Mining.BonusCritChance = bonuses.bonusCritChance + skillCritBonus;
-            Mining.BonusCritMultiplier = bonuses.bonusCritMultiplier;
+            Mining.BonusCritMultiplier = bonuses.bonusCritMultiplier + prestigeBonuses.BonusCritMultiplier;
+            Mining.BossTimerExtensionSeconds = prestigeBonuses.BossTimerExtensionSeconds;
+            Mining.BonusCritChance = bonuses.bonusCritChance + skillCritBonus + prestigeBonuses.BonusCritChance;
+            Mining.ExtraFloorSkipChance = prestigeBonuses.ExtraFloorSkipChance;
+            MasteryXpMultiplier = prestigeBonuses.MasteryXpMultiplier;
+
+
             OnSessionUpdated?.Invoke();
         }
 
@@ -144,9 +157,7 @@ namespace CosmicOre.Numbers
         }
 
         /// <summary>
-        /// Performs an Awakening soft reset if the player can afford the Taskium requirement.
-        /// Resets Gold, floor progress, active skill timers, and pickaxe levels while preserving Pickaxe Mastery,
-        /// Cosmic Shards, and remaining Taskium.
+        /// Performs a legacy Taskium-based Awakening soft reset.
         /// </summary>
         public bool TryAwaken(HyperDouble taskiumCost)
         {
@@ -155,7 +166,6 @@ namespace CosmicOre.Numbers
                 return false;
             }
 
-            // Reset run-specific Gold and pickaxe levels
             HyperDouble currentGold = Wallet.GetBalance(CurrencyType.Gold);
             if (currentGold > HyperDouble.Zero)
             {
@@ -174,10 +184,57 @@ namespace CosmicOre.Numbers
             return true;
         }
 
+        /// <summary>
+        /// Executes a 25-layer prestige reset (Layer 0 = Awakening at Floor 100, Layer 1 = Ascension at Floor 1,000, etc.).
+        /// Awards the layer's prestige currency, resets Gold, pickaxe levels, active skills, and lower prestige layers,
+        /// and returns the player to Floor 1 while keeping defeated boss unlocks (ExactHighestUnlockedFloor).
+        /// </summary>
+        public bool TryPrestigeLayer(int layerIndex)
+        {
+            if (Prestige == null) return false;
+
+            HyperDouble earned = Prestige.ExecutePrestige(layerIndex, Mining.ExactHighestUnlockedFloor);
+            if (earned <= HyperDouble.Zero)
+            {
+                return false;
+            }
+
+            HyperDouble currentGold = Wallet.GetBalance(CurrencyType.Gold);
+            if (currentGold > HyperDouble.Zero)
+            {
+                Wallet.TrySpend(CurrencyType.Gold, currentGold);
+            }
+
+            Skills?.ResetAll();
+            Pickaxes.ResetAllForAwakening();
+            Mining.AutoAdvance = true;
+            int startingFloor = 1 + Prestige.GetAggregatedBonuses().StartingFloorBonus;
+            Mining.SetFloor(startingFloor);
+            SyncStatsFromPickaxes();
+
+            if (layerIndex == 0)
+            {
+                AwakeningCount++;
+                OnAwakeningCompleted?.Invoke(AwakeningCount);
+            }
+
+            OnSessionUpdated?.Invoke();
+            return true;
+        }
+        public void SetAwakeningCount(int count)
+        {
+            AwakeningCount = Math.Max(0, count);
+            OnSessionUpdated?.Invoke();
+        }
+
         public void Dispose()
         {
             Pickaxes.OnRosterDamageChanged -= SyncClickDamageFromPickaxes;
             Mining.OnOreBroken -= HandleOreBroken;
+            if (Prestige != null)
+            {
+                Prestige.OnPrestigeModifiersChanged -= SyncStatsFromPickaxes;
+            }
         }
     }
 }

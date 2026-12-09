@@ -1,3 +1,4 @@
+using CosmicOre.Numbers;
 using System;
 using System.Collections.Generic;
 
@@ -66,18 +67,25 @@ namespace CosmicOre.Numbers
             RemainingActiveTime = 0.0;
             RemainingCooldown = 0.0;
         }
-    }
+
+        public void RestoreTimers(double remainingCooldown, double remainingActiveTime)
+        {
+            RemainingCooldown = Math.Max(0.0, remainingCooldown);
+            RemainingActiveTime = Math.Max(0.0, remainingActiveTime);
+        }
+    } // <-- This closes ActiveSkillState
+
 
     public sealed class ActiveSkillModel
-    {
-        private readonly Dictionary<ActiveSkillId, ActiveSkillState> _skills;
-        private readonly List<ActiveSkillState> _orderedSkills;
-
-        public IReadOnlyList<ActiveSkillState> Skills => _orderedSkills;
-
-        public ActiveSkillModel()
         {
-            _orderedSkills = new List<ActiveSkillState>
+            private readonly Dictionary<ActiveSkillId, ActiveSkillState> _skills;
+            private readonly List<ActiveSkillState> _orderedSkills;
+
+            public IReadOnlyList<ActiveSkillState> Skills => _orderedSkills;
+
+            public ActiveSkillModel()
+            {
+                _orderedSkills = new List<ActiveSkillState>
             {
                 new ActiveSkillState(ActiveSkillId.PowerStrike, "Power Strike", cooldownDuration: 30.0, activeDuration: 0.0),
                 new ActiveSkillState(ActiveSkillId.CriticalSurge, "Critical Surge", cooldownDuration: 60.0, activeDuration: 15.0),
@@ -85,45 +93,45 @@ namespace CosmicOre.Numbers
                 new ActiveSkillState(ActiveSkillId.GoldRush, "Gold Rush", cooldownDuration: 120.0, activeDuration: 20.0)
             };
 
-            _skills = new Dictionary<ActiveSkillId, ActiveSkillState>(_orderedSkills.Count);
-            for (int i = 0; i < _orderedSkills.Count; i++)
-            {
-                _skills[_orderedSkills[i].Id] = _orderedSkills[i];
+                _skills = new Dictionary<ActiveSkillId, ActiveSkillState>(_orderedSkills.Count);
+                for (int i = 0; i < _orderedSkills.Count; i++)
+                {
+                    _skills[_orderedSkills[i].Id] = _orderedSkills[i];
+                }
             }
-        }
 
-        public ActiveSkillState GetSkill(ActiveSkillId id)
-        {
-            return _skills[id];
-        }
-
-        public bool TryActivate(ActiveSkillId id)
-        {
-            return _skills.TryGetValue(id, out ActiveSkillState skill) && skill.TryActivate();
-        }
-
-        public void Tick(double deltaSeconds)
-        {
-            for (int i = 0; i < _orderedSkills.Count; i++)
+            public ActiveSkillState GetSkill(ActiveSkillId id)
             {
-                _orderedSkills[i].Tick(deltaSeconds);
+                return _skills[id];
             }
-        }
 
-        public double GetBonusCritChance()
-        {
-            return _skills[ActiveSkillId.CriticalSurge].IsActive ? 0.50 : 0.0;
-        }
+            public bool TryActivate(ActiveSkillId id)
+            {
+                return _skills.TryGetValue(id, out ActiveSkillState skill) && skill.TryActivate();
+            }
 
-        public double GetDamageMultiplier()
-        {
-            return _skills[ActiveSkillId.Overdrive].IsActive ? 2.0 : 1.0;
-        }
+            public void Tick(double deltaSeconds)
+            {
+                for (int i = 0; i < _orderedSkills.Count; i++)
+                {
+                    _orderedSkills[i].Tick(deltaSeconds);
+                }
+            }
 
-        public double GetGoldMultiplier()
-        {
-            return _skills[ActiveSkillId.GoldRush].IsActive ? 2.0 : 1.0;
-        }
+            public double GetBonusCritChance()
+            {
+                return _skills[ActiveSkillId.CriticalSurge].IsActive ? 0.50 : 0.0;
+            }
+
+            public double GetDamageMultiplier()
+            {
+                return _skills[ActiveSkillId.Overdrive].IsActive ? 2.0 : 1.0;
+            }
+
+            public double GetGoldMultiplier()
+            {
+                return _skills[ActiveSkillId.GoldRush].IsActive ? 2.0 : 1.0;
+            }
 
         public void ResetAll()
         {
@@ -132,5 +140,13 @@ namespace CosmicOre.Numbers
                 _orderedSkills[i].Reset();
             }
         }
-    }
-}
+
+        public void RestoreSkillTimers(ActiveSkillId id, double remainingCooldown, double remainingActiveTime)
+        {
+            if (_skills.TryGetValue(id, out ActiveSkillState skill))
+            {
+                skill.RestoreTimers(remainingCooldown, remainingActiveTime);
+            }
+        }
+    } // <-- This closes ActiveSkillModel
+} // <-- This closes namespace CosmicOre.Numbers

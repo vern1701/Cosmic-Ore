@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: b3a580e1d761718479fde60f17fff666
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6677412361927555196
+    second: Obsidian_Shard_nopalette_0
+  - first:
+      213: 8084625050696796985
+    second: Obsidian_Shard_nopalette_1
+  - first:
+      213: -3904899386196131469
+    second: Obsidian_Shard_nopalette_2
+  - first:
+      213: 8789471789513389862
+    second: Obsidian_Shard_nopalette_3
+  - first:
+      213: -5076824576988048025
+    second: Obsidian_Shard_nopalette_4
+  - first:
+      213: -8491523180833145383
+    second: Obsidian_Shard_nopalette_5
+  - first:
+      213: -136167282369706886
+    second: Obsidian_Shard_nopalette_6
+  - first:
+      213: -4507851844213046945
+    second: Obsidian_Shard_nopalette_7
+  - first:
+      213: -1047441616724436714
+    second: Obsidian_Shard_nopalette_8
+  - first:
+      213: 6419935997727029051
+    second: Obsidian_Shard_nopalette_9
+  - first:
+      213: -9084072718127625675
+    second: Obsidian_Shard_nopalette_10
+  - first:
+      213: 4044427229078225097
+    second: Obsidian_Shard_nopalette_11
+  - first:
+      213: -6356569868008229720
+    second: Obsidian_Shard_nopalette_12
+  - first:
+      213: -5486769581733095313
+    second: Obsidian_Shard_nopalette_13
+  - first:
+      213: 8233538026168068652
+    second: Obsidian_Shard_nopalette_14
+  - first:
+      213: -5198466464084776572
+    second: Obsidian_Shard_nopalette_15
+  - first:
+      213: 6153874112552873741
+    second: Obsidian_Shard_nopalette_16
+  - first:
+      213: 7871261393811495097
+    second: Obsidian_Shard_nopalette_17
+  - first:
+      213: -6074067381137017949
+    second: Obsidian_Shard_nopalette_18
+  - first:
+      213: -588809337243089537
+    second: Obsidian_Shard_nopalette_19
+  - first:
+      213: 7020285262825464743
+    second: Obsidian_Shard_nopalette_20
+  - first:
+      213: 2902703325799719365
+    second: Obsidian_Shard_nopalette_21
+  - first:
+      213: 459311499321737251
+    second: Obsidian_Shard_nopalette_22
+  - first:
+      213: -8943898623347688560
+    second: Obsidian_Shard_nopalette_23
+  - first:
+      213: 8049166811020236800
+    second: Obsidian_Shard_nopalette_24
+  - first:
+      213: 1428949103945955645
+    second: Obsidian_Shard_nopalette_25
+  - first:
+      213: -8663118440092370086
+    second: Obsidian_Shard_nopalette_26
+  - first:
+      213: 7390750008102199243
+    second: Obsidian_Shard_nopalette_27
+  - first:
+      213: -8523580173040586898
+    second: Obsidian_Shard_nopalette_28
+  - first:
+      213: -4462304840595261946
+    second: Obsidian_Shard_nopalette_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 146
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4878184d5d01553a0800000000000000
+      internalID: -6677412361927555196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 146
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93bc10146ab523070800000000000000
+      internalID: 8084625050696796985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_2
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 146
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371832282b20fc9c0800000000000000
+      internalID: -3904899386196131469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_3
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 146
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6273341260a7af970800000000000000
+      internalID: 8789471789513389862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_4
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 146
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76597a502fe7b89b0800000000000000
+      internalID: -5076824576988048025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_5
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 146
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddf17438ac082a80800000000000000
+      internalID: -8491523180833145383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_6
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 146
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74c250049c3c1ef0800000000000000
+      internalID: -136167282369706886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_7
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 146
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51879d91a4e071c0800000000000000
+      internalID: -4507851844213046945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_8
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 98
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619dd20366db671f0800000000000000
+      internalID: -1047441616724436714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_9
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 98
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37334196c1381950800000000000000
+      internalID: 6419935997727029051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_10
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 98
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a8f2a0ef3eee180800000000000000
+      internalID: -9084072718127625675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_11
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 98
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c00025f221b02830800000000000000
+      internalID: 4044427229078225097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_12
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 98
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4fa63326de8c7a0800000000000000
+      internalID: -6356569868008229720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_13
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 97
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f685164b2241bd3b0800000000000000
+      internalID: -5486769581733095313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_14
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 98
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a2b6e2637634270800000000000000
+      internalID: 8233538026168068652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_15
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 98
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48922772b465bd7b0800000000000000
+      internalID: -5198466464084776572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 50
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0faf2796e3f66550800000000000000
+      internalID: 6153874112552873741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_17
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 50
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b85160b8865c3d60800000000000000
+      internalID: 7871261393811495097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_18
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 50
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a37a8d06e394bba0800000000000000
+      internalID: -6074067381137017949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_19
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 50
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f754135070124d7f0800000000000000
+      internalID: -588809337243089537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_20
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 50
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a32f9060401d6160800000000000000
+      internalID: 7020285262825464743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_21
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 50
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c123aeab49784820800000000000000
+      internalID: 2902703325799719365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_22
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 50
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3200356006dcf5600800000000000000
+      internalID: 459311499321737251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_23
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 50
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b7140c693e0e380800000000000000
+      internalID: -8943898623347688560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_24
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 2
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00899bc719264bf60800000000000000
+      internalID: 8049166811020236800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_25
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 2
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39bfce93a5a4d310800000000000000
+      internalID: 1428949103945955645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_26
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 2
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b782b8dab66c780800000000000000
+      internalID: -8663118440092370086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_27
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf95a879f7319660800000000000000
+      internalID: 7390750008102199243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_28
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 2
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f6a531ef826b980800000000000000
+      internalID: -8523580173040586898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obsidian_Shard_nopalette_29
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 2
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60630d8c365b212c0800000000000000
+      internalID: -4462304840595261946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Obsidian_Shard_nopalette_0: -6677412361927555196
+      Obsidian_Shard_nopalette_1: 8084625050696796985
+      Obsidian_Shard_nopalette_10: -9084072718127625675
+      Obsidian_Shard_nopalette_11: 4044427229078225097
+      Obsidian_Shard_nopalette_12: -6356569868008229720
+      Obsidian_Shard_nopalette_13: -5486769581733095313
+      Obsidian_Shard_nopalette_14: 8233538026168068652
+      Obsidian_Shard_nopalette_15: -5198466464084776572
+      Obsidian_Shard_nopalette_16: 6153874112552873741
+      Obsidian_Shard_nopalette_17: 7871261393811495097
+      Obsidian_Shard_nopalette_18: -6074067381137017949
+      Obsidian_Shard_nopalette_19: -588809337243089537
+      Obsidian_Shard_nopalette_2: -3904899386196131469
+      Obsidian_Shard_nopalette_20: 7020285262825464743
+      Obsidian_Shard_nopalette_21: 2902703325799719365
+      Obsidian_Shard_nopalette_22: 459311499321737251
+      Obsidian_Shard_nopalette_23: -8943898623347688560
+      Obsidian_Shard_nopalette_24: 8049166811020236800
+      Obsidian_Shard_nopalette_25: 1428949103945955645
+      Obsidian_Shard_nopalette_26: -8663118440092370086
+      Obsidian_Shard_nopalette_27: 7390750008102199243
+      Obsidian_Shard_nopalette_28: -8523580173040586898
+      Obsidian_Shard_nopalette_29: -4462304840595261946
+      Obsidian_Shard_nopalette_3: 8789471789513389862
+      Obsidian_Shard_nopalette_4: -5076824576988048025
+      Obsidian_Shard_nopalette_5: -8491523180833145383
+      Obsidian_Shard_nopalette_6: -136167282369706886
+      Obsidian_Shard_nopalette_7: -4507851844213046945
+      Obsidian_Shard_nopalette_8: -1047441616724436714
+      Obsidian_Shard_nopalette_9: 6419935997727029051
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: be366c08c7271a14aa30195f001caa31
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5505570105549526674
+    second: Mana_Crystal_16-bit_dither_0
+  - first:
+      213: 4089377655543136698
+    second: Mana_Crystal_16-bit_dither_1
+  - first:
+      213: -4043210326015510679
+    second: Mana_Crystal_16-bit_dither_2
+  - first:
+      213: 4111159590721806702
+    second: Mana_Crystal_16-bit_dither_3
+  - first:
+      213: -6204615332752213500
+    second: Mana_Crystal_16-bit_dither_4
+  - first:
+      213: -8881807828676375381
+    second: Mana_Crystal_16-bit_dither_5
+  - first:
+      213: 6528281981104338411
+    second: Mana_Crystal_16-bit_dither_6
+  - first:
+      213: 3463313074808202811
+    second: Mana_Crystal_16-bit_dither_7
+  - first:
+      213: 6507264412469688408
+    second: Mana_Crystal_16-bit_dither_8
+  - first:
+      213: 1021201428063679904
+    second: Mana_Crystal_16-bit_dither_9
+  - first:
+      213: -2612190235495887837
+    second: Mana_Crystal_16-bit_dither_10
+  - first:
+      213: 7454384716272917345
+    second: Mana_Crystal_16-bit_dither_11
+  - first:
+      213: 9077956181321833690
+    second: Mana_Crystal_16-bit_dither_12
+  - first:
+      213: 1706034661107323314
+    second: Mana_Crystal_16-bit_dither_13
+  - first:
+      213: 5767311529086954701
+    second: Mana_Crystal_16-bit_dither_14
+  - first:
+      213: -1647950523700306467
+    second: Mana_Crystal_16-bit_dither_15
+  - first:
+      213: 8679973365788827954
+    second: Mana_Crystal_16-bit_dither_16
+  - first:
+      213: -8827017925950045904
+    second: Mana_Crystal_16-bit_dither_17
+  - first:
+      213: 6235550985193299687
+    second: Mana_Crystal_16-bit_dither_18
+  - first:
+      213: 72994985442986348
+    second: Mana_Crystal_16-bit_dither_19
+  - first:
+      213: -6987549306664984851
+    second: Mana_Crystal_16-bit_dither_20
+  - first:
+      213: 1308783271432881956
+    second: Mana_Crystal_16-bit_dither_21
+  - first:
+      213: -1804084163272670940
+    second: Mana_Crystal_16-bit_dither_22
+  - first:
+      213: 832104122860921107
+    second: Mana_Crystal_16-bit_dither_23
+  - first:
+      213: -2665343993614364580
+    second: Mana_Crystal_16-bit_dither_24
+  - first:
+      213: 6183912548250655926
+    second: Mana_Crystal_16-bit_dither_25
+  - first:
+      213: 5440163959111640743
+    second: Mana_Crystal_16-bit_dither_26
+  - first:
+      213: 1748886117294255950
+    second: Mana_Crystal_16-bit_dither_27
+  - first:
+      213: 8680194003333525896
+    second: Mana_Crystal_16-bit_dither_28
+  - first:
+      213: 3168598056603152202
+    second: Mana_Crystal_16-bit_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 194
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2961a4b57d6b76c40800000000000000
+      internalID: 5505570105549526674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 195
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1811faf4360c830800000000000000
+      internalID: 4089377655543136698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_2
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 194
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96777ad51a1a3e7c0800000000000000
+      internalID: -4043210326015510679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_3
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 194
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61e9ebadd5cd0930800000000000000
+      internalID: 4111159590721806702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_4
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 194
+        width: 41
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40abc537a37c4e9a0800000000000000
+      internalID: -6204615332752213500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_5
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 194
+        width: 41
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac067076da7db480800000000000000
+      internalID: -8881807828676375381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_6
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 195
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5be4d9fdd199a50800000000000000
+      internalID: 6528281981104338411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_7
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 195
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36a8e164e8201030800000000000000
+      internalID: 3463313074808202811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_8
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 131
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858fbc491827e4a50800000000000000
+      internalID: 6507264412469688408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_9
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 130
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a57bdbc9490c2e00800000000000000
+      internalID: 1021201428063679904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_10
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 130
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c068f12d2afbbd0800000000000000
+      internalID: -2612190235495887837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_11
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 130
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b5c88876b437760800000000000000
+      internalID: 7454384716272917345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_12
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 130
+        width: 39
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adcdf32cc016bfd70800000000000000
+      internalID: 9077956181321833690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_13
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 130
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b15ecd3c7d0da710800000000000000
+      internalID: 1706034661107323314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_14
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 131
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc2e38774b990050800000000000000
+      internalID: 5767311529086954701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_15
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 131
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd9c6bdabd4129e0800000000000000
+      internalID: -1647950523700306467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 67
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231e1b7a9c5757870800000000000000
+      internalID: 8679973365788827954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_17
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 66
+        width: 39
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0310eb1c6f1208580800000000000000
+      internalID: -8827017925950045904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_18
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 66
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee984b6590298650800000000000000
+      internalID: 6235550985193299687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_19
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 66
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69c6b17d84530100800000000000000
+      internalID: 72994985442986348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_20
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 67
+        width: 41
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deed4bd5dec370f90800000000000000
+      internalID: -6987549306664984851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_21
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 67
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4270bbd737bb92210800000000000000
+      internalID: 1308783271432881956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_22
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 67
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421893f030b96f6e0800000000000000
+      internalID: -1804084163272670940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_23
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 66
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31163438a4a3c8b00800000000000000
+      internalID: 832104122860921107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_24
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 3
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50156862cbc20bd0800000000000000
+      internalID: -2665343993614364580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_25
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 2
+        width: 39
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc9f88e2bba1d550800000000000000
+      internalID: 6183912548250655926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_26
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 2
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a66bbe2c485f7b40800000000000000
+      internalID: 5440163959111640743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_27
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 2
+        width: 39
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fafed58aa454810800000000000000
+      internalID: 1748886117294255950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_28
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 2
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881bb26d47e367870800000000000000
+      internalID: 8680194003333525896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mana_Crystal_16-bit_dither_29
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 2
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fe2dff42f19fb20800000000000000
+      internalID: 3168598056603152202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mana_Crystal_16-bit_dither_0: 5505570105549526674
+      Mana_Crystal_16-bit_dither_1: 4089377655543136698
+      Mana_Crystal_16-bit_dither_10: -2612190235495887837
+      Mana_Crystal_16-bit_dither_11: 7454384716272917345
+      Mana_Crystal_16-bit_dither_12: 9077956181321833690
+      Mana_Crystal_16-bit_dither_13: 1706034661107323314
+      Mana_Crystal_16-bit_dither_14: 5767311529086954701
+      Mana_Crystal_16-bit_dither_15: -1647950523700306467
+      Mana_Crystal_16-bit_dither_16: 8679973365788827954
+      Mana_Crystal_16-bit_dither_17: -8827017925950045904
+      Mana_Crystal_16-bit_dither_18: 6235550985193299687
+      Mana_Crystal_16-bit_dither_19: 72994985442986348
+      Mana_Crystal_16-bit_dither_2: -4043210326015510679
+      Mana_Crystal_16-bit_dither_20: -6987549306664984851
+      Mana_Crystal_16-bit_dither_21: 1308783271432881956
+      Mana_Crystal_16-bit_dither_22: -1804084163272670940
+      Mana_Crystal_16-bit_dither_23: 832104122860921107
+      Mana_Crystal_16-bit_dither_24: -2665343993614364580
+      Mana_Crystal_16-bit_dither_25: 6183912548250655926
+      Mana_Crystal_16-bit_dither_26: 5440163959111640743
+      Mana_Crystal_16-bit_dither_27: 1748886117294255950
+      Mana_Crystal_16-bit_dither_28: 8680194003333525896
+      Mana_Crystal_16-bit_dither_29: 3168598056603152202
+      Mana_Crystal_16-bit_dither_3: 4111159590721806702
+      Mana_Crystal_16-bit_dither_4: -6204615332752213500
+      Mana_Crystal_16-bit_dither_5: -8881807828676375381
+      Mana_Crystal_16-bit_dither_6: 6528281981104338411
+      Mana_Crystal_16-bit_dither_7: 3463313074808202811
+      Mana_Crystal_16-bit_dither_8: 6507264412469688408
+      Mana_Crystal_16-bit_dither_9: 1021201428063679904
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

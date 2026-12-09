@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: df8091c077a1d4e4bbecfd0cd9d7430c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9079462306887604188
+    second: Coal_Lump_nopalette_0
+  - first:
+      213: 7584168347237481970
+    second: Coal_Lump_nopalette_1
+  - first:
+      213: 9183538655408055253
+    second: Coal_Lump_nopalette_2
+  - first:
+      213: 3732333281655639667
+    second: Coal_Lump_nopalette_3
+  - first:
+      213: 6199359501581140253
+    second: Coal_Lump_nopalette_4
+  - first:
+      213: -391008698178615384
+    second: Coal_Lump_nopalette_5
+  - first:
+      213: 1838224093632194009
+    second: Coal_Lump_nopalette_6
+  - first:
+      213: 7945092984445059492
+    second: Coal_Lump_nopalette_7
+  - first:
+      213: -2495413940303226886
+    second: Coal_Lump_nopalette_8
+  - first:
+      213: 6969415975714794189
+    second: Coal_Lump_nopalette_9
+  - first:
+      213: -4015448035745310817
+    second: Coal_Lump_nopalette_10
+  - first:
+      213: -3391263292180932198
+    second: Coal_Lump_nopalette_11
+  - first:
+      213: -4905091591998128942
+    second: Coal_Lump_nopalette_12
+  - first:
+      213: 8720206106543911195
+    second: Coal_Lump_nopalette_13
+  - first:
+      213: 6973473451179709670
+    second: Coal_Lump_nopalette_14
+  - first:
+      213: -8038453155055130180
+    second: Coal_Lump_nopalette_15
+  - first:
+      213: -8921604106994587660
+    second: Coal_Lump_nopalette_16
+  - first:
+      213: -4870495194697850547
+    second: Coal_Lump_nopalette_17
+  - first:
+      213: 8891245414021350290
+    second: Coal_Lump_nopalette_18
+  - first:
+      213: 6074505236698990851
+    second: Coal_Lump_nopalette_19
+  - first:
+      213: -4349496932034575911
+    second: Coal_Lump_nopalette_20
+  - first:
+      213: 1708252544438645026
+    second: Coal_Lump_nopalette_21
+  - first:
+      213: 4919499400242920174
+    second: Coal_Lump_nopalette_22
+  - first:
+      213: 9187524445721414414
+    second: Coal_Lump_nopalette_23
+  - first:
+      213: 709439909501669424
+    second: Coal_Lump_nopalette_24
+  - first:
+      213: -852574009769155349
+    second: Coal_Lump_nopalette_25
+  - first:
+      213: 8807873026834122112
+    second: Coal_Lump_nopalette_26
+  - first:
+      213: -746203988082048004
+    second: Coal_Lump_nopalette_27
+  - first:
+      213: -3235101538229618597
+    second: Coal_Lump_nopalette_28
+  - first:
+      213: 1807078509054619651
+    second: Coal_Lump_nopalette_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 151
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd79591fcdab00e70800000000000000
+      internalID: 9079462306887604188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_1
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 151
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fdf9dddde0604960800000000000000
+      internalID: 7584168347237481970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_2
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 151
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d36aa820cb727f70800000000000000
+      internalID: 9183538655408055253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_3
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 151
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ec37c4859ebc330800000000000000
+      internalID: 3732333281655639667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_4
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 151
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11cfaefe9c880650800000000000000
+      internalID: 6199359501581140253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_5
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 151
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7c9f029abd29af0800000000000000
+      internalID: -391008698178615384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_6
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 151
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5e286e21fa28910800000000000000
+      internalID: 1838224093632194009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_7
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 152
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1cb4579f3a24e60800000000000000
+      internalID: 7945092984445059492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_8
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 104
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af71ba81e328e5dd0800000000000000
+      internalID: -2495413940303226886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_9
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 104
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcaa96487e658b060800000000000000
+      internalID: 6969415975714794189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_10
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 103
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f975c5749434648c0800000000000000
+      internalID: -4015448035745310817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_11
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 103
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99dbb1e000dfe0d0800000000000000
+      internalID: -3391263292180932198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_12
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 103
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc32347f2d9debb0800000000000000
+      internalID: -4905091591998128942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_13
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 103
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b11fdb49045640970800000000000000
+      internalID: 8720206106543911195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_14
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 103
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e41f242821c6c060800000000000000
+      internalID: 6973473451179709670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_15
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 103
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9225de17da17090800000000000000
+      internalID: -8038453155055130180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_16
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 55
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7ebe75558103480800000000000000
+      internalID: -8921604106994587660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_17
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 56
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41a9c7ec66886cb0800000000000000
+      internalID: -4870495194697850547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_18
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 55
+        width: 38
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2934091a89c046b70800000000000000
+      internalID: 8891245414021350290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_19
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 55
+        width: 38
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30981b3245afc4450800000000000000
+      internalID: 6074505236698990851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_20
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 55
+        width: 38
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d18d6eb59b73a3c0800000000000000
+      internalID: -4349496932034575911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_21
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 56
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2213ce173aee4b710800000000000000
+      internalID: 1708252544438645026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_22
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 56
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeaf930d3a2954440800000000000000
+      internalID: 4919499400242920174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_23
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 55
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b41784ec4a08f70800000000000000
+      internalID: 9187524445721414414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_24
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 7
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0301553c6df68d900800000000000000
+      internalID: 709439909501669424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_25
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 7
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4aafa847c0b24f0800000000000000
+      internalID: -852574009769155349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_26
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 7
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085413f0ad9db3a70800000000000000
+      internalID: 8807873026834122112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_27
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 7
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3c3682d63f4a5f0800000000000000
+      internalID: -746203988082048004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_28
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 7
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58f0819a4c9a13d0800000000000000
+      internalID: -3235101538229618597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coal_Lump_nopalette_29
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 7
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30071756458041910800000000000000
+      internalID: 1807078509054619651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Coal_Lump_nopalette_0: 9079462306887604188
+      Coal_Lump_nopalette_1: 7584168347237481970
+      Coal_Lump_nopalette_10: -4015448035745310817
+      Coal_Lump_nopalette_11: -3391263292180932198
+      Coal_Lump_nopalette_12: -4905091591998128942
+      Coal_Lump_nopalette_13: 8720206106543911195
+      Coal_Lump_nopalette_14: 6973473451179709670
+      Coal_Lump_nopalette_15: -8038453155055130180
+      Coal_Lump_nopalette_16: -8921604106994587660
+      Coal_Lump_nopalette_17: -4870495194697850547
+      Coal_Lump_nopalette_18: 8891245414021350290
+      Coal_Lump_nopalette_19: 6074505236698990851
+      Coal_Lump_nopalette_2: 9183538655408055253
+      Coal_Lump_nopalette_20: -4349496932034575911
+      Coal_Lump_nopalette_21: 1708252544438645026
+      Coal_Lump_nopalette_22: 4919499400242920174
+      Coal_Lump_nopalette_23: 9187524445721414414
+      Coal_Lump_nopalette_24: 709439909501669424
+      Coal_Lump_nopalette_25: -852574009769155349
+      Coal_Lump_nopalette_26: 8807873026834122112
+      Coal_Lump_nopalette_27: -746203988082048004
+      Coal_Lump_nopalette_28: -3235101538229618597
+      Coal_Lump_nopalette_29: 1807078509054619651
+      Coal_Lump_nopalette_3: 3732333281655639667
+      Coal_Lump_nopalette_4: 6199359501581140253
+      Coal_Lump_nopalette_5: -391008698178615384
+      Coal_Lump_nopalette_6: 1838224093632194009
+      Coal_Lump_nopalette_7: 7945092984445059492
+      Coal_Lump_nopalette_8: -2495413940303226886
+      Coal_Lump_nopalette_9: 6969415975714794189
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

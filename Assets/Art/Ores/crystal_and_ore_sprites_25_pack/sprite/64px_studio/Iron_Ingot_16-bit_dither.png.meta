@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: cc95cc54f7519534a855c98b1a303183
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3823360487119143202
+    second: Iron_Ingot_16-bit_dither_0
+  - first:
+      213: 9114562569261444828
+    second: Iron_Ingot_16-bit_dither_1
+  - first:
+      213: -8798021726642533663
+    second: Iron_Ingot_16-bit_dither_2
+  - first:
+      213: 6511122267981004164
+    second: Iron_Ingot_16-bit_dither_3
+  - first:
+      213: -4669010301921222898
+    second: Iron_Ingot_16-bit_dither_4
+  - first:
+      213: 5681413485355798548
+    second: Iron_Ingot_16-bit_dither_5
+  - first:
+      213: -3884418803175913988
+    second: Iron_Ingot_16-bit_dither_6
+  - first:
+      213: -4341073099246795502
+    second: Iron_Ingot_16-bit_dither_7
+  - first:
+      213: 3510521995161896036
+    second: Iron_Ingot_16-bit_dither_8
+  - first:
+      213: -6450744919568104938
+    second: Iron_Ingot_16-bit_dither_9
+  - first:
+      213: 6856260262488828824
+    second: Iron_Ingot_16-bit_dither_10
+  - first:
+      213: 6703097524151108627
+    second: Iron_Ingot_16-bit_dither_11
+  - first:
+      213: 2505592673927957804
+    second: Iron_Ingot_16-bit_dither_12
+  - first:
+      213: 5017482408342380514
+    second: Iron_Ingot_16-bit_dither_13
+  - first:
+      213: -5741085507203917863
+    second: Iron_Ingot_16-bit_dither_14
+  - first:
+      213: 2753516997452472435
+    second: Iron_Ingot_16-bit_dither_15
+  - first:
+      213: -2185275332790757185
+    second: Iron_Ingot_16-bit_dither_16
+  - first:
+      213: 2596925447396718707
+    second: Iron_Ingot_16-bit_dither_17
+  - first:
+      213: 2607912570081182116
+    second: Iron_Ingot_16-bit_dither_18
+  - first:
+      213: -7615635935245313841
+    second: Iron_Ingot_16-bit_dither_19
+  - first:
+      213: 5549261593606090797
+    second: Iron_Ingot_16-bit_dither_20
+  - first:
+      213: 7653360231189529094
+    second: Iron_Ingot_16-bit_dither_21
+  - first:
+      213: 916474924382055400
+    second: Iron_Ingot_16-bit_dither_22
+  - first:
+      213: 643975132122902190
+    second: Iron_Ingot_16-bit_dither_23
+  - first:
+      213: -1043532640081226117
+    second: Iron_Ingot_16-bit_dither_24
+  - first:
+      213: -7578626230976196733
+    second: Iron_Ingot_16-bit_dither_25
+  - first:
+      213: -3691439402743264999
+    second: Iron_Ingot_16-bit_dither_26
+  - first:
+      213: -5991088396260636757
+    second: Iron_Ingot_16-bit_dither_27
+  - first:
+      213: 8798494196416865082
+    second: Iron_Ingot_16-bit_dither_28
+  - first:
+      213: 764314367685428963
+    second: Iron_Ingot_16-bit_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 205
+        width: 56
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22140032b1e4f0530800000000000000
+      internalID: 3823360487119143202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_1
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 205
+        width: 57
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde66ef9d5e6d7e70800000000000000
+      internalID: 9114562569261444828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_2
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 204
+        width: 57
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea8d418ad527e580800000000000000
+      internalID: -8798021726642533663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_3
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 203
+        width: 56
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48db42094372c5a50800000000000000
+      internalID: 6511122267981004164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_4
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 202
+        width: 53
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f985d2ed7543fb0800000000000000
+      internalID: -4669010301921222898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_5
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 201
+        width: 49
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4101fb8a67f68de40800000000000000
+      internalID: 5681413485355798548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_6
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 201
+        width: 43
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf50ad5dda5c71ac0800000000000000
+      internalID: -3884418803175913988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_7
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 201
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2150467240961c3c0800000000000000
+      internalID: -4341073099246795502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_8
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 137
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46402d1b721e7b030800000000000000
+      internalID: 3510521995161896036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_9
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 137
+        width: 44
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612cc745ca95a76a0800000000000000
+      internalID: -6450744919568104938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_10
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 137
+        width: 50
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89be549f164562f50800000000000000
+      internalID: 6856260262488828824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_11
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 137
+        width: 54
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314c3d50faf260d50800000000000000
+      internalID: 6703097524151108627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_12
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 138
+        width: 57
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d0c410347a5c220800000000000000
+      internalID: 2505592673927957804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_13
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 139
+        width: 59
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2efd408aaada1a540800000000000000
+      internalID: 5017482408342380514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_14
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 140
+        width: 59
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d797f516219350b0800000000000000
+      internalID: -5741085507203917863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_15
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 141
+        width: 56
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370a724de15763620800000000000000
+      internalID: 2753516997452472435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_16
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 76
+        width: 57
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb85594b9a75ca1e0800000000000000
+      internalID: -2185275332790757185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_17
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 75
+        width: 57
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378f0407fe12a0420800000000000000
+      internalID: 2596925447396718707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_18
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 74
+        width: 56
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a107f84aaa213420800000000000000
+      internalID: 2607912570081182116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 73
+        width: 53
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8d00d5773df4690800000000000000
+      internalID: -7615635935245313841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_20
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 73
+        width: 49
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20fb94a400f20d40800000000000000
+      internalID: 5549261593606090797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_21
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 73
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602472eb492363a60800000000000000
+      internalID: 7653360231189529094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_22
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 73
+        width: 37
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb68598619f7bc00800000000000000
+      internalID: 916474924382055400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_23
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 73
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaeee5288fbdfe800800000000000000
+      internalID: 643975132122902190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_24
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 9
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76de6cb790a481f0800000000000000
+      internalID: -1043532640081226117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_25
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 9
+        width: 50
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fc431a89f43d690800000000000000
+      internalID: -7578626230976196733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_26
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 10
+        width: 54
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9198b99db6f55ccc0800000000000000
+      internalID: -3691439402743264999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_27
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 11
+        width: 57
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba78be288d06bdca0800000000000000
+      internalID: -5991088396260636757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_28
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 12
+        width: 59
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3363cfead78a1a70800000000000000
+      internalID: 8798494196416865082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_16-bit_dither_29
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 13
+        width: 59
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e60e9e2ed36b9a00800000000000000
+      internalID: 764314367685428963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Iron_Ingot_16-bit_dither_0: 3823360487119143202
+      Iron_Ingot_16-bit_dither_1: 9114562569261444828
+      Iron_Ingot_16-bit_dither_10: 6856260262488828824
+      Iron_Ingot_16-bit_dither_11: 6703097524151108627
+      Iron_Ingot_16-bit_dither_12: 2505592673927957804
+      Iron_Ingot_16-bit_dither_13: 5017482408342380514
+      Iron_Ingot_16-bit_dither_14: -5741085507203917863
+      Iron_Ingot_16-bit_dither_15: 2753516997452472435
+      Iron_Ingot_16-bit_dither_16: -2185275332790757185
+      Iron_Ingot_16-bit_dither_17: 2596925447396718707
+      Iron_Ingot_16-bit_dither_18: 2607912570081182116
+      Iron_Ingot_16-bit_dither_19: -7615635935245313841
+      Iron_Ingot_16-bit_dither_2: -8798021726642533663
+      Iron_Ingot_16-bit_dither_20: 5549261593606090797
+      Iron_Ingot_16-bit_dither_21: 7653360231189529094
+      Iron_Ingot_16-bit_dither_22: 916474924382055400
+      Iron_Ingot_16-bit_dither_23: 643975132122902190
+      Iron_Ingot_16-bit_dither_24: -1043532640081226117
+      Iron_Ingot_16-bit_dither_25: -7578626230976196733
+      Iron_Ingot_16-bit_dither_26: -3691439402743264999
+      Iron_Ingot_16-bit_dither_27: -5991088396260636757
+      Iron_Ingot_16-bit_dither_28: 8798494196416865082
+      Iron_Ingot_16-bit_dither_29: 764314367685428963
+      Iron_Ingot_16-bit_dither_3: 6511122267981004164
+      Iron_Ingot_16-bit_dither_4: -4669010301921222898
+      Iron_Ingot_16-bit_dither_5: 5681413485355798548
+      Iron_Ingot_16-bit_dither_6: -3884418803175913988
+      Iron_Ingot_16-bit_dither_7: -4341073099246795502
+      Iron_Ingot_16-bit_dither_8: 3510521995161896036
+      Iron_Ingot_16-bit_dither_9: -6450744919568104938
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

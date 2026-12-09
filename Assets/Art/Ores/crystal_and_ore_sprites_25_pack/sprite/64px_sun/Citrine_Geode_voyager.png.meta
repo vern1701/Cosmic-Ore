@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 1c70a955061662c43a2573bc684bf0c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7894713510927108623
+    second: Citrine_Geode_voyager_0
+  - first:
+      213: -8510740194616895144
+    second: Citrine_Geode_voyager_1
+  - first:
+      213: -2118584697647124810
+    second: Citrine_Geode_voyager_2
+  - first:
+      213: -964102260407880589
+    second: Citrine_Geode_voyager_3
+  - first:
+      213: 1114884014444396749
+    second: Citrine_Geode_voyager_4
+  - first:
+      213: 8399806970971667611
+    second: Citrine_Geode_voyager_5
+  - first:
+      213: 2410239194829386222
+    second: Citrine_Geode_voyager_6
+  - first:
+      213: 6753414758429442517
+    second: Citrine_Geode_voyager_7
+  - first:
+      213: -3005660230866334359
+    second: Citrine_Geode_voyager_8
+  - first:
+      213: 9033833368376243487
+    second: Citrine_Geode_voyager_9
+  - first:
+      213: -1201626722888839013
+    second: Citrine_Geode_voyager_10
+  - first:
+      213: -6472203463302142404
+    second: Citrine_Geode_voyager_11
+  - first:
+      213: 8474325398188402381
+    second: Citrine_Geode_voyager_12
+  - first:
+      213: -7619120005003994653
+    second: Citrine_Geode_voyager_13
+  - first:
+      213: 3549301976827455039
+    second: Citrine_Geode_voyager_14
+  - first:
+      213: 7458236130564935750
+    second: Citrine_Geode_voyager_15
+  - first:
+      213: 6354970700137780134
+    second: Citrine_Geode_voyager_16
+  - first:
+      213: 4775438379157409463
+    second: Citrine_Geode_voyager_17
+  - first:
+      213: -8766369051421116179
+    second: Citrine_Geode_voyager_18
+  - first:
+      213: -8776503711070853881
+    second: Citrine_Geode_voyager_19
+  - first:
+      213: -8874777798498697762
+    second: Citrine_Geode_voyager_20
+  - first:
+      213: 5632143104671775566
+    second: Citrine_Geode_voyager_21
+  - first:
+      213: -3438704803733986504
+    second: Citrine_Geode_voyager_22
+  - first:
+      213: -6377308694744924789
+    second: Citrine_Geode_voyager_23
+  - first:
+      213: 4413960234461104925
+    second: Citrine_Geode_voyager_24
+  - first:
+      213: 7498645296692095951
+    second: Citrine_Geode_voyager_25
+  - first:
+      213: 2352381791997079075
+    second: Citrine_Geode_voyager_26
+  - first:
+      213: 727686302056813522
+    second: Citrine_Geode_voyager_27
+  - first:
+      213: -5745622808955191408
+    second: Citrine_Geode_voyager_28
+  - first:
+      213: 4589574720956524430
+    second: Citrine_Geode_voyager_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 198
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a89463c18af8d60800000000000000
+      internalID: 7894713510927108623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 198
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859983482e6c3e980800000000000000
+      internalID: -8510740194616895144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 198
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be2a2631764992e0800000000000000
+      internalID: -2118584697647124810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_3
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 198
+        width: 50
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374bc392a12de92f0800000000000000
+      internalID: -964102260407880589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_4
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 198
+        width: 51
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc048beaa1dd87f00800000000000000
+      internalID: 1114884014444396749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_5
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 199
+        width: 51
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cbd9e9feb129470800000000000000
+      internalID: 8399806970971667611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_6
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 199
+        width: 50
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1778717c3e27120800000000000000
+      internalID: 2410239194829386222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_7
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 200
+        width: 50
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1411111f2f8bd50800000000000000
+      internalID: 6753414758429442517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_8
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 135
+        width: 49
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d81b7d1ffb946d0800000000000000
+      internalID: -3005660230866334359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_9
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 135
+        width: 49
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15f222d59f9e5d70800000000000000
+      internalID: 9033833368376243487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_10
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 134
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90189dacd6f25fe0800000000000000
+      internalID: -1201626722888839013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_11
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 134
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36a2d7cd3d1e26a0800000000000000
+      internalID: -6472203463302142404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_12
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 134
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6271efc0ada9570800000000000000
+      internalID: 8474325398188402381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_13
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 134
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e91aa829b2734690800000000000000
+      internalID: -7619120005003994653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_14
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 134
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f366469c757a14130800000000000000
+      internalID: 3549301976827455039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_15
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 135
+        width: 44
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6409e4dce3af08760800000000000000
+      internalID: 7458236130564935750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 71
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a35ab38e24613850800000000000000
+      internalID: 6354970700137780134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_17
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 71
+        width: 49
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bec17c87e3c54240800000000000000
+      internalID: 4775438379157409463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_18
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 71
+        width: 50
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8f0104bc9975680800000000000000
+      internalID: -8766369051421116179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 71
+        width: 51
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70569bbef58933680800000000000000
+      internalID: -8776503711070853881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_20
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 71
+        width: 51
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd36f3ec9476d480800000000000000
+      internalID: -8874777798498697762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_21
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 71
+        width: 50
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b70263054692e40800000000000000
+      internalID: 5632143104671775566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_22
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 71
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833a10633344740d0800000000000000
+      internalID: -3438704803733986504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_23
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 71
+        width: 49
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8df7b2d78f3f77a0800000000000000
+      internalID: -6377308694744924789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_24
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 7
+        width: 48
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b01c37279814d30800000000000000
+      internalID: 4413960234461104925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_25
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 7
+        width: 47
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb6cf5fa2a801860800000000000000
+      internalID: 7498645296692095951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_26
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 7
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e2510c6c655a020800000000000000
+      internalID: 2352381791997079075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_27
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 7
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3930616d2491a00800000000000000
+      internalID: 727686302056813522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_28
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 6
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ff7d23f727340b0800000000000000
+      internalID: -5745622808955191408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citrine_Geode_voyager_29
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 6
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87e9b064e171bf30800000000000000
+      internalID: 4589574720956524430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Citrine_Geode_voyager_0: 7894713510927108623
+      Citrine_Geode_voyager_1: -8510740194616895144
+      Citrine_Geode_voyager_10: -1201626722888839013
+      Citrine_Geode_voyager_11: -6472203463302142404
+      Citrine_Geode_voyager_12: 8474325398188402381
+      Citrine_Geode_voyager_13: -7619120005003994653
+      Citrine_Geode_voyager_14: 3549301976827455039
+      Citrine_Geode_voyager_15: 7458236130564935750
+      Citrine_Geode_voyager_16: 6354970700137780134
+      Citrine_Geode_voyager_17: 4775438379157409463
+      Citrine_Geode_voyager_18: -8766369051421116179
+      Citrine_Geode_voyager_19: -8776503711070853881
+      Citrine_Geode_voyager_2: -2118584697647124810
+      Citrine_Geode_voyager_20: -8874777798498697762
+      Citrine_Geode_voyager_21: 5632143104671775566
+      Citrine_Geode_voyager_22: -3438704803733986504
+      Citrine_Geode_voyager_23: -6377308694744924789
+      Citrine_Geode_voyager_24: 4413960234461104925
+      Citrine_Geode_voyager_25: 7498645296692095951
+      Citrine_Geode_voyager_26: 2352381791997079075
+      Citrine_Geode_voyager_27: 727686302056813522
+      Citrine_Geode_voyager_28: -5745622808955191408
+      Citrine_Geode_voyager_29: 4589574720956524430
+      Citrine_Geode_voyager_3: -964102260407880589
+      Citrine_Geode_voyager_4: 1114884014444396749
+      Citrine_Geode_voyager_5: 8399806970971667611
+      Citrine_Geode_voyager_6: 2410239194829386222
+      Citrine_Geode_voyager_7: 6753414758429442517
+      Citrine_Geode_voyager_8: -3005660230866334359
+      Citrine_Geode_voyager_9: 9033833368376243487
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

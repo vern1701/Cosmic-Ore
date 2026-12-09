@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 36dc29d8ea742b846878195c1107ff00
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8623610200794511495
+    second: Cut_Emerald_voyager_0
+  - first:
+      213: -2423651594170311185
+    second: Cut_Emerald_voyager_1
+  - first:
+      213: -5993504950486661086
+    second: Cut_Emerald_voyager_2
+  - first:
+      213: -8997355745828691446
+    second: Cut_Emerald_voyager_3
+  - first:
+      213: -1542965010053279672
+    second: Cut_Emerald_voyager_4
+  - first:
+      213: -7641191752964036603
+    second: Cut_Emerald_voyager_5
+  - first:
+      213: 593210491745256290
+    second: Cut_Emerald_voyager_6
+  - first:
+      213: 8117060076725516670
+    second: Cut_Emerald_voyager_7
+  - first:
+      213: 5224280690610947060
+    second: Cut_Emerald_voyager_8
+  - first:
+      213: 8181214368694687173
+    second: Cut_Emerald_voyager_9
+  - first:
+      213: -2027230031789099438
+    second: Cut_Emerald_voyager_10
+  - first:
+      213: -7956804194617515351
+    second: Cut_Emerald_voyager_11
+  - first:
+      213: 7801040471283610111
+    second: Cut_Emerald_voyager_12
+  - first:
+      213: -97983258182157115
+    second: Cut_Emerald_voyager_13
+  - first:
+      213: -4659274692105205726
+    second: Cut_Emerald_voyager_14
+  - first:
+      213: -1633670397194951692
+    second: Cut_Emerald_voyager_15
+  - first:
+      213: -2265335187001705394
+    second: Cut_Emerald_voyager_16
+  - first:
+      213: 4792141823457505461
+    second: Cut_Emerald_voyager_17
+  - first:
+      213: 3411125705252946607
+    second: Cut_Emerald_voyager_18
+  - first:
+      213: -2519060316001533040
+    second: Cut_Emerald_voyager_19
+  - first:
+      213: -8547098832412169768
+    second: Cut_Emerald_voyager_20
+  - first:
+      213: 8129645975213553765
+    second: Cut_Emerald_voyager_21
+  - first:
+      213: 8686319881693219002
+    second: Cut_Emerald_voyager_22
+  - first:
+      213: -171607020913885721
+    second: Cut_Emerald_voyager_23
+  - first:
+      213: 3751163649221235604
+    second: Cut_Emerald_voyager_24
+  - first:
+      213: -7386651908313512805
+    second: Cut_Emerald_voyager_25
+  - first:
+      213: -6768945748818243355
+    second: Cut_Emerald_voyager_26
+  - first:
+      213: 6056531246847501672
+    second: Cut_Emerald_voyager_27
+  - first:
+      213: 1543603256720710364
+    second: Cut_Emerald_voyager_28
+  - first:
+      213: -1002815065894364195
+    second: Cut_Emerald_voyager_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 150
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97745345638c25880800000000000000
+      internalID: -8623610200794511495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_1
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 150
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed5b2657b57d5ed0800000000000000
+      internalID: -2423651594170311185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_2
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 150
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22882b2a00bc2dca0800000000000000
+      internalID: -5993504950486661086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_3
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 150
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02af048e98f22380800000000000000
+      internalID: -8997355745828691446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_4
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 150
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 840dae29f79469ae0800000000000000
+      internalID: -1542965010053279672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_5
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 150
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5082fefd59805f590800000000000000
+      internalID: -7641191752964036603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_6
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 150
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263c28d9cc18b3800800000000000000
+      internalID: 593210491745256290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_7
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 150
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79babd322795a070800000000000000
+      internalID: 8117060076725516670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_8
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 102
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f34cc2db9f508840800000000000000
+      internalID: 5224280690610947060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_9
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 102
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c55e555f13898170800000000000000
+      internalID: 8181214368694687173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_10
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 102
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256f43dd605ddd3e0800000000000000
+      internalID: -2027230031789099438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_11
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 102
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a22c70fdb0c39190800000000000000
+      internalID: -7956804194617515351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_12
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 102
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff13e491afcd24c60800000000000000
+      internalID: 7801040471283610111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_13
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 102
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ccfd1eeeb4e3aef0800000000000000
+      internalID: -97983258182157115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_14
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 102
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2280a1a7a5ee65fb0800000000000000
+      internalID: -4659274692105205726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_15
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 102
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3af17ed690459e0800000000000000
+      internalID: -1633670397194951692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_16
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 54
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4cf19156a9ef80e0800000000000000
+      internalID: -2265335187001705394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_17
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 54
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b03a7c399b118240800000000000000
+      internalID: 4792141823457505461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_18
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 54
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa24ec981c0c65f20800000000000000
+      internalID: 3411125705252946607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_19
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 54
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09302f83dff7a0dd0800000000000000
+      internalID: -2519060316001533040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_20
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 54
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9aae975ea926980800000000000000
+      internalID: -8547098832412169768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_21
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 54
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568b94611fd42d070800000000000000
+      internalID: 8129645975213553765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_22
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 54
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8ccb909e10c8870800000000000000
+      internalID: 8686319881693219002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_23
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 54
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7edf67dd2545e9df0800000000000000
+      internalID: -171607020913885721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 6
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4939036e67fce0430800000000000000
+      internalID: 3751163649221235604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_25
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 6
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94038db9375d7990800000000000000
+      internalID: -7386651908313512805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_26
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 6
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e05cc174bfdf02a0800000000000000
+      internalID: -6768945748818243355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_27
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 6
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8652663841f1d0450800000000000000
+      internalID: 6056531246847501672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_28
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 6
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda59fecbfafb6510800000000000000
+      internalID: 1543603256720710364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cut_Emerald_voyager_29
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 6
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbd4fdb2094512f0800000000000000
+      internalID: -1002815065894364195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cut_Emerald_voyager_0: -8623610200794511495
+      Cut_Emerald_voyager_1: -2423651594170311185
+      Cut_Emerald_voyager_10: -2027230031789099438
+      Cut_Emerald_voyager_11: -7956804194617515351
+      Cut_Emerald_voyager_12: 7801040471283610111
+      Cut_Emerald_voyager_13: -97983258182157115
+      Cut_Emerald_voyager_14: -4659274692105205726
+      Cut_Emerald_voyager_15: -1633670397194951692
+      Cut_Emerald_voyager_16: -2265335187001705394
+      Cut_Emerald_voyager_17: 4792141823457505461
+      Cut_Emerald_voyager_18: 3411125705252946607
+      Cut_Emerald_voyager_19: -2519060316001533040
+      Cut_Emerald_voyager_2: -5993504950486661086
+      Cut_Emerald_voyager_20: -8547098832412169768
+      Cut_Emerald_voyager_21: 8129645975213553765
+      Cut_Emerald_voyager_22: 8686319881693219002
+      Cut_Emerald_voyager_23: -171607020913885721
+      Cut_Emerald_voyager_24: 3751163649221235604
+      Cut_Emerald_voyager_25: -7386651908313512805
+      Cut_Emerald_voyager_26: -6768945748818243355
+      Cut_Emerald_voyager_27: 6056531246847501672
+      Cut_Emerald_voyager_28: 1543603256720710364
+      Cut_Emerald_voyager_29: -1002815065894364195
+      Cut_Emerald_voyager_3: -8997355745828691446
+      Cut_Emerald_voyager_4: -1542965010053279672
+      Cut_Emerald_voyager_5: -7641191752964036603
+      Cut_Emerald_voyager_6: 593210491745256290
+      Cut_Emerald_voyager_7: 8117060076725516670
+      Cut_Emerald_voyager_8: 5224280690610947060
+      Cut_Emerald_voyager_9: 8181214368694687173
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

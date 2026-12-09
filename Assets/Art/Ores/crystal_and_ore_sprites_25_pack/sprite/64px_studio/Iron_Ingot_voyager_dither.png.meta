@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 6a55a5dbba84b474c8b09a25504f33ac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1340296187993737896
+    second: Iron_Ingot_voyager_dither_0
+  - first:
+      213: -4408890369150615658
+    second: Iron_Ingot_voyager_dither_1
+  - first:
+      213: -2742838941873482570
+    second: Iron_Ingot_voyager_dither_2
+  - first:
+      213: 7844977589301129260
+    second: Iron_Ingot_voyager_dither_3
+  - first:
+      213: -4138350942234462717
+    second: Iron_Ingot_voyager_dither_4
+  - first:
+      213: -697289505793587658
+    second: Iron_Ingot_voyager_dither_5
+  - first:
+      213: -3118617363123273058
+    second: Iron_Ingot_voyager_dither_6
+  - first:
+      213: 3139970339189191208
+    second: Iron_Ingot_voyager_dither_7
+  - first:
+      213: -21829468108619577
+    second: Iron_Ingot_voyager_dither_8
+  - first:
+      213: -1262754660331059541
+    second: Iron_Ingot_voyager_dither_9
+  - first:
+      213: -6204794600341740137
+    second: Iron_Ingot_voyager_dither_10
+  - first:
+      213: 3578191457860552684
+    second: Iron_Ingot_voyager_dither_11
+  - first:
+      213: -6695753519490072650
+    second: Iron_Ingot_voyager_dither_12
+  - first:
+      213: -1737592946853335213
+    second: Iron_Ingot_voyager_dither_13
+  - first:
+      213: -1199417530555431434
+    second: Iron_Ingot_voyager_dither_14
+  - first:
+      213: -1093548810333425199
+    second: Iron_Ingot_voyager_dither_15
+  - first:
+      213: -7169548272759373741
+    second: Iron_Ingot_voyager_dither_16
+  - first:
+      213: 1335149619881274795
+    second: Iron_Ingot_voyager_dither_17
+  - first:
+      213: 2973582593025707859
+    second: Iron_Ingot_voyager_dither_18
+  - first:
+      213: 4246297476067597088
+    second: Iron_Ingot_voyager_dither_19
+  - first:
+      213: 1916187234205427540
+    second: Iron_Ingot_voyager_dither_20
+  - first:
+      213: -8786173380365592804
+    second: Iron_Ingot_voyager_dither_21
+  - first:
+      213: 6659686239474120941
+    second: Iron_Ingot_voyager_dither_22
+  - first:
+      213: 2411698724474718697
+    second: Iron_Ingot_voyager_dither_23
+  - first:
+      213: 5464047528727161302
+    second: Iron_Ingot_voyager_dither_24
+  - first:
+      213: 2750676731953753111
+    second: Iron_Ingot_voyager_dither_25
+  - first:
+      213: -5965883757473949183
+    second: Iron_Ingot_voyager_dither_26
+  - first:
+      213: 3449636000000935054
+    second: Iron_Ingot_voyager_dither_27
+  - first:
+      213: -6191629997669269555
+    second: Iron_Ingot_voyager_dither_28
+  - first:
+      213: -2992650322490458155
+    second: Iron_Ingot_voyager_dither_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 205
+        width: 56
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa4d232840b99210800000000000000
+      internalID: 1340296187993737896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_1
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 205
+        width: 57
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ff22d819970d2c0800000000000000
+      internalID: -4408890369150615658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_2
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 204
+        width: 57
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4d589b38a7fe9d0800000000000000
+      internalID: -2742838941873482570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_3
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 203
+        width: 56
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20b1319d85fedc60800000000000000
+      internalID: 7844977589301129260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_4
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 202
+        width: 53
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30636347ebf9196c0800000000000000
+      internalID: -4138350942234462717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_5
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 201
+        width: 49
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636c09d83eab256f0800000000000000
+      internalID: -697289505793587658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_6
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 201
+        width: 43
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e920ca8080278b4d0800000000000000
+      internalID: -3118617363123273058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_7
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 201
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82272a0236a639b20800000000000000
+      internalID: 3139970339189191208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_8
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 137
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c000c3e63272bff0800000000000000
+      internalID: -21829468108619577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_9
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 137
+        width: 44
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba68f78a35bc97ee0800000000000000
+      internalID: -1262754660331059541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_10
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 137
+        width: 50
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7956e567f2424e9a0800000000000000
+      internalID: -6204794600341740137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_11
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 137
+        width: 54
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce78d104c2a48a130800000000000000
+      internalID: 3578191457860552684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_12
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 138
+        width: 57
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bff83f46a7e313a0800000000000000
+      internalID: -6695753519490072650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_13
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 139
+        width: 59
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f2596cb64d2e7e0800000000000000
+      internalID: -1737592946853335213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_14
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 140
+        width: 59
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f50ed95c10da5fe0800000000000000
+      internalID: -1199417530555431434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_15
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 141
+        width: 56
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1768f962fe2d0f0800000000000000
+      internalID: -1093548810333425199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_16
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 76
+        width: 57
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3508922f4d5a08c90800000000000000
+      internalID: -7169548272759373741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_17
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 75
+        width: 57
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad650f5187678210800000000000000
+      internalID: 1335149619881274795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_18
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 74
+        width: 56
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f05971d99444920800000000000000
+      internalID: 2973582593025707859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 73
+        width: 53
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b95af7e01edea30800000000000000
+      internalID: 4246297476067597088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_20
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 73
+        width: 49
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457e3f9132aa79a10800000000000000
+      internalID: 1916187234205427540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_21
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 73
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17d0589cdd311680800000000000000
+      internalID: -8786173380365592804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_22
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 73
+        width: 37
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8796ba955fb6c50800000000000000
+      internalID: 6659686239474120941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_23
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 73
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e904915633187120800000000000000
+      internalID: 2411698724474718697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_24
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 9
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d922a1174234db40800000000000000
+      internalID: 5464047528727161302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_25
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 9
+        width: 50
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c290cf9ed5c2620800000000000000
+      internalID: 2750676731953753111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_26
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 10
+        width: 54
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a1e78c45ce43da0800000000000000
+      internalID: -5965883757473949183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_27
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 11
+        width: 57
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8484704aa19fdf20800000000000000
+      internalID: 3449636000000935054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_28
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 12
+        width: 59
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf35406259e21aa0800000000000000
+      internalID: -6191629997669269555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron_Ingot_voyager_dither_29
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 13
+        width: 59
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df7ffe2368f776d0800000000000000
+      internalID: -2992650322490458155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Iron_Ingot_voyager_dither_0: 1340296187993737896
+      Iron_Ingot_voyager_dither_1: -4408890369150615658
+      Iron_Ingot_voyager_dither_10: -6204794600341740137
+      Iron_Ingot_voyager_dither_11: 3578191457860552684
+      Iron_Ingot_voyager_dither_12: -6695753519490072650
+      Iron_Ingot_voyager_dither_13: -1737592946853335213
+      Iron_Ingot_voyager_dither_14: -1199417530555431434
+      Iron_Ingot_voyager_dither_15: -1093548810333425199
+      Iron_Ingot_voyager_dither_16: -7169548272759373741
+      Iron_Ingot_voyager_dither_17: 1335149619881274795
+      Iron_Ingot_voyager_dither_18: 2973582593025707859
+      Iron_Ingot_voyager_dither_19: 4246297476067597088
+      Iron_Ingot_voyager_dither_2: -2742838941873482570
+      Iron_Ingot_voyager_dither_20: 1916187234205427540
+      Iron_Ingot_voyager_dither_21: -8786173380365592804
+      Iron_Ingot_voyager_dither_22: 6659686239474120941
+      Iron_Ingot_voyager_dither_23: 2411698724474718697
+      Iron_Ingot_voyager_dither_24: 5464047528727161302
+      Iron_Ingot_voyager_dither_25: 2750676731953753111
+      Iron_Ingot_voyager_dither_26: -5965883757473949183
+      Iron_Ingot_voyager_dither_27: 3449636000000935054
+      Iron_Ingot_voyager_dither_28: -6191629997669269555
+      Iron_Ingot_voyager_dither_29: -2992650322490458155
+      Iron_Ingot_voyager_dither_3: 7844977589301129260
+      Iron_Ingot_voyager_dither_4: -4138350942234462717
+      Iron_Ingot_voyager_dither_5: -697289505793587658
+      Iron_Ingot_voyager_dither_6: -3118617363123273058
+      Iron_Ingot_voyager_dither_7: 3139970339189191208
+      Iron_Ingot_voyager_dither_8: -21829468108619577
+      Iron_Ingot_voyager_dither_9: -1262754660331059541
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
