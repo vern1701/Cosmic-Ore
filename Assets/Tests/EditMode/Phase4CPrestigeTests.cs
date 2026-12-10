@@ -23,7 +23,7 @@ namespace CosmicOre.Tests.EditMode
         public void PrestigeLayers_FollowAddAZeroUnlockRuleFrom100To1e26()
         {
             PrestigeLayerSystem prestige = _session.Prestige;
-            Assert.AreEqual(25, prestige.Count);
+            Assert.AreEqual(250, prestige.Count);
 
             // Layer 0 (Awakening) = Floor 100 (10^2)
             Assert.AreEqual("Awakening", prestige.GetLayer(0).Definition.LayerName);

@@ -48,7 +48,7 @@ namespace CosmicOre.Numbers
 
     public sealed class PrestigeLayerDefinition
     {
-        public int LayerIndex { get; } // 0 to 24
+        public int LayerIndex { get; } // 0 to 249
         public string LayerName { get; }
         public string CurrencyName { get; }
         public HyperDouble UnlockFloor { get; }
@@ -133,18 +133,18 @@ namespace CosmicOre.Numbers
         }
     }
 
-
     /// <summary>
-    /// Data-driven 25-Layer Prestige Manager.
+    /// Data-driven 250-Layer Prestige Manager.
     /// Layer 0 (Awakening) unlocks at Floor 100 (10^2), Layer 1 (Ascension) at Floor 1,000 (10^3),
-    /// adding a zero per tier up to Layer 24 (Eternity) at Floor 10^26.
+    /// adding a zero per tier up to Layer 249 at Floor 10^251.
     /// </summary>
     public class PrestigeLayerSystem
     {
-        public const int TotalLayers = 25;
+        public const int TotalLayers = 250;
 
         private static readonly (string LayerName, string CurrencyName)[] DefaultTierNames =
         {
+            // Layers 0-24 (Original 25 Layers)
             ("Awakening", "Essence"),
             ("Ascension", "Ascension Shards"),
             ("Transcendence", "Transcendence Dust"),
@@ -169,16 +169,62 @@ namespace CosmicOre.Numbers
             ("Zenith", "Zenith Orbs"),
             ("Apex", "Apex Prisms"),
             ("Genesis", "Genesis Sparks"),
-            ("Eternity", "Eternity Stars")
+            ("Eternity", "Eternity Stars"),
+
+            // Layers 25-49 (Handcrafted Tiers)
+            ("Hyperion", "Hyperion Shards"),
+            ("Nebula", "Nebula Cores"),
+            ("Pulsar", "Pulsar Hearts"),
+            ("Quasar", "Quasar Beams"),
+            ("Magnetar", "Magnetar Coils"),
+            ("Chronos", "Chronos Gears"),
+            ("Aether", "Aether Crystals"),
+            ("Arcane", "Arcane Tomes"),
+            ("Eldritch", "Eldritch Glyphs"),
+            ("Abyssal", "Abyssal Pearls"),
+            ("Oblivion", "Oblivion Motes"),
+            ("Seraphic", "Seraphic Feathers"),
+            ("Empyrean", "Empyrean Halos"),
+            ("Paragon", "Paragon Emblems"),
+            ("Leviathan", "Leviathan Scales"),
+            ("Tachyon", "Tachyon Spindles"),
+            ("Antimatter", "Antimatter Cells"),
+            ("Continuum", "Continuum Threads"),
+            ("Paradox", "Paradox Cubes"),
+            ("Harbinger", "Harbinger Seals"),
+            ("Catalyst", "Catalyst Sparks"),
+            ("Nexus", "Nexus Nodes"),
+            ("Architect", "Architect Blueprints"),
+            ("Omni-Core", "Omni-Core Matrices"),
+            ("True-Eternity", "True-Eternity Crowns")
         };
 
+        private static readonly string[] ProceduralLayerPrefixes =
+        {
+            "Hyper", "Ultra", "Meta", "Omni", "Trans",
+            "Proto", "Neo", "Apex", "Zenith", "Prime",
+            "Astral", "Void", "Quantum", "Chrono", "Aether"
+        };
+
+        private static readonly string[] ProceduralLayerRoots =
+        {
+            "Singularity", "Infinity", "Paradox", "Continuum", "Horizon",
+            "Vortex", "Nexus", "Genesis", "Sovereign", "Paragon",
+            "Leviathan", "Seraph", "Titan", "Oracle", "Monolith"
+        };
+
+        private static readonly string[] ProceduralCurrencySuffixes =
+        {
+            "Essence", "Shards", "Cores", "Sparks", "Relics",
+            "Crowns", "Crystals", "Sigils", "Prisms", "Stars"
+        };
         private readonly PrestigeLayerState[] _layers;
 
         public IReadOnlyList<PrestigeLayerState> Layers => _layers;
         public int Count => _layers.Length;
 
-        public event Action<int, HyperDouble> OnLayerPrestiged; // (layerIndex, currencyEarned)
-        public event Action<int, int, int> OnPrestigeUpgradePurchased; // (layerIndex, upgradeIndex, newLevel)
+        public event Action<int, HyperDouble> OnLayerPrestiged;
+        public event Action<int, int, int> OnPrestigeUpgradePurchased;
         public event Action OnPrestigeModifiersChanged;
 
         public PrestigeLayerSystem()
@@ -186,14 +232,32 @@ namespace CosmicOre.Numbers
             _layers = new PrestigeLayerState[TotalLayers];
             for (int i = 0; i < TotalLayers; i++)
             {
-                string layerName = DefaultTierNames[i].LayerName;
-                string currencyName = DefaultTierNames[i].CurrencyName;
-                // Layer 0 = 10^2 (100), Layer 1 = 10^3 (1,000), ..., Layer 24 = 10^26
+                var (layerName, currencyName) = GetLayerAndCurrencyNames(i);
                 HyperDouble unlockFloor = HyperDouble.Pow10(i + 2);
                 PrestigeUpgradeDefinition[] upgrades = CreateDefaultUpgradesForLayer(i, layerName, currencyName);
                 var def = new PrestigeLayerDefinition(i, layerName, currencyName, unlockFloor, upgrades);
                 _layers[i] = new PrestigeLayerState(def);
             }
+        }
+
+        private static (string LayerName, string CurrencyName) GetLayerAndCurrencyNames(int layerIndex)
+        {
+            if (layerIndex < DefaultTierNames.Length)
+                return DefaultTierNames[layerIndex];
+
+            int offset = layerIndex - DefaultTierNames.Length;
+            int prefixCount = ProceduralLayerPrefixes.Length;
+            int rootCount = ProceduralLayerRoots.Length;
+            int comboCount = prefixCount * rootCount;
+
+            int cycle = (offset / comboCount) + 1;
+            int comboIndex = offset % comboCount;
+            string prefix = ProceduralLayerPrefixes[comboIndex / rootCount];
+            string root = ProceduralLayerRoots[comboIndex % rootCount];
+            string suffix = ProceduralCurrencySuffixes[layerIndex % ProceduralCurrencySuffixes.Length];
+
+            string baseName = cycle == 1 ? $"{prefix}-{root}" : $"{prefix}-{root} +{cycle - 1}";
+            return (baseName, $"{baseName} {suffix}");
         }
 
         public PrestigeLayerState GetLayer(int layerIndex)
@@ -214,34 +278,24 @@ namespace CosmicOre.Numbers
             return CalculatePendingCurrency(layerIndex, highestFloorReached) > HyperDouble.Zero;
         }
 
-        /// <summary>
-        /// Calculates pending prestige currency scaled from highest floor reached in the current run.
-        /// At exact UnlockFloor, yields 1 * prestigeCurrencyMultiplier; scales smoothly as floor climbs higher.
-        /// </summary>
         public HyperDouble CalculatePendingCurrency(int layerIndex, HyperDouble highestFloorReached)
         {
             PrestigeLayerState layer = GetLayer(layerIndex);
             HyperDouble unlockFloor = layer.Definition.UnlockFloor;
             if (highestFloorReached < unlockFloor)
-            {
                 return HyperDouble.Zero;
-            }
 
-            // Ratio = highestFloor / unlockFloor (>= 1.0)
             HyperDouble ratio = highestFloorReached / unlockFloor;
             double log10Ratio = (double)ratio.Exponent + Math.Log10(Math.Max(1.0, ratio.Mantissa));
 
-            // Smooth power scaling: (highestFloor / unlockFloor)^0.75
             double scaledLog10 = log10Ratio * 0.75;
             long wholeExp = (long)Math.Floor(scaledLog10);
             double frac = scaledLog10 - wholeExp;
             HyperDouble baseReward = (HyperDouble)Math.Pow(10.0, frac) * HyperDouble.Pow10(wholeExp);
 
-            // Apply prestige currency multiplier from higher/current layers
             HyperDouble currencyMult = GetAggregatedBonuses().PrestigeCurrencyMultiplier;
             HyperDouble totalReward = baseReward * currencyMult;
 
-            // Floor to whole integer units for small values (< 1e15)
             if (totalReward.Exponent < 15)
             {
                 double exactVal = totalReward.Mantissa * Math.Pow(10.0, (long)totalReward.Exponent);
@@ -252,28 +306,19 @@ namespace CosmicOre.Numbers
             return totalReward;
         }
 
-        /// <summary>
-        /// Awards pending currency for layerIndex and cascades resets to all lower layers (0 .. layerIndex - 1).
-        /// Returns the amount of currency awarded, or HyperDouble.Zero if requirements are not met.
-        /// </summary>
         public HyperDouble ExecutePrestige(int layerIndex, HyperDouble highestFloorReached)
         {
             HyperDouble earned = CalculatePendingCurrency(layerIndex, highestFloorReached);
             if (earned <= HyperDouble.Zero)
-            {
                 return HyperDouble.Zero;
-            }
 
             PrestigeLayerState targetLayer = GetLayer(layerIndex);
             targetLayer.CurrencyBalance += earned;
             targetLayer.LifetimeCurrencyEarned += earned;
             targetLayer.PrestigeCount++;
 
-            // Cascade reset: reset lower layers 0 through layerIndex - 1
             for (int i = 0; i < layerIndex; i++)
-            {
                 _layers[i].ResetForHigherPrestige();
-            }
 
             OnLayerPrestiged?.Invoke(layerIndex, earned);
             OnPrestigeModifiersChanged?.Invoke();
@@ -298,9 +343,7 @@ namespace CosmicOre.Numbers
             {
                 int copyCount = Math.Min(layer.UpgradeLevels.Length, upgradeLevels.Length);
                 for (int i = 0; i < copyCount; i++)
-                {
                     layer.UpgradeLevels[i] = Math.Max(0, upgradeLevels[i]);
-                }
             }
 
             OnPrestigeModifiersChanged?.Invoke();
@@ -315,9 +358,7 @@ namespace CosmicOre.Numbers
             PrestigeUpgradeDefinition def = layer.Definition.Upgrades[upgradeIndex];
             int currentLevel = layer.UpgradeLevels[upgradeIndex];
             if (def.MaxLevel > 0 && currentLevel >= def.MaxLevel)
-            {
                 return HyperDouble.Zero;
-            }
 
             return def.BaseCost * PowBase(def.CostGrowthRate, currentLevel);
         }
@@ -420,7 +461,6 @@ namespace CosmicOre.Numbers
                 masteryXpMult,
                 critChanceBonus);
         }
-
         private static PrestigeUpgradeDefinition[] CreateDefaultUpgradesForLayer(int layerIndex, string layerName, string currencyName)
         {
             double tierScale = Math.Pow(1.5, layerIndex);
