@@ -55,7 +55,21 @@ namespace CosmicOre.Tests.EditMode
 
             Assert.AreSame(customSkillSprite, _library.GetSkillIcon("power_strike"));
             Assert.AreSame(customSkillSprite, _library.GetSkillIcon("POWER_STRIKE"));
+            Assert.AreSame(customSkillSprite, _library.GetSkillIcon("PowerStrike"));
             Assert.AreSame(_library.GetFallbackSprite(), _library.GetSkillIcon("overdrive"));
+        }
+
+        [Test]
+        public void GetOreIcon_WrapsPositiveAndNegativeIndicesByOreCount()
+        {
+            Sprite firstOre = CreateTestSprite("FirstOre");
+            Sprite secondOre = CreateTestSprite("SecondOre");
+            _library.Ores = new List<Sprite> { firstOre, secondOre };
+
+            Assert.AreSame(firstOre, _library.GetOreIcon(0));
+            Assert.AreSame(secondOre, _library.GetOreIcon(1));
+            Assert.AreSame(firstOre, _library.GetOreIcon(2));
+            Assert.AreSame(secondOre, _library.GetOreIcon(-1));
         }
 
         [Test]

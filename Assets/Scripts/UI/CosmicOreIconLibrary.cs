@@ -48,6 +48,23 @@ namespace CosmicOre.Numbers
 
         private static Sprite _runtimeFallbackSprite;
 
+        public Sprite GetOreIcon(int index)
+        {
+            if (Ores == null || Ores.Count == 0)
+            {
+                return GetFallbackSprite();
+            }
+
+            int oreIndex = index % Ores.Count;
+            if (oreIndex < 0)
+            {
+                oreIndex += Ores.Count;
+            }
+
+            Sprite ore = Ores[oreIndex];
+            return ore != null ? ore : GetFallbackSprite();
+        }
+
         public Sprite GetSkillIcon(string skillId)
         {
             return FindById(skillIcons, skillId) ?? GetFallbackSprite();
@@ -126,14 +143,34 @@ namespace CosmicOre.Numbers
 
             for (int i = 0; i < entries.Count; i++)
             {
-                if (entries[i].icon != null &&
-                    string.Equals(entries[i].id, id, StringComparison.OrdinalIgnoreCase))
+                if (entries[i].icon != null && IdsMatch(entries[i].id, id))
                 {
                     return entries[i].icon;
                 }
             }
 
             return null;
+        }
+
+        private static bool IdsMatch(string left, string right)
+        {
+            if (string.IsNullOrWhiteSpace(left) || string.IsNullOrWhiteSpace(right)) return false;
+
+            int leftIndex = 0;
+            int rightIndex = 0;
+            while (true)
+            {
+                while (leftIndex < left.Length && !char.IsLetterOrDigit(left[leftIndex])) leftIndex++;
+                while (rightIndex < right.Length && !char.IsLetterOrDigit(right[rightIndex])) rightIndex++;
+
+                bool leftEnded = leftIndex >= left.Length;
+                bool rightEnded = rightIndex >= right.Length;
+                if (leftEnded || rightEnded) return leftEnded && rightEnded;
+                if (char.ToLowerInvariant(left[leftIndex]) != char.ToLowerInvariant(right[rightIndex])) return false;
+
+                leftIndex++;
+                rightIndex++;
+            }
         }
     }
 }
