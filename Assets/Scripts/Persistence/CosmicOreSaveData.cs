@@ -55,9 +55,10 @@ namespace CosmicOre.Persistence
     }
 
     [Serializable]
-    public class CosmicOreSaveData
+    public partial class CosmicOreSaveData
     {
-        public int schemaVersion = 1;
+        public const int CurrentSchemaVersion = 2;
+        public int schemaVersion = CurrentSchemaVersion;
         public string profileName = "Cosmic Miner";
         public long lastSavedUtcTicks;
         public double totalPlaytimeSeconds;
@@ -83,7 +84,7 @@ namespace CosmicOre.Persistence
 
             var dto = new CosmicOreSaveData
             {
-                schemaVersion = 1,
+                schemaVersion = CurrentSchemaVersion,
                 profileName = string.IsNullOrWhiteSpace(profileName) ? "Cosmic Miner" : profileName,
                 lastSavedUtcTicks = utcTicksOverride ?? DateTime.UtcNow.Ticks,
                 totalPlaytimeSeconds = Math.Max(0.0, totalPlaytimeSeconds),
@@ -164,6 +165,7 @@ namespace CosmicOre.Persistence
                 });
             }
 
+            dto.CapturePhase6FromSession(session);
             return dto;
         }
 
@@ -251,6 +253,8 @@ namespace CosmicOre.Persistence
                     mining.bossTimerRemaining,
                     mining.bossTimerMax);
             }
+
+            ApplyPhase6ToSession(session);
         }
 
         private static HyperDouble ParseOrDefault(string raw, HyperDouble fallback)

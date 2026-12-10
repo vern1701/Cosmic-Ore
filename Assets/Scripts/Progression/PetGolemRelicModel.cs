@@ -367,6 +367,63 @@ namespace CosmicOre.Progression
             _statCacheDirty = false;
         }
 
+        public List<PetInstance> CapturePets()
+        {
+            return new List<PetInstance>(_pets.Values);
+        }
+
+        public List<GolemConstruct> CaptureGolems()
+        {
+            return new List<GolemConstruct>(_golems.Values);
+        }
+
+        public List<RelicArtifact> CaptureRelics()
+        {
+            return new List<RelicArtifact>(_relics.Values);
+        }
+
+        public List<string> CaptureActivePetIds()
+        {
+            return new List<string>(_activePets);
+        }
+
+        public void RestoreState(int highestPassedFloor, int maxActivePetSlots,
+            IEnumerable<PetInstance> pets, IEnumerable<string> activePetIds,
+            IEnumerable<GolemConstruct> golems, string activeGolemId,
+            IEnumerable<RelicArtifact> relics)
+        {
+            HighestPassedFloor = Math.Max(0, highestPassedFloor);
+            _pets.Clear();
+            _activePets.Clear();
+            _golems.Clear();
+            _relics.Clear();
+            _activeGolem = null;
+            if (pets != null)
+            {
+                foreach (PetInstance pet in pets)
+                    if (pet != null && !_pets.ContainsKey(pet.PetId)) _pets.Add(pet.PetId, pet.Copy());
+            }
+            if (activePetIds != null)
+            {
+                foreach (string petId in activePetIds)
+                    if (_pets.ContainsKey(petId)) _activePets.Add(petId);
+            }
+            MaxActivePetSlots = Math.Max(_activePets.Count, Math.Max(0, maxActivePetSlots));
+            if (golems != null)
+            {
+                foreach (GolemConstruct golem in golems)
+                    if (golem != null && !_golems.ContainsKey(golem.GolemId)) _golems.Add(golem.GolemId, golem.Copy());
+            }
+            if (activeGolemId != null)
+                _golems.TryGetValue(activeGolemId, out _activeGolem);
+            if (relics != null)
+            {
+                foreach (RelicArtifact relic in relics)
+                    if (relic != null && !_relics.ContainsKey(relic.RelicId)) _relics.Add(relic.RelicId, relic.Copy());
+            }
+            _statCacheDirty = true;
+        }
+
         private static bool TrySpendPair(CurrencyWallet wallet, CurrencyType firstType, HyperDouble firstCost,
             CurrencyType secondType, HyperDouble secondCost)
         {

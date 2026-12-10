@@ -316,6 +316,32 @@ namespace CosmicOre.Equipment
                 throw new ArgumentNullException(nameof(item));
         }
 
+        public void RestoreState(int highestPassedFloor, IEnumerable<EquipmentItem> equippedItems, IEnumerable<EquipmentItem> inventoryItems)
+        {
+            HighestPassedFloor = Math.Max(0, highestPassedFloor);
+            Inventory.Clear();
+            foreach (EquipmentSlot slot in Enum.GetValues(typeof(EquipmentSlot)))
+                _equippedItems[slot] = null;
+
+            if (equippedItems != null)
+            {
+                foreach (EquipmentItem item in equippedItems)
+                {
+                    if (item != null && Enum.IsDefined(typeof(EquipmentSlot), item.Slot))
+                        _equippedItems[item.Slot] = item;
+                }
+            }
+            if (inventoryItems != null)
+            {
+                foreach (EquipmentItem item in inventoryItems)
+                {
+                    if (item != null && !_equippedItems.ContainsValue(item) && !Inventory.Contains(item))
+                        Inventory.Add(item);
+                }
+            }
+            _statCacheDirty = true;
+        }
+
         private void EnsureUnlocked()
         {
             if (!IsUnlocked)

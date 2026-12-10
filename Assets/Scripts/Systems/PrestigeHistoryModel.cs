@@ -186,7 +186,9 @@ namespace CosmicOre.Systems
             LifetimeHighestFloor = snap.LifetimeHighestFloor > 0 ? snap.LifetimeHighestFloor : (HyperDouble)1.0;
             LifetimeEssencesEarned = snap.LifetimeEssencesEarned > 0 ? snap.LifetimeEssencesEarned : HyperDouble.Zero;
             LifetimeTotalClicks = Math.Max(0L, snap.LifetimeTotalClicks);
-            FastestRunSeconds = (snap.FastestRunSeconds > 0.0) ? snap.FastestRunSeconds : double.PositiveInfinity;
+            FastestRunSeconds = double.IsPositiveInfinity(snap.FastestRunSeconds) || double.IsNaN(snap.FastestRunSeconds)
+                ? double.PositiveInfinity
+                : Math.Max(0.0, snap.FastestRunSeconds);
             CurrentRunClicks = Math.Max(0L, snap.CurrentRunClicks);
             CurrentRunDurationSeconds = Math.Max(0.0, snap.CurrentRunDurationSeconds);
 

@@ -246,6 +246,27 @@ namespace CosmicOre.Progression
             _statCacheDirty = false;
         }
 
+        public List<KeyValuePair<string, int>> CaptureNodeRanks()
+        {
+            return new List<KeyValuePair<string, int>>(_nodeRanks);
+        }
+
+        public void RestoreState(int highestPassedFloor, IEnumerable<KeyValuePair<string, int>> nodeRanks)
+        {
+            HighestPassedFloor = Math.Max(0, highestPassedFloor);
+            foreach (string nodeId in new List<string>(_nodeRanks.Keys))
+                _nodeRanks[nodeId] = 0;
+            if (nodeRanks != null)
+            {
+                foreach (KeyValuePair<string, int> entry in nodeRanks)
+                {
+                    if (_nodeDefinitions.TryGetValue(entry.Key, out PassiveSkillNodeDefinition definition))
+                        _nodeRanks[entry.Key] = Math.Max(0, Math.Min(definition.MaxRank, entry.Value));
+                }
+            }
+            _statCacheDirty = true;
+        }
+
         private static HyperDouble Power(double value, int exponent)
         {
             HyperDouble result = HyperDouble.One;

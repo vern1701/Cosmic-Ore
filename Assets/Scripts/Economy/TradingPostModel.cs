@@ -135,6 +135,29 @@ namespace CosmicOre.Economy
             return true;
         }
 
+        public void RestoreState(int highestPassedFloor, double secondsUntilRefresh, int rotationSeed, int rotationIndex,
+            IEnumerable<TradeOffer> offers)
+        {
+            HighestPassedFloor = Math.Max(0, highestPassedFloor);
+            SecondsUntilRefresh = double.IsNaN(secondsUntilRefresh) || double.IsInfinity(secondsUntilRefresh)
+                ? RotationDurationSeconds
+                : Math.Max(0.0, Math.Min(RotationDurationSeconds, secondsUntilRefresh));
+            RotationSeed = rotationSeed;
+            RotationIndex = Math.Max(0, rotationIndex);
+            _offers.Clear();
+            if (offers != null)
+            {
+                foreach (TradeOffer offer in offers)
+                {
+                    if (offer != null && offer.MaxPurchases > 0)
+                    {
+                        offer.PurchasesMade = Math.Max(0, Math.Min(offer.MaxPurchases, offer.PurchasesMade));
+                        _offers.Add(offer);
+                    }
+                }
+            }
+        }
+
         public bool ForceRefreshWithDiamonds(
             CurrencyWallet wallet,
             HyperDouble diamondCost,

@@ -74,7 +74,7 @@ namespace CosmicOre.Persistence
                 : profileName;
 
             CosmicOreSaveData dto = CosmicOreSaveData.CaptureFromSession(session, resolvedName, totalPlaytimeSeconds, utcTicksOverride);
-            string payloadJson = JsonUtility.ToJson(dto, prettyPrint: false);
+            string payloadJson = dto.ToJson(prettyPrint: false);
 
             if (!_saveService.WriteSlotJson(slotIndex, payloadJson, dto.schemaVersion))
                 return false;
@@ -101,8 +101,12 @@ namespace CosmicOre.Persistence
                 return new SaveLoadResult<OfflineProgressReport>(rawResult.Status, default, rawResult.Message);
             }
 
-            CosmicOreSaveData dto = JsonUtility.FromJson<CosmicOreSaveData>(rawResult.Data);
-            if (dto == null)
+            CosmicOreSaveData dto;
+            try
+            {
+                dto = CosmicOreSaveData.FromJson(rawResult.Data);
+            }
+            catch (FormatException)
             {
                 return new SaveLoadResult<OfflineProgressReport>(SaveLoadStatus.CorruptedOrTampered, default, "Failed to deserialize save DTO.");
             }
@@ -139,7 +143,7 @@ namespace CosmicOre.Persistence
         public string ExportSessionToString(CosmicOreSession session, string profileName = null, double totalPlaytimeSeconds = 0.0)
         {
             CosmicOreSaveData dto = CosmicOreSaveData.CaptureFromSession(session, profileName ?? ActiveProfileName, totalPlaytimeSeconds);
-            string payloadJson = JsonUtility.ToJson(dto, prettyPrint: false);
+            string payloadJson = dto.ToJson(prettyPrint: false);
             return _saveService.ExportToBase64String(payloadJson, dto.schemaVersion);
         }
 
@@ -156,9 +160,15 @@ namespace CosmicOre.Persistence
             if (!importResult.IsSuccess)
                 return new SaveLoadResult<OfflineProgressReport>(importResult.Status, default, importResult.Message);
 
-            CosmicOreSaveData dto = JsonUtility.FromJson<CosmicOreSaveData>(importResult.Data);
-            if (dto == null)
+            CosmicOreSaveData dto;
+            try
+            {
+                dto = CosmicOreSaveData.FromJson(importResult.Data);
+            }
+            catch (FormatException)
+            {
                 return new SaveLoadResult<OfflineProgressReport>(SaveLoadStatus.CorruptedOrTampered, default, "Invalid save payload.");
+            }
 
             if (!_saveService.WriteSlotJson(slotIndex, importResult.Data, dto.schemaVersion))
                 return new SaveLoadResult<OfflineProgressReport>(SaveLoadStatus.CorruptedOrTampered, default, "Failed to write imported save.");
@@ -236,7 +246,7 @@ namespace CosmicOre.Persistence
                 SaveLoadResult<string> res = _saveService.ReadSlotJson(i);
                 if (res.IsSuccess)
                 {
-                    CosmicOreSaveData dto = JsonUtility.FromJson<CosmicOreSaveData>(res.Data);
+                    CosmicOreSaveData dto = CosmicOreSaveData.FromJson(res.Data);
                     if (dto != null)
                     {
                         UpdateManifestEntry(i, dto);

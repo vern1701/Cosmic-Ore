@@ -1,10 +1,17 @@
 using System;
+using CosmicOre.Automation;
+using CosmicOre.Combat;
+using CosmicOre.Crafting;
+using CosmicOre.Economy;
+using CosmicOre.Equipment;
+using CosmicOre.Progression;
+using CosmicOre.Security;
+using CosmicOre.Systems;
 
 namespace CosmicOre.Numbers
 {
     /// <summary>
-    /// Integrates CurrencyWallet, MiningLoopState, PickaxeUpgradeModel, ActiveSkillModel,
-    /// and the 25-Layer PrestigeLayerSystem into a single cohesive game session.
+    /// Integrates currency, mining, progression, automation, and combat systems into one game session.
     /// </summary>
     public class CosmicOreSession : IDisposable
     {
@@ -13,6 +20,21 @@ namespace CosmicOre.Numbers
         public PickaxeUpgradeModel Pickaxes { get; }
         public ActiveSkillModel Skills { get; }
         public PrestigeLayerSystem Prestige { get; }
+        public TaskSlotManager Tasks { get; }
+        public TaskSlotManager TaskSlots => Tasks;
+        public PrestigeHistoryModel PrestigeHistory { get; }
+        public CharacterProgressionModel CharacterProgression { get; }
+        public EquipmentLoadoutModel Equipment { get; }
+        public SmithCraftingModel SmithCrafting { get; }
+        public PassiveSkillTreeModel PassiveSkills { get; }
+        public WorkerAndRefiningModel Workers { get; }
+        public LibraryResearchModel LibraryResearch { get; }
+        public TradingPostModel TradingPost { get; }
+        public DailyWheelModel DailyWheel { get; }
+        public DungeonAbyssModel DungeonAbyss { get; }
+        public PetGolemRelicModel Companions { get; }
+        public AntiCheatGuard AntiCheat { get; }
+        public AntiCheatGuard AntiCheatGuard => AntiCheat;
 
         /// <summary>
         /// Unarmed click damage before any pickaxes are unlocked (defaults to 1.0).
@@ -43,6 +65,19 @@ namespace CosmicOre.Numbers
             Pickaxes = new PickaxeUpgradeModel(Wallet, pickaxeCount);
             Skills = new ActiveSkillModel();
             Prestige = new PrestigeLayerSystem();
+            Tasks = new TaskSlotManager(seed);
+            PrestigeHistory = new PrestigeHistoryModel();
+            CharacterProgression = new CharacterProgressionModel();
+            Equipment = new EquipmentLoadoutModel(highestPassedFloor: 0);
+            SmithCrafting = new SmithCraftingModel();
+            PassiveSkills = new PassiveSkillTreeModel(highestPassedFloor: 0);
+            Workers = new WorkerAndRefiningModel();
+            LibraryResearch = new LibraryResearchModel(highestPassedFloor: 0);
+            TradingPost = new TradingPostModel();
+            DailyWheel = new DailyWheelModel();
+            DungeonAbyss = new DungeonAbyssModel();
+            Companions = new PetGolemRelicModel();
+            AntiCheat = new AntiCheatGuard();
 
             BaseUnarmedClickDamage = (HyperDouble)1.0;
             BaseMasteryXpPerBreak = (HyperDouble)1.0;

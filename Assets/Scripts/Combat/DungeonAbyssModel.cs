@@ -270,6 +270,22 @@ namespace CosmicOre.Combat
             CurrentAbyssEnemyHp = HyperDouble.Zero;
         }
 
+        public void RestoreState(int highestPassedFloor, int highestDungeonCleared, BiomeWeatherType currentWeather,
+            bool isInAbyss, int currentAbyssDepth, int highestAbyssDepth, HyperDouble currentAbyssEnemyHp,
+            ActiveDungeonRun currentDungeonRun)
+        {
+            HighestPassedFloor = Math.Max(0, highestPassedFloor);
+            HighestDungeonCleared = Math.Max(0, highestDungeonCleared);
+            CurrentWeather = Enum.IsDefined(typeof(BiomeWeatherType), currentWeather) ? currentWeather : BiomeWeatherType.Clear;
+            IsInAbyss = isInAbyss && currentAbyssDepth > 0;
+            CurrentAbyssDepth = IsInAbyss ? currentAbyssDepth : 0;
+            HighestAbyssDepth = Math.Max(Math.Max(0, highestAbyssDepth), CurrentAbyssDepth);
+            CurrentAbyssEnemyHp = IsInAbyss && currentAbyssEnemyHp > HyperDouble.Zero
+                ? currentAbyssEnemyHp
+                : HyperDouble.Zero;
+            CurrentDungeonRun = currentDungeonRun;
+        }
+
         private static HyperDouble CalculateAbyssEnemyHp(int depth)
         {
             HyperDouble scale = IntegerPower((HyperDouble)AbyssEnemyHpScaling, depth);

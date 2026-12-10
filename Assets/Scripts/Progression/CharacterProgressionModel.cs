@@ -132,6 +132,26 @@ namespace CosmicOre.Progression
             return index;
         }
 
+        public int[] CaptureAttributePoints()
+        {
+            return (int[])_attributePoints.Clone();
+        }
+
+        public void RestoreState(int level, HyperDouble currentXp, int unspentStatPoints, int unspentTalentPoints, int[] attributePoints)
+        {
+            Level = Math.Max(1, level);
+            CurrentXp = currentXp.Sign < 0 ? HyperDouble.Zero : currentXp;
+            UnspentStatPoints = Math.Max(0, unspentStatPoints);
+            UnspentTalentPoints = Math.Max(0, unspentTalentPoints);
+            Array.Clear(_attributePoints, 0, _attributePoints.Length);
+            if (attributePoints != null)
+            {
+                int count = Math.Min(attributePoints.Length, _attributePoints.Length);
+                for (int i = 0; i < count; i++)
+                    _attributePoints[i] = Math.Max(0, attributePoints[i]);
+            }
+        }
+
         private static HyperDouble IntegerPower(double value, int exponent)
         {
             HyperDouble result = HyperDouble.One;

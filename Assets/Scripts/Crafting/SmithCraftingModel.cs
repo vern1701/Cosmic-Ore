@@ -306,6 +306,18 @@ namespace CosmicOre.Crafting
                 throw new ArgumentNullException(nameof(wallet));
         }
 
+        public void RestoreState(int highestPassedFloor, long[] dustCounts)
+        {
+            HighestPassedFloor = Math.Max(0, highestPassedFloor);
+            Array.Clear(_dustCounts, 0, _dustCounts.Length);
+            if (dustCounts != null)
+            {
+                int count = Math.Min(dustCounts.Length, _dustCounts.Length);
+                for (int i = 0; i < count; i++)
+                    _dustCounts[i] = Math.Max(0L, dustCounts[i]);
+            }
+        }
+
         private void EnsureUnlocked()
         {
             if (!IsUnlocked)

@@ -90,6 +90,13 @@ namespace CosmicOre.Progression
 
             ElapsedSeconds = updatedElapsedSeconds;
         }
+
+        internal void RestoreElapsedSeconds(double elapsedSeconds)
+        {
+            if (double.IsNaN(elapsedSeconds) || double.IsInfinity(elapsedSeconds))
+                throw new ArgumentOutOfRangeException(nameof(elapsedSeconds));
+            ElapsedSeconds = Math.Max(0.0, Math.Min(TotalDurationSeconds, elapsedSeconds));
+        }
     }
 
     public sealed class LibraryResearchModel
@@ -247,6 +254,54 @@ namespace CosmicOre.Progression
         public HyperDouble GetCodexMultiplier()
         {
             return Power(CodexMultiplierPerMilestone, DiscoveredBiomeCount / BiomesPerCodexMilestone);
+        }
+
+        public List<KeyValuePair<string, int>> CaptureCompletedTiers()
+        {
+            return new List<KeyValuePair<string, int>>(_completedTiers);
+        }
+
+        public List<string> CaptureDiscoveredBiomes()
+        {
+            return new List<string>(_discoveredBiomes);
+        }
+
+        public List<string> CaptureUnlockedLoreEntries()
+        {
+            return new List<string>(_unlockedLoreEntries);
+        }
+
+        public void RestoreState(int highestPassedFloor, IEnumerable<KeyValuePair<string, int>> completedTiers,
+            IEnumerable<string> discoveredBiomes, IEnumerable<string> unlockedLoreEntries,
+            string activeTopicId, HyperDouble spentTaskium, double totalDurationSeconds, double elapsedSeconds)
+        {
+            HighestPassedFloor = Math.Max(0, highestPassedFloor);
+            foreach (string topicId in new List<string>(_completedTiers.Keys))
+                _completedTiers[topicId] = 0;
+            if (completedTiers != null)
+            {
+                foreach (KeyValuePair<string, int> entry in completedTiers)
+                {
+                    if (_topicDefinitions.TryGetValue(entry.Key, out ResearchTopicDefinition definition))
+                        _completedTiers[entry.Key] = Math.Max(0, Math.Min(definition.MaxTier, entry.Value));
+                }
+            }
+            _discoveredBiomes.Clear();
+            if (discoveredBiomes != null)
+                foreach (string id in discoveredBiomes) if (!string.IsNullOrWhiteSpace(id)) _discoveredBiomes.Add(id);
+            _unlockedLoreEntries.Clear();
+            if (unlockedLoreEntries != null)
+                foreach (string id in unlockedLoreEntries) if (!string.IsNullOrWhiteSpace(id)) _unlockedLoreEntries.Add(id);
+
+            ActiveResearch = null;
+            if (!string.IsNullOrWhiteSpace(activeTopicId) && _topicDefinitions.ContainsKey(activeTopicId) &&
+                totalDurationSeconds > 0.0 && !double.IsNaN(totalDurationSeconds) && !double.IsInfinity(totalDurationSeconds))
+            {
+                ActiveResearch = new ActiveResearchJob(activeTopicId,
+                    spentTaskium.Sign < 0 ? HyperDouble.Zero : spentTaskium, totalDurationSeconds);
+                ActiveResearch.RestoreElapsedSeconds(elapsedSeconds);
+            }
+            _statCacheDirty = true;
         }
 
         public bool UnlockLoreEntry(string loreId, CurrencyWallet wallet, HyperDouble taskiumCost)

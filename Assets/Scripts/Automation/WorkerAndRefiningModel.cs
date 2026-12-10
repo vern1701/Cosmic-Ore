@@ -53,6 +53,7 @@ namespace CosmicOre.Automation
         public bool AutoUpgradePickaxe { get; set; }
         public bool AutoUpgradeWorkers { get; set; }
         public bool AutoRefineCommonDust { get; set; }
+        public HyperDouble FractionalDustProduction => _fractionalDustProduction;
 
         public WorkerAndRefiningModel(int highestPassedFloor = 0)
         {
@@ -278,6 +279,48 @@ namespace CosmicOre.Automation
             if (value.Exponent < -324)
                 return 0.0;
             return value.Mantissa * Math.Pow(10.0, (double)value.Exponent);
+        }
+
+        public void RestoreState(int highestPassedFloor, int totalWorkersOwned, int workerLevel, int[] assignedWorkers,
+            bool autoUpgradePickaxe, bool autoUpgradeWorkers, bool autoRefineCommonDust,
+            HyperDouble fractionalDustProduction, IEnumerable<RefiningJob> refiningJobs)
+        {
+            HighestPassedFloor = Math.Max(0, highestPassedFloor);
+            TotalWorkersOwned = Math.Max(0, totalWorkersOwned);
+            WorkerLevel = Math.Max(1, workerLevel);
+            Array.Clear(_assignedWorkers, 0, _assignedWorkers.Length);
+            int assigned = 0;
+            if (assignedWorkers != null)
+            {
+                int count = Math.Min(assignedWorkers.Length, _assignedWorkers.Length);
+                for (int i = 0; i < count; i++)
+                {
+                    _assignedWorkers[i] = Math.Max(0, assignedWorkers[i]);
+                    assigned = checked(assigned + _assignedWorkers[i]);
+                }
+            }
+            if (assigned > TotalWorkersOwned)
+            {
+                int remaining = TotalWorkersOwned;
+                for (int i = 0; i < _assignedWorkers.Length; i++)
+                {
+                    _assignedWorkers[i] = Math.Min(_assignedWorkers[i], remaining);
+                    remaining -= _assignedWorkers[i];
+                }
+            }
+            AutoUpgradePickaxe = autoUpgradePickaxe;
+            AutoUpgradeWorkers = autoUpgradeWorkers;
+            AutoRefineCommonDust = autoRefineCommonDust;
+            _fractionalDustProduction = fractionalDustProduction.Sign < 0 ? HyperDouble.Zero : fractionalDustProduction;
+            _refiningQueue.Clear();
+            if (refiningJobs != null)
+            {
+                foreach (RefiningJob job in refiningJobs)
+                {
+                    if (job != null)
+                        _refiningQueue.Enqueue(job);
+                }
+            }
         }
 
         private static long GetWholeUnits(HyperDouble value)

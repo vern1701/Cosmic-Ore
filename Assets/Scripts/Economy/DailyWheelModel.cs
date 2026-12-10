@@ -50,6 +50,7 @@ namespace CosmicOre.Economy
         public long LastClaimUtcDayNumber { get; private set; } = UnclaimedUtcDayNumber;
         public int FreeSpinsAvailable { get; private set; }
         public int BonusSpinTokens { get; private set; }
+        public long LastFreeSpinGrantUtcDayNumber => _lastFreeSpinGrantUtcDayNumber;
         public IReadOnlyList<WheelRewardSegment> Segments => _readOnlySegments;
 
         public DailyWheelModel(int highestPassedFloor = 0, IEnumerable<WheelRewardSegment> segments = null)
@@ -166,6 +167,22 @@ namespace CosmicOre.Economy
             WheelRewardSegment winningSegment = SelectSegment(deterministicRollSeed);
             wallet.Add(winningSegment.RewardCurrency, winningSegment.BaseAmount);
             return winningSegment;
+        }
+
+        public void RestoreState(int highestPassedFloor, int currentStreakDays, long lastClaimUtcDayNumber,
+            int freeSpinsAvailable, int bonusSpinTokens, long lastFreeSpinGrantUtcDayNumber,
+            IEnumerable<WheelRewardSegment> segments)
+        {
+            HighestPassedFloor = Math.Max(0, highestPassedFloor);
+            CurrentStreakDays = Math.Max(0, currentStreakDays);
+            LastClaimUtcDayNumber = lastClaimUtcDayNumber < UnclaimedUtcDayNumber ? UnclaimedUtcDayNumber : lastClaimUtcDayNumber;
+            FreeSpinsAvailable = Math.Max(0, freeSpinsAvailable);
+            BonusSpinTokens = Math.Max(0, bonusSpinTokens);
+            _lastFreeSpinGrantUtcDayNumber = lastFreeSpinGrantUtcDayNumber < UnclaimedUtcDayNumber
+                ? UnclaimedUtcDayNumber
+                : lastFreeSpinGrantUtcDayNumber;
+            if (segments != null)
+                SetWheelSegments(segments);
         }
 
         private WheelRewardSegment SelectSegment(int seed)

@@ -11,7 +11,7 @@ namespace CosmicOre.Persistence
     [Serializable]
     public class SignedSaveEnvelope
     {
-        public int schemaVersion = 1;
+        public int schemaVersion = CosmicOreSaveData.CurrentSchemaVersion;
         public string payloadJson;
         public string hmacSha256;
     }
@@ -91,7 +91,7 @@ namespace CosmicOre.Persistence
 
         public bool IsValidSlot(int slotIndex) => slotIndex >= 0 && slotIndex < MaxSlots;
 
-        public bool WriteSlotJson(int slotIndex, string payloadJson, int schemaVersion = 1)
+        public bool WriteSlotJson(int slotIndex, string payloadJson, int schemaVersion = CosmicOreSaveData.CurrentSchemaVersion)
         {
             if (!IsValidSlot(slotIndex) || string.IsNullOrEmpty(payloadJson))
                 return false;
@@ -170,7 +170,7 @@ namespace CosmicOre.Persistence
             }
         }
 
-        public string ExportToBase64String(string payloadJson, int schemaVersion = 1)
+        public string ExportToBase64String(string payloadJson, int schemaVersion = CosmicOreSaveData.CurrentSchemaVersion)
         {
             string envelopeJson = WrapAndSign(payloadJson, schemaVersion);
             return Convert.ToBase64String(Encoding.UTF8.GetBytes(envelopeJson));
