@@ -49,6 +49,20 @@ namespace CosmicOre.Crafting
             _dustCounts[(int)tier] = checked(_dustCounts[(int)tier] + amount);
         }
 
+        public bool TryConsumeDust(CraftingDustTier tier, long amount)
+        {
+            ValidateDustTier(tier);
+            if (amount <= 0)
+                throw new ArgumentOutOfRangeException(nameof(amount), "Dust consumption must be positive.");
+
+            int index = (int)tier;
+            if (_dustCounts[index] < amount)
+                return false;
+
+            _dustCounts[index] -= amount;
+            return true;
+        }
+
         public bool SalvageItem(EquipmentLoadoutModel loadout, CurrencyWallet wallet, EquipmentItem item)
         {
             EnsureUnlocked();
