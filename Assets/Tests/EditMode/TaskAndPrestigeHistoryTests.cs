@@ -69,6 +69,24 @@ namespace CosmicOre.EditModeTests
             Assert.IsTrue(task.GetProgressBarText().Contains("50.0%"));
         }
 
+        [TestCase(1, "10.000 m")]
+        [TestCase(2, "11.500 m")]
+        [TestCase(3, "13.225 m")]
+        [TestCase(10000, "8.274e607 m")]
+        public void MiningHud_FormatsGeometricDepthWithoutDoubleOverflow(int floor, string expected)
+        {
+            Assert.AreEqual(expected, MiningHUDView.FormatBiomeDepth((HyperDouble)floor));
+        }
+
+        [Test]
+        public void MiningHud_FormatsDepthForFloorBeyondDoubleRange()
+        {
+            string depth = MiningHUDView.FormatBiomeDepth(HyperDouble.Pow10(400));
+            StringAssert.StartsWith("10^(", depth);
+            StringAssert.EndsWith(") m", depth);
+            StringAssert.DoesNotContain("Infinity", depth);
+        }
+
         [Test]
         public void TaskSlotManager_AcceptsFor100RerollsFor10AndResetsTaskiumOnPrestige()
         {

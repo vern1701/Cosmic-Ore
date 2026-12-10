@@ -19,7 +19,7 @@ namespace CosmicOre.Tests.EditMode
         public void BossFloor_DetectedEveryTenthFloor_AndShieldedEveryHundredth()
         {
             Assert.IsFalse(_state.IsBossFloor);
-            Assert.AreEqual(10, _state.RocksRequiredForFloor);
+            Assert.AreEqual(1, _state.RocksRequiredForFloor);
 
             AdvanceToFloor(10);
             Assert.IsTrue(_state.IsBossFloor);

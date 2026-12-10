@@ -21,6 +21,7 @@ namespace CosmicOre.Numbers
         [SerializeField] private TMP_FontAsset optionalFont;
         [SerializeField] private CosmicOreIconLibrary iconLibrary;
         public void SetIconLibrary(CosmicOreIconLibrary library) => iconLibrary = library;
+        public void SetFont(TMP_FontAsset font) => optionalFont = font;
         private readonly List<CurrencyDropItem> _active = new List<CurrencyDropItem>();
         private readonly Stack<CurrencyDropItem> _inactive = new Stack<CurrencyDropItem>();
         private MiningLoopController _subscribedController;
@@ -30,6 +31,16 @@ namespace CosmicOre.Numbers
         private bool _warnedGoldTarget;
         private bool _warnedShardTarget;
         private bool _warnedFont;
+        private bool _poolWarmed;
+        private Action<CurrencyDropItem> _releaseHandler;
+        private bool _hasGoldLabel;
+        private bool _hasShardLabel;
+        private HyperDouble _lastGoldAmount;
+        private HyperDouble _lastShardAmount;
+        private NotationMode _goldNotation;
+        private NotationMode _shardNotation;
+        private string _goldLabel;
+        private string _shardLabel;
 
         public void Configure(MiningLoopController miningController, RectTransform source,
             RectTransform goldTarget, RectTransform shardTarget)
@@ -46,6 +57,18 @@ namespace CosmicOre.Numbers
         private void OnEnable()
         {
             if (container == null) container = (RectTransform)transform;
+            if (!_poolWarmed)
+            {
+                _releaseHandler = Release;
+                _active.Capacity = MaxItems;
+                for (int i = 0; i < MaxItems; i++)
+                {
+                    CurrencyDropItem item = CreateItem();
+                    item.gameObject.SetActive(false);
+                    _inactive.Push(item);
+                }
+                _poolWarmed = true;
+            }
             EnsureSubscription();
         }
 
@@ -115,13 +138,28 @@ namespace CosmicOre.Numbers
                 sprite = iconLibrary.GetCurrencyIcon(isShard ? CurrencyType.CosmicShards : CurrencyType.Gold);
             }
             if (sprite == null) sprite = GetDefaultSprite(isShard);
-            string label = "+$" + amount.ToDisplayString();
+            NotationMode notation = NumberDisplaySettings.CurrentMode;
+            if (isShard && (!_hasShardLabel || _lastShardAmount != amount || _shardNotation != notation))
+            {
+                _hasShardLabel = true;
+                _lastShardAmount = amount;
+                _shardNotation = notation;
+                _shardLabel = "+" + amount.ToDisplayString();
+            }
+            else if (!isShard && (!_hasGoldLabel || _lastGoldAmount != amount || _goldNotation != notation))
+            {
+                _hasGoldLabel = true;
+                _lastGoldAmount = amount;
+                _goldNotation = notation;
+                _goldLabel = "+$" + amount.ToDisplayString();
+            }
+            string label = isShard ? _shardLabel : _goldLabel;
             for (int i = 0; i < count; i++)
             {
                 CurrencyDropItem item = Acquire();
                 _active.Add(item);
                 item.transform.SetAsLastSibling();
-                item.Initialize(start, destination, sprite, Color.white, i == 0 ? label : string.Empty, isShard, Release);
+                item.Initialize(start, destination, sprite, Color.white, i == 0 ? label : string.Empty, isShard, _releaseHandler);
             }
         }
 

@@ -27,6 +27,8 @@ namespace CosmicOre.Tests.EditMode
         {
             using (var session = new CosmicOreSession(seed: 42, pickaxeCount: 50))
             {
+                session.Mining.AutoAdvance = false;
+
                 // Break 3 rocks on Floor 1 with fixed 1.0x Gold variance (2 Gold each = 6 Gold, 30 clicks = 30 Taskium)
                 for (int i = 0; i < 30; i++)
                 {
@@ -59,6 +61,7 @@ namespace CosmicOre.Tests.EditMode
 
                 // Boost Mastery XP per break to 50 so 2 ore breaks reach 100 XP (Mastery Level 1)
                 session.BaseMasteryXpPerBreak = (HyperDouble)50.0;
+                session.Mining.AutoAdvance = false;
 
                 // Break 2 rocks on Floor 1 (10 HP each, 2 damage per click -> 5 clicks per rock = 10 clicks total)
                 for (int i = 0; i < 10; i++)

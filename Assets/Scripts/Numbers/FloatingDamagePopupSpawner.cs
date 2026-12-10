@@ -41,9 +41,20 @@ namespace CosmicOre.Numbers
         private FloatingDamagePopup _runtimeTemplate;
         private int _createdCount;
         private bool _isInitialized;
+        private bool _hasCachedDamage;
+        private HyperDouble _cachedDamage;
+        private NotationMode _cachedNotation;
+        private string _cachedDamageText;
+        private string _cachedCritText;
 
         public int ActiveCount => _active.Count;
         public int CreatedCount => _createdCount;
+
+        public void SetFont(TMP_FontAsset font)
+        {
+            optionalFont = font;
+            if (_runtimeTemplate != null && font != null) _runtimeTemplate.Text.font = font;
+        }
 
         private void Awake()
         {
@@ -67,6 +78,16 @@ namespace CosmicOre.Numbers
                 _runtimeTemplate = BuildDefaultTemplate();
                 popupPrefab = _runtimeTemplate;
             }
+
+            _active.Capacity = Math.Max(_active.Capacity, maxPoolSize);
+            while (_createdCount < maxPoolSize)
+            {
+                FloatingDamagePopup popup = Instantiate(popupPrefab, popupContainer);
+                popup.name = $"DamagePopup_{_createdCount}";
+                popup.gameObject.SetActive(false);
+                _inactive.Push(popup);
+                _createdCount++;
+            }
         }
 
         [ContextMenu("Test Spawn Popup")]
@@ -83,7 +104,15 @@ namespace CosmicOre.Numbers
             FloatingDamagePopup popup = AcquirePopup();
             if (popup == null) return;
 
-            string formatted = damage.ToDisplayString();
+            NotationMode notation = NumberDisplaySettings.CurrentMode;
+            if (!_hasCachedDamage || _cachedDamage != damage || _cachedNotation != notation)
+            {
+                _hasCachedDamage = true;
+                _cachedDamage = damage;
+                _cachedNotation = notation;
+                _cachedDamageText = damage.ToDisplayString();
+                _cachedCritText = "CRIT! " + _cachedDamageText;
+            }
             Vector2 start = screenOrAnchoredOffset ?? new Vector2(
                 UnityEngine.Random.Range(spawnOffsetRangeX.x, spawnOffsetRangeX.y),
                 UnityEngine.Random.Range(spawnOffsetRangeY.x, spawnOffsetRangeY.y));
@@ -91,7 +120,7 @@ namespace CosmicOre.Numbers
             popup.Text.fontStyle = isCrit ? FontStyles.Bold : FontStyles.Normal;
             popup.Text.raycastTarget = false;
             popup.Initialize(
-                isCrit ? formatted + "!" : formatted,
+                isCrit ? _cachedCritText : _cachedDamageText,
                 start,
                 isCrit ? critColor : normalColor,
                 isCrit ? critScale : normalScale,

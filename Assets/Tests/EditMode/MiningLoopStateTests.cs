@@ -55,7 +55,7 @@ namespace CosmicOre.Tests.EditMode
         public void FloorOne_TakesTenClicksToBreak_AndAwardsGoldShardsAndPerClickTaskium()
         {
             var wallet = new CurrencyWallet();
-            var loop = new MiningLoopState(wallet);
+            var loop = new MiningLoopState(wallet) { AutoAdvance = false };
 
             Assert.AreEqual(1, loop.CurrentFloor);
             Assert.AreEqual(10.0, ToDouble(loop.CurrentOreMaxHp), 1e-6);
@@ -84,28 +84,25 @@ namespace CosmicOre.Tests.EditMode
         }
 
         [Test]
-        public void StandardFloor_AdvancesToFloorTwo_AfterTenBreaks()
+        public void StandardFloor_AdvancesToFloorTwo_AfterOneBreak()
         {
             var wallet = new CurrencyWallet();
             var loop = new MiningLoopState(wallet);
 
-            for (int i = 0; i < 10; i++)
-            {
-                loop.ApplyDamage((HyperDouble)10.0, fixedGoldVariance: 1.0, fixedSkipRoll: 0.99);
-            }
+            loop.ApplyDamage((HyperDouble)10.0, fixedGoldVariance: 1.0, fixedSkipRoll: 0.99);
 
             Assert.AreEqual(2, loop.CurrentFloor);
             Assert.AreEqual(2, loop.HighestUnlockedFloor);
             Assert.AreEqual(0, loop.RocksBrokenOnFloor);
-            Assert.AreEqual(20.0, ToDouble(wallet.GetBalance(CurrencyType.Gold)), 1e-6);
-            Assert.AreEqual(10.0, ToDouble(wallet.GetBalance(CurrencyType.CosmicShards)), 1e-6);
+            Assert.AreEqual(2.0, ToDouble(wallet.GetBalance(CurrencyType.Gold)), 1e-6);
+            Assert.AreEqual(1.0, ToDouble(wallet.GetBalance(CurrencyType.CosmicShards)), 1e-6);
         }
 
         [Test]
         public void VariableGoldDrop_ScalesBetweenHalfAndOnePointFive()
         {
             var wallet = new CurrencyWallet();
-            var loop = new MiningLoopState(wallet);
+            var loop = new MiningLoopState(wallet) { AutoAdvance = false };
 
             // Minimum variance 0.5x on Floor 1 (base 2 Gold) -> 1 Gold
             loop.ApplyDamage((HyperDouble)10.0, fixedGoldVariance: 0.5, fixedSkipRoll: 0.99);
@@ -120,7 +117,7 @@ namespace CosmicOre.Tests.EditMode
         public void OreDefeated_ReportsEachCreditedRewardDuringOverkill()
         {
             var wallet = new CurrencyWallet();
-            var loop = new MiningLoopState(wallet);
+            var loop = new MiningLoopState(wallet) { AutoAdvance = false };
             int defeated = 0;
             int broken = 0;
             loop.OnOreBroken += (gold, shards) => broken++;

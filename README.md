@@ -14,6 +14,13 @@ A space-mining incremental game built from scratch in **Unity 6000.6.11f1** (2D 
 2. In the **Project** window, open `Assets/Scenes` and double-click the main scene.
 3. Set the **Game** view resolution to **1920x1080** (Full HD) and click **Play**.
 
+## Phase 7 Mining HUD
+- Use **Cosmic Ore > Create Phase 7 Mining HUD**, or attach `MiningHUDAutoBuilder` to an empty host/canvas. The menu reuses or creates a mining controller; do not also generate the old 3-zone HUD in that scene. Save the scene/prefab before building a player.
+- Check the serialized icon-library, medium-resolution space textures, and ten converted TMP font references: Orbitron (counters/floor/depth), Futura XBlk (actions), Russo One (pickaxes/combat), Michroma (biome), Cinzel and Inknut Antiqua (headings), Garamond (ore caption), Arial Narrow and Gothic A1 (compact labels), and JetBrains Mono (bars/timers). Reset/OnValidate resolves only those exact SDF paths. Player code uses serialized references, not `AssetDatabase`.
+- The fitted 1920×1080 HUD binds all nine currencies, five bulk modes, highest-unlocked/highest-owned jumps, virtual roster purchases, ore/floor controls, health/shield/timer, and pooled click/crit and currency effects. All owned pickaxes contribute additively; there is no equip state. TMP-backed legacy Text adapters keep cloned row labels functional.
+- Four model-defined skills are usable; the six remaining slots explicitly show unavailable. Missing fonts/library/backdrop warn and use TMP or procedural fallbacks. Effects are prewarmed, but changing formatted values can still allocate; runtime profiling is needed to verify frame rate and GC behavior.
+- Run `MiningHUDAutoBuilderTests` in Unity Test Runner for builder idempotency, nine currency bindings, purchase selection/row buying, and clone-local TMP updates. Scene integration and visual/player playtesting remain necessary.
+
 ## How to Run Automated Tests
 1. In Unity's top menu bar, open **Window > General > Test Runner**.
 2. Select the **EditMode** tab.

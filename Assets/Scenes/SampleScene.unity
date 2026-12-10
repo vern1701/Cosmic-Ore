@@ -5428,6 +5428,158 @@ MonoBehaviour:
     m_VerticalOverflow: 0
     m_LineSpacing: 1
   m_Text: Mastery Lv. 0
+--- !u!1 &1511046059
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1511046062}
+  - component: {fileID: 1511046061}
+  - component: {fileID: 1511046060}
+  m_Layer: 0
+  m_Name: Phase7MiningHUD
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1511046060
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1511046059}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f43a23fdb36346f08a01cc86e592f2c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CosmicOre.Runtime::CosmicOre.Numbers.MiningHUDAutoBuilder
+  controller: {fileID: 1806257996}
+  iconLibrary: {fileID: 11400000, guid: 638d91d0a68d0d44eb1689e363b09ba4, type: 2}
+  orbitron: {fileID: 11400000, guid: 1e641c006dcae924aa278505fb9800ad, type: 2}
+  futura: {fileID: 11400000, guid: b169078a00a20444082614a5a4a0f435, type: 2}
+  russoOne: {fileID: 11400000, guid: a473477f463178d408944fb714e7660c, type: 2}
+  michroma: {fileID: 11400000, guid: cbbe7f89c17cf684cb48203273e4637c, type: 2}
+  cinzel: {fileID: 11400000, guid: 453a1250db0961f4aafed21c38104000, type: 2}
+  inknutAntiqua: {fileID: 11400000, guid: f911a38e0b73ef249b3749bb03cc41d3, type: 2}
+  garamond: {fileID: 11400000, guid: e73c67b8476527d4d9b33464c1e25947, type: 2}
+  arialNarrow: {fileID: 11400000, guid: 8c0a0775658bbe147853d6e00f705534, type: 2}
+  gothicA1: {fileID: 11400000, guid: 717ea79d4d4a8754a9e72785bc7765eb, type: 2}
+  jetBrainsMono: {fileID: 11400000, guid: 5fd15597b2db65d40b89100afa75d6ca, type: 2}
+  spaceBackdrops:
+  - {fileID: 2800000, guid: 3a5e5648c0d7e8f448d05fc0c57d4900, type: 3}
+  - {fileID: 2800000, guid: f62bcaf2428353b46acc15cd218fbe11, type: 3}
+  - {fileID: 2800000, guid: b8a7c068ac2a22044aa58a209ec4e1ee, type: 3}
+  generatedRoot: {fileID: 0}
+--- !u!114 &1511046061
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1511046059}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7eb3dd5ee125704fa969309f5a178e9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CosmicOre.Runtime::CosmicOre.Numbers.MiningHUDView
+  controller: {fileID: 0}
+  goldText: {fileID: 0}
+  cosmicShardsText: {fileID: 0}
+  taskiumText: {fileID: 0}
+  skillStonesText: {fileID: 0}
+  clickDamageText: {fileID: 0}
+  dpsText: {fileID: 0}
+  bulkBuyCycleButton: {fileID: 0}
+  bulkBuyLabelText: {fileID: 0}
+  pickaxeListContent: {fileID: 0}
+  pickaxeRowTemplate: {fileID: 0}
+  pickaxeScrollRect: {fileID: 0}
+  jumpToHighestUnlockedButton: {fileID: 0}
+  jumpToHighestOwnedButton: {fileID: 0}
+  skillSlotButtons:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  skillSlotLabels:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  skillCooldownOverlays:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  oreClickButton: {fileID: 0}
+  floorText: {fileID: 0}
+  rockProgressText: {fileID: 0}
+  autoAdvanceButton: {fileID: 0}
+  autoAdvanceLabelText: {fileID: 0}
+  retryBossButton: {fileID: 0}
+  prevFloorButton: {fileID: 0}
+  nextFloorButton: {fileID: 0}
+  oreHpSlider: {fileID: 0}
+  oreHpText: {fileID: 0}
+  shieldBarRoot: {fileID: 0}
+  shieldHpSlider: {fileID: 0}
+  shieldHpText: {fileID: 0}
+  bossTimerRoot: {fileID: 0}
+  bossTimerSlider: {fileID: 0}
+  bossTimerText: {fileID: 0}
+  damagePopupSpawner: {fileID: 0}
+  currencyTexts:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  iconLibrary: {fileID: 0}
+  backdropImage: {fileID: 0}
+  backdropSprites: []
+  biomeText: {fileID: 0}
+--- !u!4 &1511046062
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1511046059}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1585882269
 GameObject:
   m_ObjectHideFlags: 0
@@ -6717,6 +6869,9 @@ MonoBehaviour:
   bulkBuyLabelText: {fileID: 1102589943}
   pickaxeListContent: {fileID: 2022064028}
   pickaxeRowTemplate: {fileID: 124174562}
+  pickaxeScrollRect: {fileID: 0}
+  jumpToHighestUnlockedButton: {fileID: 0}
+  jumpToHighestOwnedButton: {fileID: 0}
   skillSlotButtons:
   - {fileID: 499024526}
   - {fileID: 1637271798}
@@ -6767,6 +6922,20 @@ MonoBehaviour:
   bossTimerSlider: {fileID: 1272215546}
   bossTimerText: {fileID: 625898149}
   damagePopupSpawner: {fileID: 1852253977}
+  currencyTexts:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  iconLibrary: {fileID: 0}
+  backdropImage: {fileID: 0}
+  backdropSprites: []
+  biomeText: {fileID: 0}
 --- !u!114 &1891080324
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7788,3 +7957,4 @@ SceneRoots:
   - {fileID: 1806257997}
   - {fileID: 1750750578}
   - {fileID: 1891080327}
+  - {fileID: 1511046062}

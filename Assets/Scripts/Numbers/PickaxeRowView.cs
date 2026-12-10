@@ -16,6 +16,18 @@ namespace CosmicOre.Numbers
         [SerializeField] private Image pickaxeIconImage;
         private int _pickaxeIndex;
         private Action<int> _onBuyClicked;
+        private bool _bound;
+        private bool _hasSnapshot;
+        private PickaxeUpgradeModel _lastModel;
+        private CurrencyWallet _lastWallet;
+        private HyperDouble _lastGold;
+        private HyperDouble _lastMasteryXp;
+        private HyperDouble _lastNextMasteryXp;
+        private long _lastLevel;
+        private long _lastMasteryLevel;
+        private bool _lastAvailable;
+        private BulkBuyMode _lastBulkMode;
+        private NotationMode _lastNotation;
 
         public void Initialize(Text nameTxt, Text levelTxt, Text masteryTxt, Text damageTxt, Button buyBtn, Text costTxt)
         {
@@ -27,16 +39,24 @@ namespace CosmicOre.Numbers
             costText = costTxt;
         }
 
+        public void ConfigureIcon(CosmicOreIconLibrary library, Image image)
+        {
+            iconLibrary = library;
+            pickaxeIconImage = image;
+            _hasSnapshot = false;
+        }
+
         public void Bind(int index, Action<int> onBuyClicked)
         {
+            if (!_bound || _pickaxeIndex != index) _hasSnapshot = false;
             _pickaxeIndex = index;
             _onBuyClicked = onBuyClicked;
 
-            if (buyButton != null)
+            if (!_bound && buyButton != null)
             {
-                buyButton.onClick.RemoveAllListeners();
                 buyButton.onClick.AddListener(HandleBuyClick);
             }
+            _bound = true;
         }
 
         public void Refresh(PickaxeUpgradeModel model, CurrencyWallet wallet, BulkBuyMode bulkMode)
@@ -44,12 +64,30 @@ namespace CosmicOre.Numbers
             if (model == null || _pickaxeIndex < 0 || _pickaxeIndex >= model.Count) return;
 
             PickaxeEntry entry = model.Pickaxes[_pickaxeIndex];
+            bool isAvailable = model.IsPickaxeAvailableToBuy(_pickaxeIndex);
+            HyperDouble gold = wallet.GetBalance(CurrencyType.Gold);
+            NotationMode notation = NumberDisplaySettings.CurrentMode;
+            if (_hasSnapshot && _lastModel == model && _lastWallet == wallet && _lastGold == gold &&
+                _lastLevel == entry.Level && _lastMasteryLevel == entry.MasteryLevel &&
+                _lastMasteryXp == entry.MasteryXp && _lastNextMasteryXp == entry.NextMasteryXpRequired &&
+                _lastAvailable == isAvailable && _lastBulkMode == bulkMode && _lastNotation == notation) return;
+
+            _hasSnapshot = true;
+            _lastModel = model;
+            _lastWallet = wallet;
+            _lastGold = gold;
+            _lastLevel = entry.Level;
+            _lastMasteryLevel = entry.MasteryLevel;
+            _lastMasteryXp = entry.MasteryXp;
+            _lastNextMasteryXp = entry.NextMasteryXpRequired;
+            _lastAvailable = isAvailable;
+            _lastBulkMode = bulkMode;
+            _lastNotation = notation;
             if (pickaxeIconImage != null && iconLibrary != null)
             {
                 pickaxeIconImage.sprite = iconLibrary.GetPickaxeIcon(entry.Name, _pickaxeIndex);
                 pickaxeIconImage.enabled = pickaxeIconImage.sprite != null;
             }
-            bool isAvailable = model.IsPickaxeAvailableToBuy(_pickaxeIndex);
 
             if (!isAvailable)
             {
@@ -104,11 +142,12 @@ namespace CosmicOre.Numbers
         private static string FormatMasteryPerks(PickaxeEntry entry)
         {
             int unlockedCount = entry.GetUnlockedPerkCount();
+            string progress = $"Mastery Lv. {entry.MasteryLevel} ({entry.MasteryXp.ToDisplayString()}/{entry.NextMasteryXpRequired.ToDisplayString()} XP)";
             if (entry.TryGetNextLockedPerk(out PickaxePerkDefinition nextPerk))
             {
-                return $"Mastery Lv. {entry.MasteryLevel} | Perks {unlockedCount}/6 (Lv.{nextPerk.RequiredLevel}: {nextPerk.Label})";
+                return $"{progress} | Perks {unlockedCount}/6 (Lv.{nextPerk.RequiredLevel}: {nextPerk.Label})";
             }
-            return $"Mastery Lv. {entry.MasteryLevel} | Perks 6/6 MAX";
+            return $"{progress} | Perks 6/6 MAX";
         }
 
         private void HandleBuyClick()

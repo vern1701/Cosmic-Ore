@@ -20,6 +20,18 @@ namespace CosmicOre.Numbers
         }
         private readonly List<SkillButtonSlot> _slots = new List<SkillButtonSlot>();
         private bool _built;
+        private bool _reserveTenSlots;
+
+        public void Configure(MiningLoopController miningController, RectTransform container,
+            TMP_FontAsset font, CosmicOreIconLibrary library)
+        {
+            controller = miningController;
+            buttonContainer = container;
+            optionalFont = font;
+            iconLibrary = library;
+            _reserveTenSlots = true;
+        }
+
         private static readonly Color ReadyColor = new Color(0.16f, 0.48f, 0.72f, 1f);
         private static readonly Color ActiveColor = new Color(0.85f, 0.58f, 0.12f, 1f);
         private static readonly Color CooldownColor = new Color(0.22f, 0.24f, 0.28f, 1f);
@@ -72,7 +84,7 @@ namespace CosmicOre.Numbers
             if (layout == null)
             {
                 layout = buttonContainer.gameObject.AddComponent<VerticalLayoutGroup>();
-                layout.spacing = 10f;
+                layout.spacing = _reserveTenSlots ? 6f : 10f;
                 layout.padding = new RectOffset(6, 6, 12, 12);
                 layout.childAlignment = TextAnchor.MiddleCenter;
                 layout.childControlWidth = true;
@@ -87,7 +99,7 @@ namespace CosmicOre.Numbers
                 GameObject btnObj = new GameObject($"SkillBtn_{skill.Id}", typeof(RectTransform), typeof(Image), typeof(Button));
                 btnObj.transform.SetParent(buttonContainer, false);
                 LayoutElement le = btnObj.AddComponent<LayoutElement>();
-                le.preferredHeight = 76f;
+                le.preferredHeight = _reserveTenSlots ? 64f : 76f;
                 le.minHeight = 64f;
                 Image bg = btnObj.GetComponent<Image>();
                 bg.color = ReadyColor;
@@ -107,8 +119,10 @@ namespace CosmicOre.Numbers
                     iconImg.preserveAspect = true;
                     iconImg.raycastTarget = false;
                 }
-                TextMeshProUGUI titleTmp = CreateLabel(btnObj.transform, "Title", skill.Name, 15f, FontStyles.Bold, new Vector2(0f, 0.45f), new Vector2(1f, 1f));
-                TextMeshProUGUI statusTmp = CreateLabel(btnObj.transform, "Status", "READY", 13f, FontStyles.Normal, new Vector2(0f, 0f), new Vector2(1f, 0.48f));
+                Vector2 titleMin = new Vector2(iconLibrary != null ? 0.3f : 0f, 0.45f);
+                Vector2 statusMin = new Vector2(iconLibrary != null ? 0.3f : 0f, 0f);
+                TextMeshProUGUI titleTmp = CreateLabel(btnObj.transform, "Title", skill.Name, 15f, FontStyles.Bold, titleMin, new Vector2(1f, 1f));
+                TextMeshProUGUI statusTmp = CreateLabel(btnObj.transform, "Status", "READY", 13f, FontStyles.Normal, statusMin, new Vector2(1f, 0.48f));
                 _slots.Add(new SkillButtonSlot
                 {
                     Id = capturedId,
@@ -117,6 +131,18 @@ namespace CosmicOre.Numbers
                     TitleText = titleTmp,
                     StatusText = statusTmp
                 });
+            }
+            if (_reserveTenSlots)
+            {
+                for (int i = skills.Count; i < 10; i++)
+                {
+                    GameObject reserved = new GameObject($"ReservedSkillSlot_{i + 1}", typeof(RectTransform), typeof(Image), typeof(Button), typeof(LayoutElement));
+                    reserved.transform.SetParent(buttonContainer, false);
+                    reserved.GetComponent<Image>().color = CooldownColor;
+                    reserved.GetComponent<Button>().interactable = false;
+                    reserved.GetComponent<LayoutElement>().preferredHeight = 64f;
+                    CreateLabel(reserved.transform, "Reserved", $"Slot {i + 1} • Unavailable", 14f, FontStyles.Normal, Vector2.zero, Vector2.one);
+                }
             }
             _built = true;
         }

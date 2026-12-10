@@ -2,7 +2,9 @@
 	"name": "CosmicOre.EditModeTests",
 	"rootNamespace": "CosmicOre.Tests",
 	"references": [
-		"CosmicOre.Runtime"
+		"CosmicOre.Runtime",
+		"Unity.TextMeshPro",
+		"UnityEngine.UI"
 	],
 	"includePlatforms": [
 		"Editor"

@@ -4,13 +4,13 @@ namespace CosmicOre.Numbers
 {
     /// <summary>
     /// Core Phase 3/4 Local Orbit mining state backed by HyperDouble.
-    /// Manages 10-rock standard floors, 0.5x-1.5x variable Gold drops,
+    /// Manages standard floors with one ore, 0.5x-1.5x variable Gold drops,
     /// 30-second timed bosses every 10th floor, shielded bosses every 100th floor,
     /// per-click Taskium rewards, dual-precision HyperDouble floor tracking, and Blessing modifier hooks.
     /// </summary>
     public class MiningLoopState
     {
-        public const int RocksPerStandardFloor = 10;
+        public const int OresPerStandardFloor = 1;
         public const double BaseBossTimerSeconds = 30.0;
         public const double DefaultShieldRatio = 0.60; // 60% bonus shield HP on every 100th floor
 
@@ -75,7 +75,7 @@ namespace CosmicOre.Numbers
 
         public bool IsBossFloor => IsMultipleOfFloor(ExactCurrentFloor, 10);
         public bool IsShieldedBossFloor => IsMultipleOfFloor(ExactCurrentFloor, 100);
-        public int RocksRequiredForFloor => IsBossFloor ? 1 : RocksPerStandardFloor;
+        public int RocksRequiredForFloor => IsBossFloor ? 1 : OresPerStandardFloor;
         public bool HasActiveShield => CurrentShieldHp > HyperDouble.Zero;
 
         public HyperDouble EffectiveClickDamage => (BaseClickDamage * ClickDamageMultiplier) + (EffectiveDps * (HyperDouble)DpsToClickDamageRatio);
